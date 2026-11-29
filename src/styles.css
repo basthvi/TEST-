@@ -300,6 +300,24 @@ h1 {
 .clock { justify-self: end; text-align: right; }
 .clock time { color: var(--ink); font-family: 'Manrope', sans-serif; font-size: 24px; font-weight: 500; letter-spacing: -.055em; font-variant-numeric: tabular-nums; }
 
+.news-section { padding: 62px 3.7% 58px; }
+.section-heading { display: flex; align-items: end; justify-content: space-between; gap: 24px; }
+.section-kicker { margin: 0 0 10px; color: #89968c; font-size: 9px; font-weight: 600; letter-spacing: .17em; }
+.section-heading h2 { margin: 0; color: var(--ink); font-family: 'Manrope', sans-serif; font-size: clamp(28px, 4vw, 38px); font-weight: 500; letter-spacing: -.055em; }
+.news-updated { margin: 0 0 4px; color: var(--muted); font-size: 11px; }
+.news-tabs { display: flex; gap: 8px; margin-top: 30px; padding-bottom: 14px; border-bottom: 1px solid var(--line); overflow-x: auto; }
+.news-tab { flex: 0 0 auto; padding: 9px 15px; border: 1px solid transparent; border-radius: 999px; color: #6f8177; background: transparent; font: inherit; font-size: 12px; cursor: pointer; transition: color .2s ease, background .2s ease, border-color .2s ease; }
+.news-tab:hover { color: var(--ink); background: #ebece3; }
+.news-tab.is-active { border-color: #dce2d9; color: var(--ink); background: #fffef8; }
+.news-list { min-height: 184px; }
+.news-item { display: grid; grid-template-columns: 82px 1fr auto; gap: 18px; align-items: center; padding: 20px 4px; border-bottom: 1px solid var(--line); }
+.news-source { color: #9a815f; font-size: 10px; font-weight: 600; letter-spacing: .04em; }
+.news-item a { color: #23453c; font-family: 'Manrope', sans-serif; font-size: 15px; font-weight: 500; letter-spacing: -.02em; line-height: 1.5; text-decoration: none; }
+.news-item a:hover { color: #7e6948; text-decoration: underline; text-underline-offset: 3px; }
+.news-time { color: #9aa49b; font-size: 10px; white-space: nowrap; }
+.news-empty { margin: 0; padding: 28px 4px; color: var(--muted); font-size: 13px; }
+.news-note { margin: 17px 0 0; color: #8a978e; font-size: 10px; line-height: 1.6; }
+
 .footer {
   min-height: 88px;
   display: flex;
@@ -338,6 +356,13 @@ h1 {
   .date-block time { font-size: 15px; }
   .clock time { font-size: 22px; }
   .welcome-message p { font-size: 15px; }
+  .news-section { padding: 45px 8px 40px; }
+  .section-heading { align-items: flex-start; flex-direction: column; gap: 8px; }
+  .news-tabs { margin-top: 22px; }
+  .news-item { grid-template-columns: 1fr auto; gap: 6px 12px; padding: 16px 2px; }
+  .news-source { grid-column: 1; }
+  .news-item a { grid-column: 1 / -1; grid-row: 2; font-size: 14px; }
+  .news-time { grid-column: 2; grid-row: 1; }
   .footer { align-items: flex-start; flex-direction: column; justify-content: center; gap: 8px; min-height: 82px; padding-left: 8px; }
 }
 

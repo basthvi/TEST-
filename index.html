@@ -51,6 +51,26 @@
         </div>
       </section>
 
+      <section class="news-section" aria-labelledby="news-title">
+        <div class="section-heading">
+          <div>
+            <p class="section-kicker">ET KURATERET OVERBLIK</p>
+            <h2 id="news-title">Dagens nyheder</h2>
+          </div>
+          <p class="news-updated" id="news-updated">Henter seneste overskrifter…</p>
+        </div>
+        <div class="news-tabs" role="tablist" aria-label="Vælg nyhedsområde">
+          <button class="news-tab is-active" id="tab-economy" type="button" role="tab" aria-selected="true" aria-controls="news-list" data-category="economy">Økonomi</button>
+          <button class="news-tab" id="tab-leadership" type="button" role="tab" aria-selected="false" aria-controls="news-list" data-category="leadership">Ledelse</button>
+          <button class="news-tab" id="tab-technology" type="button" role="tab" aria-selected="false" aria-controls="news-list" data-category="technology">Teknik</button>
+          <button class="news-tab" id="tab-society" type="button" role="tab" aria-selected="false" aria-controls="news-list" data-category="society">Samfund</button>
+        </div>
+        <div class="news-list" id="news-list" role="tabpanel" aria-live="polite" aria-labelledby="tab-economy">
+          <p class="news-empty">Henter nyheder…</p>
+        </div>
+        <p class="news-note">Kun overskrifter vises her. Vælg en overskrift for at læse artiklen hos kilden.</p>
+      </section>
+
       <footer class="footer">
         <span>morgenbrief</span>
         <span>Et roligt overblik. Ét skridt ad gangen.</span>
