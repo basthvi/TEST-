@@ -1,30 +1,12 @@
 {
-  "updated": "2026-11-29T21:38:05Z",
+  "updated": "2026-11-29T21:39:15Z",
   "categories": {
     "economy": [
-      {
-        "title": "30 pct. af stemmer optalt ved spansk valg: Konservativt parti i front",
-        "url": "https://borsen.dk/nyheder/udland/30-pct-af-stemmer-optalt-ved-spansk-valg-konservativt-parti-i-front",
-        "source": "Børsen",
-        "published": "2026-11-29T20:46:40Z"
-      },
-      {
-        "title": "Størstedelen af valgstederne i Spanien er lukket",
-        "url": "https://borsen.dk/nyheder/udland/storstedelen-af-valgstederne-i-spanien-er-lukket",
-        "source": "Børsen",
-        "published": "2026-11-29T19:42:05Z"
-      },
       {
         "title": "“De unge investerer ikke, som du tror”",
         "url": "https://borsen.dk/nyheder/opinion/de-unge-investerer-ikke-som-du-tror",
         "source": "Børsen",
         "published": "2026-11-29T19:01:46Z"
-      },
-      {
-        "title": "Palæstinensisk selvstyre klar til valg i første halvdel af 2027",
-        "url": "https://borsen.dk/nyheder/udland/palaestinensisk-selvstyre-klar-til-valg-i-forste-halvdel-af-2027",
-        "source": "Børsen",
-        "published": "2026-11-29T18:30:00Z"
       },
       {
         "title": "Regnefejl sløjfer 500 mio. kr. fra kompensation til landmænd",
@@ -39,40 +21,58 @@
         "published": "2026-11-29T18:15:00Z"
       },
       {
-        "title": "SpaceX: Historie om Irans brug af Starlink er åbenlyst forkert",
-        "url": "https://borsen.dk/nyheder/udland/spacex-historie-om-irans-brug-af-starlink-er-abenlyst-forkert",
-        "source": "Børsen",
-        "published": "2026-11-29T17:39:48Z"
-      },
-      {
-        "title": "Schweiziske vælgere stemmer for at lempe regler for våbeneksport",
-        "url": "https://borsen.dk/nyheder/udland/schweiziske-vaelgere-stemmer-for-at-lempe-regler-for-vabeneksport",
-        "source": "Børsen",
-        "published": "2026-11-29T17:08:31Z"
-      },
-      {
         "title": "“Lad os få flere danske pensionskroner ud i danske vækstvirksomheder”",
         "url": "https://borsen.dk/nyheder/opinion/lad-os-fa-flere-danske-pensionskroner-ud-i-danske-vaekstvirksomheder",
         "source": "Børsen",
         "published": "2026-11-29T17:00:00Z"
       },
       {
-        "title": "Centerpartiet stemmer ja til at støtte Ulf Kristersson",
-        "url": "https://borsen.dk/nyheder/udland/centerpartiet-stemmer-ja-til-at-stotte-ulf-kristersson",
-        "source": "Børsen",
-        "published": "2026-11-29T16:50:03Z"
-      },
-      {
-        "title": "Over 45 pct. har stemt ved spansk valg",
-        "url": "https://borsen.dk/nyheder/udland/over-45-pct-har-stemt-ved-spansk-valg",
-        "source": "Børsen",
-        "published": "2026-11-29T16:10:08Z"
-      },
-      {
         "title": "Enhedslisten betaler for skattelettelser i ny finanslov. Men et nyt tiltag kan tippe balancen",
         "url": "https://borsen.dk/nyheder/politik/enhedslisten-betaler-for-skattelettelser-i-ny-finanslov-men-et-nyt-tiltag-kan-tippe-balancen",
         "source": "Børsen",
         "published": "2026-11-29T15:30:00Z"
+      },
+      {
+        "title": "Blå partier kritiserer “højrød” finanslov",
+        "url": "https://borsen.dk/nyheder/politik/bla-partier-kritiserer-hojrod-finanslov",
+        "source": "Børsen",
+        "published": "2026-11-29T14:33:38Z"
+      },
+      {
+        "title": "Dagens prisoverblik: Følg elprisen time for time",
+        "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-folg-elprisen-time-for-time",
+        "source": "Børsen",
+        "published": "2026-11-29T12:56:35Z"
+      },
+      {
+        "title": "Konservative og Venstre vil fjerne nyt loft over rentefradrag - øvrige blå partier tøver",
+        "url": "https://borsen.dk/nyheder/politik/konservative-og-venstre-vil-fjerne-nyt-loft-over-rentefradrag-ovrige-bla-partier-tover",
+        "source": "Børsen",
+        "published": "2026-11-29T12:29:05Z"
+      },
+      {
+        "title": "Analyse: Regeringen lykkes med imponerende balancegang",
+        "url": "https://borsen.dk/nyheder/politik/analyse-regeringen-lykkes-med-imponerende-balancegang",
+        "source": "Børsen",
+        "published": "2026-11-29T12:05:28Z"
+      },
+      {
+        "title": "Storbank bekræfter Doustdars pilleprofeti – men prisen skal ned",
+        "url": "https://borsen.dk/nyheder/virksomheder/storbank-bekraefter-doustdars-pilleprofeti-men-prisen-skal-ned",
+        "source": "Børsen",
+        "published": "2026-11-29T11:55:18Z"
+      },
+      {
+        "title": "Her er den nye finanslov: Regeringen lander aftale med røde støttepartier",
+        "url": "https://borsen.dk/nyheder/politik/her-er-den-nye-finanslov-regeringen-lander-aftale-med-rode-stottepartier",
+        "source": "Børsen",
+        "published": "2026-11-29T11:00:58Z"
+      },
+      {
+        "title": "Trump-støttet kryptovaluta dykker over 50 pct. på to døgn",
+        "url": "https://borsen.dk/nyheder/finans/trump-stottet-kryptovaluta-dykker-over-50-pct-pa-to-dogn",
+        "source": "Børsen",
+        "published": "2026-11-29T09:36:03Z"
       }
     ],
     "leadership": [
