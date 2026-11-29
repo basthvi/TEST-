@@ -92,6 +92,24 @@ function renderNews(category) {
     }
 
     row.append(source, link, time);
+    if (article.stocks?.length) {
+      const stockLinks = document.createElement('div');
+      stockLinks.className = 'news-stock-links';
+      stockLinks.setAttribute('aria-label', 'Mulige aktiekoblinger');
+
+      article.stocks.forEach((stock) => {
+        const tag = document.createElement('span');
+        tag.className = 'news-stock';
+        const name = document.createElement('strong');
+        name.textContent = `${stock.company} · ${stock.ticker} (${stock.exchange})`;
+        const reason = document.createElement('span');
+        reason.textContent = stock.reason;
+        tag.append(name, reason);
+        stockLinks.append(tag);
+      });
+
+      row.append(stockLinks);
+    }
     newsList.append(row);
   });
 }

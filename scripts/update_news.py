@@ -24,6 +24,90 @@ TERMS = {
     "technology": re.compile(r"teknologi|tech|digital|software|computer|it-|kunstig intelligens|\bai\b|data|robot|cyber|internet|app", re.I),
 }
 
+STOCKS = [
+    {
+        "company": "Novo Nordisk",
+        "ticker": "NOVO B",
+        "exchange": "Nasdaq Copenhagen",
+        "direct": re.compile(r"novo nordisk|wegovy|ozempic", re.I),
+        "theme": re.compile(r"fedme|overvægt|diabetes|glp[- ]?1|lægemiddel|medicin|biotek", re.I),
+        "reason": "Lægemidler og metabolisk sundhed",
+    },
+    {
+        "company": "DSV",
+        "ticker": "DSV",
+        "exchange": "Nasdaq Copenhagen",
+        "direct": re.compile(r"\bdsv\b", re.I),
+        "theme": re.compile(r"logistik|fragt|forsyningskæde|supply chain|distribution", re.I),
+        "reason": "Logistik og fragt",
+    },
+    {
+        "company": "A.P. Møller–Mærsk",
+        "ticker": "MAERSK B",
+        "exchange": "Nasdaq Copenhagen",
+        "direct": re.compile(r"m[aæ]rsk|maersk|a\.p\. m[oø]ller", re.I),
+        "theme": re.compile(r"container|skibsfart|fragtrater|havne|shipping", re.I),
+        "reason": "Containerfragt og skibsfart",
+    },
+    {
+        "company": "Vestas",
+        "ticker": "VWS",
+        "exchange": "Nasdaq Copenhagen",
+        "direct": re.compile(r"\bvestas\b", re.I),
+        "theme": re.compile(r"vindm[oø]lle|vindenergi|vindkraft|vindpark|havvind", re.I),
+        "reason": "Vindmøller og vindenergi",
+    },
+    {
+        "company": "Ørsted",
+        "ticker": "ORSTED",
+        "exchange": "Nasdaq Copenhagen",
+        "direct": re.compile(r"[oø]rsted", re.I),
+        "theme": re.compile(r"havvind|offshore vind|havvindm[oø]lle", re.I),
+        "reason": "Havvind og energiprojekter",
+    },
+    {
+        "company": "Danske Bank",
+        "ticker": "DANSKE",
+        "exchange": "Nasdaq Copenhagen",
+        "direct": re.compile(r"danske bank", re.I),
+        "theme": re.compile(r"rente|bank|udl[aå]n|kredit|centralbank|indl[aå]nsrente", re.I),
+        "reason": "Banker, renter og kredit",
+    },
+    {
+        "company": "NVIDIA",
+        "ticker": "NVDA",
+        "exchange": "Nasdaq",
+        "direct": re.compile(r"nvidia", re.I),
+        "theme": re.compile(r"halvleder|grafikkort|gpu|datacenter|kunstig intelligens|\bai\b", re.I),
+        "reason": "AI-chips og datacentre",
+    },
+]
+
+
+def match_stocks(text):
+    matches = []
+    for kind in ("direct", "theme"):
+        for stock in STOCKS:
+            if stock["direct"].search(text):
+                reason = "Selskabet nævnes i nyheden"
+                matched = kind == "direct"
+            elif stock["theme"].search(text):
+                reason = stock["reason"]
+                matched = kind == "theme"
+            else:
+                continue
+            if matched and not any(item["ticker"] == stock["ticker"] for item in matches):
+                matches.append({
+                    "company": stock["company"],
+                    "ticker": stock["ticker"],
+                    "exchange": stock["exchange"],
+                    "reason": reason,
+                    "kind": kind,
+                })
+        if len(matches) >= 3:
+            break
+    return matches[:3]
+
 
 def local_name(tag):
     return tag.rsplit("}", 1)[-1].lower()
@@ -66,9 +150,16 @@ def read_feed(source, url, default_category):
             continue
 
         published = parse_date(first_text(entry, {"pubdate", "published", "updated", "date"}))
-        article = {"title": title, "url": link, "source": source, "published": published}
+        summary = first_text(entry, {"description", "summary"})
+        article = {
+            "title": title,
+            "url": link,
+            "source": source,
+            "published": published,
+            "stocks": match_stocks(f"{title} {summary}"),
+        }
         categories = {default_category} if default_category else set()
-        searchable = f"{title} {first_text(entry, {'description', 'summary'})}"
+        searchable = f"{title} {summary}"
         categories.update(name for name, pattern in TERMS.items() if pattern.search(searchable))
         for category in categories:
             articles.append((category, article))
