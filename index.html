@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f4f3ec" />
+    <meta name="description" content="Et roligt sted at begynde dagen." />
+    <title>Morgenbrief — et roligt overblik</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+    <script src="/src/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="wordmark" href="#top" aria-label="Morgenbrief, startside">
+        <span class="wordmark-mark" aria-hidden="true"><span></span></span>
+        <span>morgenbrief</span>
+      </a>
+      <div class="topbar-note"><span class="status-dot"></span> Dit rolige hjørne af dagen</div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="greeting">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> ET ØJEBLIK TIL DIG</p>
+          <h1 id="greeting" aria-live="polite">Godmorgen.</h1>
+          <p class="intro">Giv dagen plads til at begynde.<br />Du behøver kun tage ét skridt ad gangen.</p>
+          <a class="hero-link" href="#start">Find roen <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="sunrise" aria-hidden="true">
+          <div class="sunrise-sun"></div>
+          <div class="sunrise-horizon"></div>
+          <div class="sunrise-ridge sunrise-ridge-back"></div>
+          <div class="sunrise-ridge sunrise-ridge-front"></div>
+        </div>
+        <div class="hero-caption"><span>01</span><span>Et nyt øjeblik</span></div>
+      </section>
+
+      <section class="welcome" id="start" aria-label="Dagens start">
+        <div class="date-block">
+          <span class="date-label">I DAG</span>
+          <time id="today" datetime=""></time>
+        </div>
+        <div class="welcome-divider" aria-hidden="true"></div>
+        <div class="welcome-message">
+          <span class="date-label">MORGENBRIEF</span>
+          <p>Dit personlige overblik begynder her.</p>
+        </div>
+        <div class="clock" aria-label="Klokken">
+          <span class="date-label">LOKAL TID</span>
+          <time id="clock" datetime=""></time>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>morgenbrief</span>
+        <span>Et roligt overblik. Ét skridt ad gangen.</span>
+      </footer>
+    </main>
+  </body>
+</html>
