@@ -96,6 +96,14 @@ def main():
         del articles[12:]
 
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
+    if OUTPUT.exists():
+        try:
+            previous = json.loads(OUTPUT.read_text(encoding="utf-8"))
+            if previous.get("categories") == categories and previous.get("updated"):
+                print("News headlines are unchanged.")
+                return
+        except (OSError, ValueError, AttributeError):
+            pass
     OUTPUT.write_text(
         json.dumps({"updated": datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z"), "categories": categories}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8",
