@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "data" / "news.json"
 FEEDS = [
     ("DR", "https://www.dr.dk/nyheder/service/feeds/allenyheder", "society"),
-    ("Børsen", "https://borsen.dk/rss?feeder_proxy=1", "economy"),
+    ("Børsen", "https://borsen.dk/rss?feeder_proxy=1", None),
     ("Version2", "https://www.version2.dk/rss", "technology"),
 ]
 
@@ -67,7 +67,7 @@ def read_feed(source, url, default_category):
 
         published = parse_date(first_text(entry, {"pubdate", "published", "updated", "date"}))
         article = {"title": title, "url": link, "source": source, "published": published}
-        categories = {default_category}
+        categories = {default_category} if default_category else set()
         searchable = f"{title} {first_text(entry, {'description', 'summary'})}"
         categories.update(name for name, pattern in TERMS.items() if pattern.search(searchable))
         for category in categories:
