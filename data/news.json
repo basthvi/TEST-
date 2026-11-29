@@ -1,9 +1,301 @@
 {
-  "updated": null,
+  "updated": "2026-11-29T21:36:36Z",
   "categories": {
-    "economy": [],
-    "leadership": [],
-    "technology": [],
-    "society": []
+    "economy": [
+      {
+        "title": "30 pct. af stemmer optalt ved spansk valg: Konservativt parti i front",
+        "url": "https://borsen.dk/nyheder/udland/30-pct-af-stemmer-optalt-ved-spansk-valg-konservativt-parti-i-front",
+        "source": "Børsen",
+        "published": "2026-11-29T20:46:40Z"
+      },
+      {
+        "title": "Størstedelen af valgstederne i Spanien er lukket",
+        "url": "https://borsen.dk/nyheder/udland/storstedelen-af-valgstederne-i-spanien-er-lukket",
+        "source": "Børsen",
+        "published": "2026-11-29T19:42:05Z"
+      },
+      {
+        "title": "“De unge investerer ikke, som du tror”",
+        "url": "https://borsen.dk/nyheder/opinion/de-unge-investerer-ikke-som-du-tror",
+        "source": "Børsen",
+        "published": "2026-11-29T19:01:46Z"
+      },
+      {
+        "title": "Palæstinensisk selvstyre klar til valg i første halvdel af 2027",
+        "url": "https://borsen.dk/nyheder/udland/palaestinensisk-selvstyre-klar-til-valg-i-forste-halvdel-af-2027",
+        "source": "Børsen",
+        "published": "2026-11-29T18:30:00Z"
+      },
+      {
+        "title": "Regnefejl sløjfer 500 mio. kr. fra kompensation til landmænd",
+        "url": "https://borsen.dk/nyheder/politik/regnefejl-slojfer-500-mio-kr-fra-kompensation-til-landmaend",
+        "source": "Børsen",
+        "published": "2026-11-29T18:17:19Z"
+      },
+      {
+        "title": "Fra historisk krigsskib til LGBT+-museum: Disse lokale initiativer får del i finanslovens millioner",
+        "url": "https://borsen.dk/nyheder/politik/fra-historisk-krigsskib-til-lgbt-museum-disse-lokale-initiativer-far-del-i-finanslovens-millioner",
+        "source": "Børsen",
+        "published": "2026-11-29T18:15:00Z"
+      },
+      {
+        "title": "SpaceX: Historie om Irans brug af Starlink er åbenlyst forkert",
+        "url": "https://borsen.dk/nyheder/udland/spacex-historie-om-irans-brug-af-starlink-er-abenlyst-forkert",
+        "source": "Børsen",
+        "published": "2026-11-29T17:39:48Z"
+      },
+      {
+        "title": "Schweiziske vælgere stemmer for at lempe regler for våbeneksport",
+        "url": "https://borsen.dk/nyheder/udland/schweiziske-vaelgere-stemmer-for-at-lempe-regler-for-vabeneksport",
+        "source": "Børsen",
+        "published": "2026-11-29T17:08:31Z"
+      },
+      {
+        "title": "“Lad os få flere danske pensionskroner ud i danske vækstvirksomheder”",
+        "url": "https://borsen.dk/nyheder/opinion/lad-os-fa-flere-danske-pensionskroner-ud-i-danske-vaekstvirksomheder",
+        "source": "Børsen",
+        "published": "2026-11-29T17:00:00Z"
+      },
+      {
+        "title": "Centerpartiet stemmer ja til at støtte Ulf Kristersson",
+        "url": "https://borsen.dk/nyheder/udland/centerpartiet-stemmer-ja-til-at-stotte-ulf-kristersson",
+        "source": "Børsen",
+        "published": "2026-11-29T16:50:03Z"
+      },
+      {
+        "title": "Over 45 pct. har stemt ved spansk valg",
+        "url": "https://borsen.dk/nyheder/udland/over-45-pct-har-stemt-ved-spansk-valg",
+        "source": "Børsen",
+        "published": "2026-11-29T16:10:08Z"
+      },
+      {
+        "title": "Enhedslisten betaler for skattelettelser i ny finanslov. Men et nyt tiltag kan tippe balancen",
+        "url": "https://borsen.dk/nyheder/politik/enhedslisten-betaler-for-skattelettelser-i-ny-finanslov-men-et-nyt-tiltag-kan-tippe-balancen",
+        "source": "Børsen",
+        "published": "2026-11-29T15:30:00Z"
+      }
+    ],
+    "leadership": [
+      {
+        "title": "“På universiteterne opfinder vi fremtidens levebrød”",
+        "url": "https://borsen.dk/nyheder/opinion/pa-universiteterne-opfinder-vi-fremtidens-levebrod",
+        "source": "Børsen",
+        "published": "2026-11-29T07:02:03Z"
+      },
+      {
+        "title": "“Netflix-tricket, der afsporer vores ledelseskultur”",
+        "url": "https://borsen.dk/nyheder/opinion/netflix-tricket-der-afsporer-vores-ledelseskultur",
+        "source": "Børsen",
+        "published": "2026-11-28T17:04:00Z"
+      },
+      {
+        "title": "Nvidia-topchef i politisk storm og minister under pres",
+        "url": "https://borsen.dk/nyheder/generelt/nvidia-topchef-i-politisk-storm-og-minister-under-pres",
+        "source": "Børsen",
+        "published": "2026-11-28T14:03:00Z"
+      },
+      {
+        "title": "“Pensionsmilliarderne kan redde ejerboligkravet, hvis opbakningen er der”",
+        "url": "https://borsen.dk/nyheder/opinion/pensionsmilliarderne-kan-redde-ejerboligkravet-hvis-opbakningen-er-der",
+        "source": "Børsen",
+        "published": "2026-11-28T10:12:13Z"
+      },
+      {
+        "title": "Kilder i Centerpartiet: Lederpost er på spil i strid om Ulf Kristersson",
+        "url": "https://borsen.dk/nyheder/udland/kilder-i-centerpartiet-lederpost-er-pa-spil-i-strid-om-ulf-kristersson",
+        "source": "Børsen",
+        "published": "2026-11-28T09:40:24Z"
+      },
+      {
+        "title": "AI-giganternes talcirkus slår sprækker: Under overfladen lugter det af ny finanskrise",
+        "url": "https://www.version2.dk/artikel/ai-giganternes-talcirkus-slaar-spraekker-under-overfladen-lugter-det-af-ny-finanskrise",
+        "source": "Version2",
+        "published": "2026-11-28T04:00:00Z"
+      },
+      {
+        "title": "Leder: Europa halter bagefter i kapløbet om fremtidens AI-robotter – nu skal vi selv på banen",
+        "url": "https://www.version2.dk/holdning/europa-halter-bagefter-i-kaploebet-om-fremtidens-ai-robotter-nu-skal-vi-selv-paa-banen",
+        "source": "Version2",
+        "published": "2026-11-27T04:00:00Z"
+      },
+      {
+        "title": "It-mastodont fyrer chef efter Ingeniøren-afsløring: »Det blev en kort fornøjelse«",
+        "url": "https://www.version2.dk/artikel/it-mastodont-fyrer-chef-efter-ingenioeren-afsloering-det-blev-en-kort-fornoejelse",
+        "source": "Version2",
+        "published": "2026-11-26T13:17:38Z"
+      },
+      {
+        "title": "Synspunkt: ITU-rektor svarer i AI-debat: Forskere og ledelser på landets universiteter sidder med samme spørgsmål som de studerende",
+        "url": "https://www.version2.dk/holdning/itu-rektor-svarer-i-ai-debat-forskere-og-ledelser-paa-landets-universiteter-sidder-med-samme",
+        "source": "Version2",
+        "published": "2026-11-24T11:00:00Z"
+      },
+      {
+        "title": "Højere løn trækker it-folk til det private – men pengene gør det ikke alene",
+        "url": "https://www.version2.dk/artikel/hoejere-loen-traekker-it-folk-til-det-private-men-pengene-goer-det-ikke-alene",
+        "source": "Version2",
+        "published": "2026-11-24T11:00:00Z"
+      },
+      {
+        "title": "Datacenter-direktør forklarer: Derfor er der så meget mystik om nye projekter",
+        "url": "https://www.version2.dk/artikel/datacenter-direktoer-forklarer-derfor-er-der-saa-meget-mystik-om-nye-projekter",
+        "source": "Version2",
+        "published": "2026-11-24T04:00:00Z"
+      },
+      {
+        "title": "Nvidia i kovending: Topchef genindtræder med øjeblikkelig virkning",
+        "url": "https://www.version2.dk/artikel/nvidia-i-kovending-topchef-genindtraeder-med-oejeblikkelig-virkning",
+        "source": "Version2",
+        "published": "2026-11-23T14:17:18Z"
+      }
+    ],
+    "technology": [
+      {
+        "title": "Fra historisk krigsskib til LGBT+-museum: Disse lokale initiativer får del i finanslovens millioner",
+        "url": "https://borsen.dk/nyheder/politik/fra-historisk-krigsskib-til-lgbt-museum-disse-lokale-initiativer-far-del-i-finanslovens-millioner",
+        "source": "Børsen",
+        "published": "2026-11-29T18:15:00Z"
+      },
+      {
+        "title": "Mulige AI-gennembrud vækker bekymring blandt førende forskere",
+        "url": "https://borsen.dk/nyheder/ai/mulige-ai-gennembrud-vaekker-bekymring-blandt-forende-forskere",
+        "source": "Børsen",
+        "published": "2026-11-29T08:33:00Z"
+      },
+      {
+        "title": "“På universiteterne opfinder vi fremtidens levebrød”",
+        "url": "https://borsen.dk/nyheder/opinion/pa-universiteterne-opfinder-vi-fremtidens-levebrod",
+        "source": "Børsen",
+        "published": "2026-11-29T07:02:03Z"
+      },
+      {
+        "title": "“EU’s fremtid tegnes af forskning og innovation”",
+        "url": "https://borsen.dk/nyheder/opinion/eus-fremtid-tegnes-af-forskning-og-innovation",
+        "source": "Børsen",
+        "published": "2026-11-28T19:33:23Z"
+      },
+      {
+        "title": "“AI-licensen er blevet erhvervslivets nye statussymbol”",
+        "url": "https://borsen.dk/nyheder/opinion/ai-licensen-er-blevet-erhvervslivets-nye-statussymbol",
+        "source": "Børsen",
+        "published": "2026-11-28T19:00:00Z"
+      },
+      {
+        "title": "Kinas krigsmaskine får gratis læring af Ukrainekrigen",
+        "url": "https://borsen.dk/nyheder/opinion/kinas-krigsmaskine-far-gratis-laering-af-ukrainekrigen",
+        "source": "Børsen",
+        "published": "2026-11-28T12:00:10Z"
+      },
+      {
+        "title": "Databrud kan have ramt 30.000 kunder hos elnetselskab",
+        "url": "https://borsen.dk/nyheder/samfund/databrud-kan-have-ramt-30000-kunder-hos-elnetselskab",
+        "source": "Børsen",
+        "published": "2026-11-28T09:37:50Z"
+      },
+      {
+        "title": "AI-giganternes talcirkus slår sprækker: Under overfladen lugter det af ny finanskrise",
+        "url": "https://www.version2.dk/artikel/ai-giganternes-talcirkus-slaar-spraekker-under-overfladen-lugter-det-af-ny-finanskrise",
+        "source": "Version2",
+        "published": "2026-11-28T04:00:00Z"
+      },
+      {
+        "title": "Jensen Huang er tilbage: Men måske er særbehandling præcis det, som techselskaberne ikke har brug for",
+        "url": "https://www.version2.dk/artikel/jensen-huang-er-tilbage-men-maaske-er-saerbehandling-praecis-det-som-techselskaberne-ikke-har-brug",
+        "source": "Version2",
+        "published": "2026-11-28T04:00:00Z"
+      },
+      {
+        "title": "AI ryger på skoleskemaet: »Lærerne ved lige så lidt som eleverne«",
+        "url": "https://www.version2.dk/artikel/ai-ryger-paa-skoleskemaet-laererne-ved-lige-saa-lidt-som-eleverne",
+        "source": "Version2",
+        "published": "2026-11-28T04:00:00Z"
+      },
+      {
+        "title": "Blogindlæg: Meshcore #2",
+        "url": "https://www.version2.dk/holdning/meshcore-2",
+        "source": "Version2",
+        "published": "2026-11-27T21:37:36Z"
+      },
+      {
+        "title": "Jensen Huangs vanvittige comeback beviser, at AI lige nu er utæmmelig",
+        "url": "https://www.version2.dk/artikel/jensen-huangs-vanvittige-comeback-beviser-ai-lige-nu-er-utaemmelig",
+        "source": "Version2",
+        "published": "2026-11-27T10:30:00Z"
+      }
+    ],
+    "society": [
+      {
+        "title": "Aalborg kørt over af Fredericia",
+        "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=12946301#liveblog-embed",
+        "source": "DR",
+        "published": "2026-11-29T20:51:25Z"
+      },
+      {
+        "title": "Advarer om glatte veje i hele Nordjylland",
+        "url": "https://www.dr.dk/nyheder/seneste/advarer-om-glatte-veje-i-hele-nordjylland",
+        "source": "DR",
+        "published": "2026-11-29T20:08:26Z"
+      },
+      {
+        "title": "AGF kroner perfekt uge med ny storsejr",
+        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12945715#liveblog-embed",
+        "source": "DR",
+        "published": "2026-11-29T18:51:46Z"
+      },
+      {
+        "title": "Antonelli tager sin tiende sejr foran uheldig holdkammerat",
+        "url": "https://www.dr.dk/sporten/seneste-sport/antonelli-tager-sin-tiende-sejr-foran-uheldig-holdkammerat",
+        "source": "DR",
+        "published": "2026-11-29T17:35:15Z"
+      },
+      {
+        "title": "Hvo inter vover: Chancefattig topkamp ender i nulløsning",
+        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12944254#liveblog-embed",
+        "source": "DR",
+        "published": "2026-11-29T16:54:35Z"
+      },
+      {
+        "title": "Schweiz stemmer ja til lempelse af våbeneksport",
+        "url": "https://www.dr.dk/nyheder/seneste/schweiz-stemmer-ja-til-lempelse-af-vaabeneksport",
+        "source": "DR",
+        "published": "2026-11-29T16:38:04Z"
+      },
+      {
+        "title": "Thomas Franks problemer i Premier League-comeback fortsætter",
+        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12943067#liveblog-embed",
+        "source": "DR",
+        "published": "2026-11-29T16:08:50Z"
+      },
+      {
+        "title": "'Betydelige uenigheder' mellem Eisenkot og Netanyahu",
+        "url": "https://www.dr.dk/nyheder/seneste/betydelige-uenigheder-mellem-eisenkot-og-netanyahu",
+        "source": "DR",
+        "published": "2026-11-29T14:22:00Z"
+      },
+      {
+        "title": "En kvart million har skrevet under på, at populær Netflix-serie bør fjernes",
+        "url": "https://www.dr.dk/nyheder/seneste/en-kvart-million-har-skrevet-under-paa-populaer-netflix-serie-boer-fjernes",
+        "source": "DR",
+        "published": "2026-11-29T13:44:51Z"
+      },
+      {
+        "title": "Så har kongefamilien tændt første lys i adventskransen",
+        "url": "https://www.dr.dk/nyheder/seneste/saa-har-kongefamilien-taendt-foerste-lys-i-adventskransen",
+        "source": "DR",
+        "published": "2026-11-29T13:21:01Z"
+      },
+      {
+        "title": "6.000 er nu døde af ebola i DR Congo",
+        "url": "https://www.dr.dk/nyheder/seneste/6-000-er-nu-doede-af-ebola-i-dr-congo",
+        "source": "DR",
+        "published": "2026-11-29T12:24:07Z"
+      },
+      {
+        "title": "To sigtede i sag om Pokémon-røveri er blevet løsladt",
+        "url": "https://www.dr.dk/nyheder/seneste/sigtede-i-sag-om-pokemon-roeveri-er-blevet-loesladt",
+        "source": "DR",
+        "published": "2026-11-29T11:34:24Z"
+      }
+    ]
   }
 }
