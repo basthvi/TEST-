@@ -1,7 +1,49 @@
 {
-  "updated": "2026-11-29T21:44:43Z",
+  "updated": "2026-11-30T08:04:20Z",
   "categories": {
     "economy": [
+      {
+        "title": "Bavarian-direktører udnytter optioner og sælger aktier i et hug",
+        "url": "https://borsen.dk/nyheder/investor/bavarian-direktorer-udnytter-optioner-og-saelger-aktier-i-et-hug",
+        "source": "Børsen",
+        "published": "2026-11-30T08:01:40Z",
+        "stocks": []
+      },
+      {
+        "title": "Statslig fond investerer en kvart mia. kr. i Novos rugekasse",
+        "url": "https://borsen.dk/nyheder/virksomheder/statslig-fond-investerer-en-kvart-mia-kr-i-novos-rugekasse",
+        "source": "Børsen",
+        "published": "2026-11-30T07:40:34Z",
+        "stocks": []
+      },
+      {
+        "title": "“Danmark åbner døren for indiske og britiske fagfolk, men kun på klem”",
+        "url": "https://borsen.dk/nyheder/opinion/danmark-abner-doren-for-indiske-og-britiske-fagfolk-men-kun-pa-klem",
+        "source": "Børsen",
+        "published": "2026-11-30T07:31:20Z",
+        "stocks": []
+      },
+      {
+        "title": "Rockwool sænkes fra \"køb\" til \"sælg\": Her er de nyeste kursmål",
+        "url": "https://borsen.dk/nyheder/investor/rockwool-saenkes-fra-kob-til-saelg-her-er-de-nyeste-kursmal",
+        "source": "Børsen",
+        "published": "2026-11-30T07:07:52Z",
+        "stocks": []
+      },
+      {
+        "title": "Comebacket fortsætter på aktiemarkedet: Sådan bliver handelsdagen",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/comebacket-fortsaetter-pa-aktiemarkedet-sadan-bliver-handelsdagen",
+        "source": "Børsen",
+        "published": "2026-11-30T06:54:45Z",
+        "stocks": []
+      },
+      {
+        "title": "Aktier i Asien: Klar fremgang for teknologiaktier",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-asien-klar-fremgang-for-teknologiaktier",
+        "source": "Børsen",
+        "published": "2026-11-30T05:37:55Z",
+        "stocks": []
+      },
       {
         "title": "“De unge investerer ikke, som du tror”",
         "url": "https://borsen.dk/nyheder/opinion/de-unge-investerer-ikke-som-du-tror",
@@ -17,7 +59,7 @@
         "stocks": []
       },
       {
-        "title": "Fra historisk krigsskib til LGBT+-museum: Disse lokale initiativer får del i finanslovens millioner",
+        "title": "Fra historisk krigsskib til lgbt+-museum: Disse lokale initiativer får del i finanslovens millioner",
         "url": "https://borsen.dk/nyheder/politik/fra-historisk-krigsskib-til-lgbt-museum-disse-lokale-initiativer-far-del-i-finanslovens-millioner",
         "source": "Børsen",
         "published": "2026-11-29T18:15:00Z",
@@ -51,82 +93,23 @@
         "source": "Børsen",
         "published": "2026-11-29T14:33:38Z",
         "stocks": []
-      },
-      {
-        "title": "Dagens prisoverblik: Følg elprisen time for time",
-        "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-folg-elprisen-time-for-time",
-        "source": "Børsen",
-        "published": "2026-11-29T12:56:35Z",
-        "stocks": []
-      },
-      {
-        "title": "Konservative og Venstre vil fjerne nyt loft over rentefradrag - øvrige blå partier tøver",
-        "url": "https://borsen.dk/nyheder/politik/konservative-og-venstre-vil-fjerne-nyt-loft-over-rentefradrag-ovrige-bla-partier-tover",
-        "source": "Børsen",
-        "published": "2026-11-29T12:29:05Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Analyse: Regeringen lykkes med imponerende balancegang",
-        "url": "https://borsen.dk/nyheder/politik/analyse-regeringen-lykkes-med-imponerende-balancegang",
-        "source": "Børsen",
-        "published": "2026-11-29T12:05:28Z",
-        "stocks": []
-      },
-      {
-        "title": "Storbank bekræfter Doustdars pilleprofeti – men prisen skal ned",
-        "url": "https://borsen.dk/nyheder/virksomheder/storbank-bekraefter-doustdars-pilleprofeti-men-prisen-skal-ned",
-        "source": "Børsen",
-        "published": "2026-11-29T11:55:18Z",
-        "stocks": [
-          {
-            "company": "Novo Nordisk",
-            "ticker": "NOVO B",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Lægemidler og metabolisk sundhed",
-            "kind": "theme"
-          },
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Her er den nye finanslov: Regeringen lander aftale med røde støttepartier",
-        "url": "https://borsen.dk/nyheder/politik/her-er-den-nye-finanslov-regeringen-lander-aftale-med-rode-stottepartier",
-        "source": "Børsen",
-        "published": "2026-11-29T11:00:58Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Trump-støttet kryptovaluta dykker over 50 pct. på to døgn",
-        "url": "https://borsen.dk/nyheder/finans/trump-stottet-kryptovaluta-dykker-over-50-pct-pa-to-dogn",
-        "source": "Børsen",
-        "published": "2026-11-29T09:36:03Z",
-        "stocks": []
       }
     ],
     "leadership": [
+      {
+        "title": "Bavarian-direktører udnytter optioner og sælger aktier i et hug",
+        "url": "https://borsen.dk/nyheder/investor/bavarian-direktorer-udnytter-optioner-og-saelger-aktier-i-et-hug",
+        "source": "Børsen",
+        "published": "2026-11-30T08:01:40Z",
+        "stocks": []
+      },
+      {
+        "title": "Pedro Sánchez erkender nederlag ved valg i Spanien",
+        "url": "https://borsen.dk/nyheder/udland/pedro-sanchez-erkender-nederlag-ved-valg-i-spanien",
+        "source": "Børsen",
+        "published": "2026-11-30T05:09:39Z",
+        "stocks": []
+      },
       {
         "title": "“På universiteterne opfinder vi fremtidens levebrød”",
         "url": "https://borsen.dk/nyheder/opinion/pa-universiteterne-opfinder-vi-fremtidens-levebrod",
@@ -139,35 +122,6 @@
         "url": "https://borsen.dk/nyheder/opinion/netflix-tricket-der-afsporer-vores-ledelseskultur",
         "source": "Børsen",
         "published": "2026-11-28T17:04:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Nvidia-topchef i politisk storm og minister under pres",
-        "url": "https://borsen.dk/nyheder/generelt/nvidia-topchef-i-politisk-storm-og-minister-under-pres",
-        "source": "Børsen",
-        "published": "2026-11-28T14:03:00Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "Selskabet nævnes i nyheden",
-            "kind": "direct"
-          }
-        ]
-      },
-      {
-        "title": "“Pensionsmilliarderne kan redde ejerboligkravet, hvis opbakningen er der”",
-        "url": "https://borsen.dk/nyheder/opinion/pensionsmilliarderne-kan-redde-ejerboligkravet-hvis-opbakningen-er-der",
-        "source": "Børsen",
-        "published": "2026-11-28T10:12:13Z",
-        "stocks": []
-      },
-      {
-        "title": "Kilder i Centerpartiet: Lederpost er på spil i strid om Ulf Kristersson",
-        "url": "https://borsen.dk/nyheder/udland/kilder-i-centerpartiet-lederpost-er-pa-spil-i-strid-om-ulf-kristersson",
-        "source": "Børsen",
-        "published": "2026-11-28T09:40:24Z",
         "stocks": []
       },
       {
@@ -266,11 +220,62 @@
             "kind": "direct"
           }
         ]
+      },
+      {
+        "title": "Techgigant topper listen: Sådan er den blevet Danmarks mest attraktive it-arbejdsplads",
+        "url": "https://www.version2.dk/artikel/techgigant-topper-listen-saadan-er-den-blevet-danmarks-mest-attraktive-it-arbejdsplads",
+        "source": "Version2",
+        "published": "2026-11-23T11:00:00Z",
+        "stocks": []
       }
     ],
     "technology": [
       {
-        "title": "Fra historisk krigsskib til LGBT+-museum: Disse lokale initiativer får del i finanslovens millioner",
+        "title": "Aktier i Asien: Klar fremgang for teknologiaktier",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-asien-klar-fremgang-for-teknologiaktier",
+        "source": "Børsen",
+        "published": "2026-11-30T05:37:55Z",
+        "stocks": []
+      },
+      {
+        "title": "En af verdens rigeste angriber Europa: Halvidi­oter og taberklasse skader jer",
+        "url": "https://borsen.dk/nyheder/perspektiv/en-af-verdens-rigeste-angriber-europa-halvidioter-og-taberklasse-skader-jer",
+        "source": "Børsen",
+        "published": "2026-11-30T05:01:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Konstant, massivt elforbrug i et vejrafhængigt elnet: Regeringen står over for en umulig datacenter-ligning",
+        "url": "https://www.version2.dk/artikel/konstant-massivt-elforbrug-i-et-vejrafhaengigt-elnet-regeringen-staar-over-en-umulig-datacenter",
+        "source": "Version2",
+        "published": "2026-11-30T04:00:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Så meget strøm kræver Danmarks nye datacentre: Men én tech-gigant klapper i",
+        "url": "https://www.version2.dk/artikel/saa-meget-stroem-kraever-danmarks-nye-datacentre-men-en-tech-gigant-klapper-i",
+        "source": "Version2",
+        "published": "2026-11-30T04:00:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Fra historisk krigsskib til lgbt+-museum: Disse lokale initiativer får del i finanslovens millioner",
         "url": "https://borsen.dk/nyheder/politik/fra-historisk-krigsskib-til-lgbt-museum-disse-lokale-initiativer-far-del-i-finanslovens-millioner",
         "source": "Børsen",
         "published": "2026-11-29T18:15:00Z",
@@ -328,20 +333,6 @@
         ]
       },
       {
-        "title": "Kinas krigsmaskine får gratis læring af Ukrainekrigen",
-        "url": "https://borsen.dk/nyheder/opinion/kinas-krigsmaskine-far-gratis-laering-af-ukrainekrigen",
-        "source": "Børsen",
-        "published": "2026-11-28T12:00:10Z",
-        "stocks": []
-      },
-      {
-        "title": "Databrud kan have ramt 30.000 kunder hos elnetselskab",
-        "url": "https://borsen.dk/nyheder/samfund/databrud-kan-have-ramt-30000-kunder-hos-elnetselskab",
-        "source": "Børsen",
-        "published": "2026-11-28T09:37:50Z",
-        "stocks": []
-      },
-      {
         "title": "AI-giganternes talcirkus slår sprækker: Under overfladen lugter det af ny finanskrise",
         "url": "https://www.version2.dk/artikel/ai-giganternes-talcirkus-slaar-spraekker-under-overfladen-lugter-det-af-ny-finanskrise",
         "source": "Version2",
@@ -385,31 +376,58 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Blogindlæg: Meshcore #2",
-        "url": "https://www.version2.dk/holdning/meshcore-2",
-        "source": "Version2",
-        "published": "2026-11-27T21:37:36Z",
-        "stocks": []
-      },
-      {
-        "title": "Jensen Huangs vanvittige comeback beviser, at AI lige nu er utæmmelig",
-        "url": "https://www.version2.dk/artikel/jensen-huangs-vanvittige-comeback-beviser-ai-lige-nu-er-utaemmelig",
-        "source": "Version2",
-        "published": "2026-11-27T10:30:00Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
       }
     ],
     "society": [
+      {
+        "title": "Første udlænding fuldfører besøg på kinesisk rumstation",
+        "url": "https://www.dr.dk/nyheder/seneste/foerste-udlaending-fuldfoerer-besoeg-paa-kinesisk-rumstation",
+        "source": "DR",
+        "published": "2026-11-30T07:54:52Z",
+        "stocks": []
+      },
+      {
+        "title": "Franske ultraløbere anholdt for at krydse geoglyf i Chile",
+        "url": "https://www.dr.dk/nyheder/seneste/franske-ultraloebere-anholdt-krydse-geoglyf-i-chile",
+        "source": "DR",
+        "published": "2026-11-30T07:09:28Z",
+        "stocks": []
+      },
+      {
+        "title": "Ærter fra frost tilbagekaldes",
+        "url": "https://www.dr.dk/nyheder/seneste/aerter-fra-frost-tilbagekaldes",
+        "source": "DR",
+        "published": "2026-11-30T07:01:48Z",
+        "stocks": []
+      },
+      {
+        "title": "Tøjarbejdere i Bangladesh er tilbage på job efter ugers protest",
+        "url": "https://www.dr.dk/nyheder/seneste/toejarbejdere-i-bangladesh-er-tilbage-paa-job-efter-ugers-protest",
+        "source": "DR",
+        "published": "2026-11-30T06:28:11Z",
+        "stocks": []
+      },
+      {
+        "title": "Flytrafik midlertidigt indstillet i polsk lufthavn",
+        "url": "https://www.dr.dk/nyheder/seneste/flytrafik-midlertidigt-indstillet-i-polsk-lufthavn",
+        "source": "DR",
+        "published": "2026-11-30T05:44:16Z",
+        "stocks": []
+      },
+      {
+        "title": "Kommende kvindefængsel sendt i udbud",
+        "url": "https://www.dr.dk/nyheder/seneste/kommende-kvindefaengsel-sendt-i-udbud",
+        "source": "DR",
+        "published": "2026-11-30T05:43:03Z",
+        "stocks": []
+      },
+      {
+        "title": "Jordskælv på 7,5 rammer Alaska",
+        "url": "https://www.dr.dk/nyheder/seneste/jordskaelv-paa-7-5-rammer-alaska",
+        "source": "DR",
+        "published": "2026-11-30T05:19:51Z",
+        "stocks": []
+      },
       {
         "title": "Aalborg kørt over af Fredericia",
         "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=12946301#liveblog-embed",
@@ -443,55 +461,6 @@
         "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12944254#liveblog-embed",
         "source": "DR",
         "published": "2026-11-29T16:54:35Z",
-        "stocks": []
-      },
-      {
-        "title": "Schweiz stemmer ja til lempelse af våbeneksport",
-        "url": "https://www.dr.dk/nyheder/seneste/schweiz-stemmer-ja-til-lempelse-af-vaabeneksport",
-        "source": "DR",
-        "published": "2026-11-29T16:38:04Z",
-        "stocks": []
-      },
-      {
-        "title": "Thomas Franks problemer i Premier League-comeback fortsætter",
-        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12943067#liveblog-embed",
-        "source": "DR",
-        "published": "2026-11-29T16:08:50Z",
-        "stocks": []
-      },
-      {
-        "title": "'Betydelige uenigheder' mellem Eisenkot og Netanyahu",
-        "url": "https://www.dr.dk/nyheder/seneste/betydelige-uenigheder-mellem-eisenkot-og-netanyahu",
-        "source": "DR",
-        "published": "2026-11-29T14:22:00Z",
-        "stocks": []
-      },
-      {
-        "title": "En kvart million har skrevet under på, at populær Netflix-serie bør fjernes",
-        "url": "https://www.dr.dk/nyheder/seneste/en-kvart-million-har-skrevet-under-paa-populaer-netflix-serie-boer-fjernes",
-        "source": "DR",
-        "published": "2026-11-29T13:44:51Z",
-        "stocks": []
-      },
-      {
-        "title": "Så har kongefamilien tændt første lys i adventskransen",
-        "url": "https://www.dr.dk/nyheder/seneste/saa-har-kongefamilien-taendt-foerste-lys-i-adventskransen",
-        "source": "DR",
-        "published": "2026-11-29T13:21:01Z",
-        "stocks": []
-      },
-      {
-        "title": "6.000 er nu døde af ebola i DR Congo",
-        "url": "https://www.dr.dk/nyheder/seneste/6-000-er-nu-doede-af-ebola-i-dr-congo",
-        "source": "DR",
-        "published": "2026-11-29T12:24:07Z",
-        "stocks": []
-      },
-      {
-        "title": "To sigtede i sag om Pokémon-røveri er blevet løsladt",
-        "url": "https://www.dr.dk/nyheder/seneste/sigtede-i-sag-om-pokemon-roeveri-er-blevet-loesladt",
-        "source": "DR",
-        "published": "2026-11-29T11:34:24Z",
         "stocks": []
       }
     ]
