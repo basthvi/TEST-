@@ -418,3 +418,48 @@ h1 {
   .market-grid { grid-template-columns: 1fr; gap: 0; }
   .stocks-panel { margin: 0 3.7% 46px; }
 }
+
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+.portfolio { margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+.portfolio-title-row { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; }
+.portfolio-title-row h3 { margin: 0; color: var(--ink); font-family: 'Manrope', sans-serif; font-size: 16px; font-weight: 600; letter-spacing: -.03em; }
+.portfolio-title-row span { color: var(--muted); font-size: 9px; }
+.portfolio-search { display: flex; gap: 7px; margin-top: 13px; }
+.portfolio-search input { width: 100%; min-width: 0; padding: 10px 11px; border: 1px solid var(--line); border-radius: 3px; color: var(--ink); background: #fffef8; font: inherit; font-size: 11px; }
+.portfolio-search button, .search-result button { flex: 0 0 auto; padding: 9px 12px; border: 1px solid #34564a; border-radius: 3px; color: #fffef8; background: #34564a; font: inherit; font-size: 10px; cursor: pointer; }
+.portfolio-search button:hover, .search-result button:hover:not(:disabled) { background: #23453c; }
+.portfolio-search-results { max-height: 220px; overflow-y: auto; }
+.search-result { display: flex; align-items: center; justify-content: space-between; gap: 9px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.search-result-text { display: flex; min-width: 0; flex-direction: column; gap: 4px; }
+.search-result-text strong { overflow: hidden; color: #23453c; font-family: 'Manrope', sans-serif; font-size: 10px; text-overflow: ellipsis; white-space: nowrap; }
+.search-result-text span { overflow: hidden; color: #87958c; font-size: 8px; text-overflow: ellipsis; white-space: nowrap; }
+.search-result button { padding: 7px 9px; font-size: 9px; }
+.search-result button:disabled { border-color: #dce2d9; color: #78887f; background: #ebece3; cursor: default; }
+.portfolio-help, .portfolio-privacy { margin: 11px 0; color: #87958c; font-size: 9px; line-height: 1.55; }
+.portfolio-summary { margin: 12px 0 0; padding: 10px; border-radius: 3px; color: #23453c; background: #edf0e8; font-size: 10px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.portfolio-holdings { margin-top: 8px; }
+.portfolio-empty { margin: 0; padding: 12px 0; color: var(--muted); font-size: 10px; line-height: 1.55; }
+.holding { padding: 12px 0; border-bottom: 1px solid var(--line); }
+.holding-header { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.holding-identity { display: flex; min-width: 0; flex-direction: column; gap: 4px; }
+.holding-identity strong { color: #23453c; font-family: 'Manrope', sans-serif; font-size: 10px; line-height: 1.4; }
+.holding-identity span { color: #87958c; font-size: 8px; }
+.holding-remove { padding: 3px 0 3px 7px; border: 0; color: #8a7165; background: transparent; font: inherit; font-size: 9px; cursor: pointer; }
+.holding-remove:hover { color: #9f493e; text-decoration: underline; }
+.holding-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+.holding-fields label { display: flex; flex-direction: column; gap: 5px; color: #77877d; font-size: 8px; }
+.holding-fields input { width: 100%; min-width: 0; padding: 7px 8px; border: 1px solid var(--line); border-radius: 3px; color: var(--ink); background: #fffef8; font: inherit; font-size: 10px; font-variant-numeric: tabular-nums; }
+.holding-market-value { margin: 8px 0 0; color: #477d5b; font-size: 9px; font-variant-numeric: tabular-nums; }
+@media (max-width: 420px) {
+  .stocks-panel { padding: 18px 14px 16px; }
+}
