@@ -51,6 +51,7 @@
         </div>
       </section>
 
+      <section class="market-grid" aria-label="Dagens overblik">
       <section class="news-section" aria-labelledby="news-title">
         <div class="section-heading">
           <div>
@@ -69,6 +70,26 @@
           <p class="news-empty">Henter nyheder…</p>
         </div>
         <p class="news-note">Kun overskrifter vises her. Aktiekoblinger er mulige temaer, ikke en kursprognose. Vælg en overskrift for at læse artiklen hos kilden.</p>
+      </section>
+        <aside class="stocks-panel" aria-labelledby="stocks-title">
+          <div class="stocks-heading">
+            <div>
+              <p class="section-kicker">MARKEDSOVERBLIK</p>
+              <h2 id="stocks-title">Aktier</h2>
+            </div>
+            <span class="stocks-live"><span class="stocks-live-dot"></span> Kurser</span>
+          </div>
+          <p class="stocks-intro">Følg udvalgte selskaber på tværs af teknologi og det danske marked.</p>
+          <div class="stocks-tabs" role="tablist" aria-label="Vælg aktieområde">
+            <button class="stocks-tab is-active" id="stocks-tab-tech" type="button" role="tab" aria-selected="true" aria-controls="stocks-list" data-stock-group="technology">Teknologi</button>
+            <button class="stocks-tab" id="stocks-tab-denmark" type="button" role="tab" aria-selected="false" aria-controls="stocks-list" data-stock-group="denmark">Danmark</button>
+            <button class="stocks-tab" id="stocks-tab-all" type="button" role="tab" aria-selected="false" aria-controls="stocks-list" data-stock-group="all">Alle</button>
+          </div>
+          <div class="stocks-list" id="stocks-list" role="tabpanel" aria-live="polite" aria-labelledby="stocks-tab-tech">
+            <p class="stocks-empty">Henter kurser…</p>
+          </div>
+          <p class="stocks-note">Kursdata leveres af Yahoo Finance og kan være forsinket. Dette er et markedsblik, ikke investeringsrådgivning.</p>
+        </aside>
       </section>
 
       <footer class="footer">
