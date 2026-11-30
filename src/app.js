@@ -140,6 +140,7 @@ const stocks = [
   { symbol: 'AAPL', name: 'Apple', exchange: 'NASDAQ', group: 'technology', url: 'https://finance.yahoo.com/quote/AAPL/' },
   { symbol: 'NVO.CO', name: 'Novo Nordisk', exchange: 'Nasdaq Copenhagen', group: 'denmark', url: 'https://finance.yahoo.com/quote/NVO.CO/' },
   { symbol: 'DANSKE.CO', name: 'Danske Bank', exchange: 'Nasdaq Copenhagen', group: 'denmark', url: 'https://finance.yahoo.com/quote/DANSKE.CO/' },
+  { symbol: 'DKIGI.CO', name: 'Danske Invest Global Indeks', exchange: 'Nasdaq Copenhagen · ISIN DK0010263052', group: 'denmark', url: 'https://finance.yahoo.com/quote/DKIGI.CO/' },
 ];
 const stockList = document.querySelector('#stocks-list');
 const stocksStatus = document.querySelector('.stocks-live');
@@ -236,4 +237,211 @@ Promise.allSettled(stocks.map(loadStockQuote)).then((results) => {
   }
   renderStocks(stockTabs.find((tab) => tab.classList.contains('is-active'))?.dataset.stockGroup ?? 'technology');
 });
+
+const portfolioForm = document.querySelector('#portfolio-search-form');
+const portfolioSearch = document.querySelector('#portfolio-search');
+const searchResults = document.querySelector('#portfolio-search-results');
+const portfolioHoldings = document.querySelector('#portfolio-holdings');
+const portfolioSummary = document.querySelector('#portfolio-summary');
+const portfolioCount = document.querySelector('#portfolio-count');
+const portfolioStorageKey = 'morgenbrief-portfolio-v1';
+const defaultFund = {
+  symbol: 'DKIGI.CO',
+  name: 'Danske Invest Global Indeks, klasse DKK d',
+  exchange: 'Nasdaq Copenhagen',
+  isin: 'DK0010263052',
+  quoteType: 'MUTUALFUND',
+  url: 'https://finance.yahoo.com/quote/DKIGI.CO/',
+};
+let portfolio = loadPortfolio();
+let searchTimer;
+
+function loadPortfolio() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(portfolioStorageKey) ?? '[]');
+    return Array.isArray(saved) ? saved.filter((item) =>
+      typeof item.symbol === 'string' && Number.isFinite(Number(item.units)) && Number.isFinite(Number(item.costTotal)),
+    ) : [];
+  } catch {
+    return [];
+  }
+}
+
+function savePortfolio() {
+  try {
+    localStorage.setItem(portfolioStorageKey, JSON.stringify(portfolio));
+  } catch {
+    // Keep the page usable if browser storage is disabled.
+  }
+}
+
+function formatDkk(amount) {
+  return new Intl.NumberFormat('da-DK', { style: 'currency', currency: 'DKK', maximumFractionDigits: 2 }).format(amount);
+}
+
+function renderPortfolio() {
+  portfolioHoldings.replaceChildren();
+  portfolioCount.textContent = `${portfolio.length} ${portfolio.length === 1 ? 'position' : 'positioner'}`;
+  portfolioSummary.textContent = `Samlet købsbeløb: ${formatDkk(portfolio.reduce((sum, item) => sum + Number(item.costTotal || 0), 0))}`;
+
+  if (!portfolio.length) {
+    const empty = document.createElement('p');
+    empty.className = 'portfolio-empty';
+    empty.textContent = 'Søg efter en aktie eller fond for at tilføje din første position.';
+    portfolioHoldings.append(empty);
+    return;
+  }
+
+  portfolio.forEach((item, index) => {
+    const row = document.createElement('article');
+    row.className = 'holding';
+    const header = document.createElement('div');
+    header.className = 'holding-header';
+    const identity = document.createElement('div');
+    identity.className = 'holding-identity';
+    const name = document.createElement('strong');
+    name.textContent = item.name;
+    const symbol = document.createElement('span');
+    symbol.textContent = item.isin ? `${item.symbol} · ISIN ${item.isin}` : item.symbol;
+    identity.append(name, symbol);
+    const remove = document.createElement('button');
+    remove.className = 'holding-remove';
+    remove.type = 'button';
+    remove.textContent = 'Fjern';
+    remove.setAttribute('aria-label', `Fjern ${item.name} fra porteføljen`);
+    remove.addEventListener('click', () => {
+      portfolio.splice(index, 1);
+      savePortfolio();
+      renderPortfolio();
+    });
+    header.append(identity, remove);
+
+    const fields = document.createElement('div');
+    fields.className = 'holding-fields';
+    const unitsLabel = document.createElement('label');
+    unitsLabel.textContent = 'Antal styk';
+    const unitsInput = document.createElement('input');
+    unitsInput.type = 'number';
+    unitsInput.min = '0';
+    unitsInput.step = 'any';
+    unitsInput.inputMode = 'decimal';
+    unitsInput.value = item.units;
+    unitsInput.setAttribute('aria-label', `Antal styk af ${item.name}`);
+    unitsLabel.append(unitsInput);
+
+    const costLabel = document.createElement('label');
+    costLabel.textContent = 'Købt for i alt (DKK)';
+    const costInput = document.createElement('input');
+    costInput.type = 'number';
+    costInput.min = '0';
+    costInput.step = '0.01';
+    costInput.inputMode = 'decimal';
+    costInput.value = item.costTotal;
+    costInput.setAttribute('aria-label', `Samlet købsbeløb for ${item.name} i kroner`);
+    costLabel.append(costInput);
+    const saveInputs = () => {
+      const units = Number(unitsInput.value);
+      const costTotal = Number(costInput.value);
+      if (!Number.isFinite(units) || units < 0 || !Number.isFinite(costTotal) || costTotal < 0) return;
+      portfolio[index] = { ...portfolio[index], units, costTotal };
+      savePortfolio();
+      renderPortfolio();
+    };
+    unitsInput.addEventListener('change', saveInputs);
+    costInput.addEventListener('change', saveInputs);
+    fields.append(unitsLabel, costLabel);
+
+    row.append(header, fields);
+    const quote = stockQuotes.get(item.symbol);
+    if (quote) {
+      const marketValue = document.createElement('p');
+      marketValue.className = 'holding-market-value';
+      marketValue.textContent = `Værdi efter seneste kurs: ${formatStockPrice(quote.price * Number(item.units), quote.currency)}`;
+      row.append(marketValue);
+    }
+    portfolioHoldings.append(row);
+  });
+}
+
+function renderSearchResults(items, message = '') {
+  searchResults.replaceChildren();
+  if (!items.length) {
+    if (message) {
+      const empty = document.createElement('p');
+      empty.className = 'portfolio-empty';
+      empty.textContent = message;
+      searchResults.append(empty);
+    }
+    return;
+  }
+  items.slice(0, 8).forEach((item) => {
+    const row = document.createElement('div');
+    row.className = 'search-result';
+    row.setAttribute('role', 'option');
+    const textBlock = document.createElement('span');
+    textBlock.className = 'search-result-text';
+    const name = document.createElement('strong');
+    name.textContent = item.name;
+    const detail = document.createElement('span');
+    detail.textContent = [item.symbol, item.exchange, item.isin ? `ISIN ${item.isin}` : ''].filter(Boolean).join(' · ');
+    textBlock.append(name, detail);
+    const add = document.createElement('button');
+    add.type = 'button';
+    add.textContent = portfolio.some((holding) => holding.symbol === item.symbol) ? 'Tilføjet' : 'Tilføj';
+    add.disabled = portfolio.some((holding) => holding.symbol === item.symbol);
+    add.addEventListener('click', async () => {
+      if (portfolio.some((holding) => holding.symbol === item.symbol)) return;
+      portfolio.push({ ...item, units: 0, costTotal: 0 });
+      savePortfolio();
+      renderPortfolio();
+      add.textContent = 'Tilføjet';
+      add.disabled = true;
+      await loadStockQuote(item).catch(() => {});
+      renderPortfolio();
+      renderStocks(stockTabs.find((tab) => tab.classList.contains('is-active'))?.dataset.stockGroup ?? 'technology');
+    });
+    row.append(textBlock, add);
+    searchResults.append(row);
+  });
+}
+
+async function searchPortfolioSymbols(query) {
+  const trimmed = query.trim();
+  if (trimmed.length < 2) {
+    renderSearchResults([], '');
+    return;
+  }
+  const localMatches = /global|dkigi|dk0010263052/i.test(trimmed) ? [defaultFund] : [];
+  renderSearchResults(localMatches);
+  try {
+    const searchUrl = `https://query1.finance.yahoo.com/v1/finance/search?q=${encodeURIComponent(trimmed)}&quotesCount=8&newsCount=0`;
+    const response = await fetch(`https://proxy.cors.dev/${searchUrl}`, { cache: 'no-store', credentials: 'omit' });
+    if (!response.ok) throw new Error('Søgningen kunne ikke gennemføres');
+    const payload = await response.json();
+    const matches = (payload.quotes ?? [])
+      .filter((quote) => ['EQUITY', 'ETF', 'MUTUALFUND'].includes(quote.quoteType) && quote.symbol)
+      .map((quote) => ({
+        symbol: quote.symbol,
+        name: quote.longname ?? quote.shortname ?? quote.symbol,
+        exchange: quote.exchDisp ?? quote.exchange ?? '',
+        quoteType: quote.quoteType,
+        url: `https://finance.yahoo.com/quote/${encodeURIComponent(quote.symbol)}/`,
+      }));
+    const combined = [...localMatches, ...matches.filter((item) => !localMatches.some((known) => known.symbol === item.symbol))];
+    renderSearchResults(combined, combined.length ? '' : 'Ingen aktier eller fonde fundet.');
+  } catch {
+    renderSearchResults(localMatches, localMatches.length ? '' : 'Søgningen er midlertidigt utilgængelig. Prøv igen senere.');
+  }
+}
+
+portfolioForm.addEventListener('submit', (event) => {
+  event.preventDefault();
+  window.clearTimeout(searchTimer);
+  searchPortfolioSymbols(portfolioSearch.value);
+});
+portfolioSearch.addEventListener('input', () => {
+  window.clearTimeout(searchTimer);
+  searchTimer = window.setTimeout(() => searchPortfolioSymbols(portfolioSearch.value), 350);
+});
+renderPortfolio();
 
