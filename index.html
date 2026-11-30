@@ -89,6 +89,22 @@
             <p class="stocks-empty">Henter kurser…</p>
           </div>
           <p class="stocks-note">Kursdata leveres af Yahoo Finance og kan være forsinket. Dette er et markedsblik, ikke investeringsrådgivning.</p>
+          <section class="portfolio" aria-labelledby="portfolio-title">
+            <div class="portfolio-title-row">
+              <h3 id="portfolio-title">Min portefølje</h3>
+              <span id="portfolio-count">0 positioner</span>
+            </div>
+            <form id="portfolio-search-form" class="portfolio-search" role="search">
+              <label class="visually-hidden" for="portfolio-search">Søg efter aktie eller fond</label>
+              <input id="portfolio-search" name="q" type="search" autocomplete="off" placeholder="Søg på navn eller ticker…" minlength="2" />
+              <button type="submit">Søg</button>
+            </form>
+            <div id="portfolio-search-results" class="portfolio-search-results" role="listbox" aria-label="Søgeresultater"></div>
+            <p class="portfolio-help">Vælg en aktie eller fond, og indtast antal samt samlet købsbeløb i DKK.</p>
+            <p id="portfolio-summary" class="portfolio-summary">Samlet købsbeløb: 0 kr.</p>
+            <div id="portfolio-holdings" class="portfolio-holdings" aria-live="polite"></div>
+            <p class="portfolio-privacy">Beholdningen gemmes kun i denne browser på denne enhed.</p>
+          </section>
         </aside>
       </section>
 
