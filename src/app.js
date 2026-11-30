@@ -244,7 +244,8 @@ const searchResults = document.querySelector('#portfolio-search-results');
 const portfolioHoldings = document.querySelector('#portfolio-holdings');
 const portfolioSummary = document.querySelector('#portfolio-summary');
 const portfolioCount = document.querySelector('#portfolio-count');
-const portfolioStorageKey = 'morgenbrief-portfolio-v1';
+const portfolioStorageKey = 'morgenbrief-portfolio-v2';
+const legacyPortfolioStorageKey = 'morgenbrief-portfolio-v1';
 const defaultFund = {
   symbol: 'DKIGI.CO',
   name: 'Danske Invest Global Indeks, klasse DKK d',
@@ -255,13 +256,34 @@ const defaultFund = {
 };
 let portfolio = loadPortfolio();
 let searchTimer;
+let searchRequest = 0;
+const historyCache = new Map();
+const historicalPrices = new Map();
+const todayInCopenhagen = new Intl.DateTimeFormat('en-CA', {
+  timeZone,
+  year: 'numeric',
+  month: '2-digit',
+  day: '2-digit',
+}).format(new Date());
 
 function loadPortfolio() {
   try {
-    const saved = JSON.parse(localStorage.getItem(portfolioStorageKey) ?? '[]');
-    return Array.isArray(saved) ? saved.filter((item) =>
-      typeof item.symbol === 'string' && Number.isFinite(Number(item.units)) && Number.isFinite(Number(item.costTotal)),
-    ) : [];
+    const saved = localStorage.getItem(portfolioStorageKey);
+    if (saved !== null) {
+      const parsed = JSON.parse(saved);
+      return Array.isArray(parsed) ? parsed.filter((item) =>
+        typeof item.symbol === 'string' && Array.isArray(item.lots),
+      ) : [];
+    }
+    const legacy = JSON.parse(localStorage.getItem(legacyPortfolioStorageKey) ?? '[]');
+    return Array.isArray(legacy) ? legacy.filter((item) => typeof item.symbol === 'string').map((item) => ({
+      ...item,
+      lots: [{
+        date: '',
+        units: Number(item.units) || 0,
+        legacyCost: Number(item.costTotal) || 0,
+      }],
+    })) : [];
   } catch {
     return [];
   }
@@ -275,14 +297,61 @@ function savePortfolio() {
   }
 }
 
-function formatDkk(amount) {
-  return new Intl.NumberFormat('da-DK', { style: 'currency', currency: 'DKK', maximumFractionDigits: 2 }).format(amount);
+function localHistoryDate(timestamp, exchangeTimeZone) {
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: exchangeTimeZone || timeZone,
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(new Date(timestamp * 1000));
+}
+
+function getHistoricalPrice(item, date) {
+  const cacheKey = `${item.symbol}:${date}`;
+  if (historyCache.has(cacheKey)) return historyCache.get(cacheKey);
+
+  const request = (async () => {
+    const selectedDay = new Date(`${date}T00:00:00Z`);
+    if (Number.isNaN(selectedDay.getTime()) || date > todayInCopenhagen) return null;
+    const period1 = Math.floor((selectedDay.getTime() - 8 * 24 * 60 * 60 * 1000) / 1000);
+    const period2 = Math.floor((selectedDay.getTime() + 2 * 24 * 60 * 60 * 1000) / 1000);
+    const endpoint = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(item.symbol)}?period1=${period1}&period2=${period2}&interval=1d&events=history`;
+    const response = await fetch(`https://proxy.cors.dev/${endpoint}`, { cache: 'no-store', credentials: 'omit' });
+    if (!response.ok) throw new Error('Historical price unavailable');
+    const payload = await response.json();
+    const result = payload.chart?.result?.[0];
+    const timestamps = result?.timestamp ?? [];
+    const closes = result?.indicators?.quote?.[0]?.close ?? [];
+    const exchangeTimeZone = result?.meta?.exchangeTimezoneName;
+    const bars = timestamps.map((timestamp, index) => ({
+      date: localHistoryDate(timestamp, exchangeTimeZone),
+      price: closes[index],
+    })).filter((bar) => typeof bar.price === 'number' && bar.date <= date);
+    if (!bars.length) return null;
+    const nearest = bars[bars.length - 1];
+    const gapDays = (selectedDay.getTime() - new Date(`${nearest.date}T00:00:00Z`).getTime()) / (24 * 60 * 60 * 1000);
+    if (gapDays > 7) return null;
+    return { ...nearest, currency: result?.meta?.currency };
+  })();
+
+  historyCache.set(cacheKey, request);
+  return request;
+}
+
+function showHistoricalPrices(item) {
+  const requests = item.lots
+    .filter((lot) => lot.date && Number(lot.units) > 0)
+    .map(async (lot) => {
+      const price = await getHistoricalPrice(item, lot.date).catch(() => null);
+      historicalPrices.set(`${item.symbol}:${lot.date}`, price);
+    });
+  return Promise.allSettled(requests);
 }
 
 function renderPortfolio() {
   portfolioHoldings.replaceChildren();
   portfolioCount.textContent = `${portfolio.length} ${portfolio.length === 1 ? 'position' : 'positioner'}`;
-  portfolioSummary.textContent = `Samlet købsbeløb: ${formatDkk(portfolio.reduce((sum, item) => sum + Number(item.costTotal || 0), 0))}`;
+  portfolioSummary.textContent = 'Historisk kurs bruges på købsdatoen. Weekend og helligdage bruger seneste foregående handelsdag.';
 
   if (!portfolio.length) {
     const empty = document.createElement('p');
@@ -292,7 +361,7 @@ function renderPortfolio() {
     return;
   }
 
-  portfolio.forEach((item, index) => {
+  portfolio.forEach((item, positionIndex) => {
     const row = document.createElement('article');
     row.className = 'holding';
     const header = document.createElement('div');
@@ -310,53 +379,118 @@ function renderPortfolio() {
     remove.textContent = 'Fjern';
     remove.setAttribute('aria-label', `Fjern ${item.name} fra porteføljen`);
     remove.addEventListener('click', () => {
-      portfolio.splice(index, 1);
+      portfolio.splice(positionIndex, 1);
       savePortfolio();
       renderPortfolio();
     });
     header.append(identity, remove);
 
-    const fields = document.createElement('div');
-    fields.className = 'holding-fields';
-    const unitsLabel = document.createElement('label');
-    unitsLabel.textContent = 'Antal styk';
-    const unitsInput = document.createElement('input');
-    unitsInput.type = 'number';
-    unitsInput.min = '0';
-    unitsInput.step = 'any';
-    unitsInput.inputMode = 'decimal';
-    unitsInput.value = item.units;
-    unitsInput.setAttribute('aria-label', `Antal styk af ${item.name}`);
-    unitsLabel.append(unitsInput);
+    const lots = Array.isArray(item.lots) ? item.lots : [];
+    let computedCost = 0;
+    let hasUnpricedLot = false;
+    const currency = stockQuotes.get(item.symbol)?.currency ?? historicalPrices.get(`${item.symbol}:${lots.find((lot) => lot.date)?.date ?? ''}`)?.currency;
+    lots.forEach((lot, lotIndex) => {
+      const lotRow = document.createElement('div');
+      lotRow.className = 'holding-lot';
+      const dateLabel = document.createElement('label');
+      dateLabel.textContent = 'Købsdato';
+      const dateInput = document.createElement('input');
+      dateInput.type = 'date';
+      dateInput.max = todayInCopenhagen;
+      dateInput.value = lot.date ?? '';
+      dateInput.setAttribute('aria-label', `Købsdato for ${item.name}, køb ${lotIndex + 1}`);
+      dateLabel.append(dateInput);
 
-    const costLabel = document.createElement('label');
-    costLabel.textContent = 'Købt for i alt (DKK)';
-    const costInput = document.createElement('input');
-    costInput.type = 'number';
-    costInput.min = '0';
-    costInput.step = '0.01';
-    costInput.inputMode = 'decimal';
-    costInput.value = item.costTotal;
-    costInput.setAttribute('aria-label', `Samlet købsbeløb for ${item.name} i kroner`);
-    costLabel.append(costInput);
-    const saveInputs = () => {
-      const units = Number(unitsInput.value);
-      const costTotal = Number(costInput.value);
-      if (!Number.isFinite(units) || units < 0 || !Number.isFinite(costTotal) || costTotal < 0) return;
-      portfolio[index] = { ...portfolio[index], units, costTotal };
+      const unitsLabel = document.createElement('label');
+      unitsLabel.textContent = 'Antal styk';
+      const unitsInput = document.createElement('input');
+      unitsInput.type = 'number';
+      unitsInput.min = '0';
+      unitsInput.step = 'any';
+      unitsInput.inputMode = 'decimal';
+      unitsInput.value = lot.units ?? 0;
+      unitsInput.setAttribute('aria-label', `Antal styk af ${item.name}, køb ${lotIndex + 1}`);
+      unitsLabel.append(unitsInput);
+
+      const saveLot = () => {
+        const current = portfolio[positionIndex]?.lots?.[lotIndex];
+        if (!current) return;
+        const units = Number(unitsInput.value);
+        const date = dateInput.value;
+        if (!Number.isFinite(units) || units < 0 || date > todayInCopenhagen) return;
+        current.date = date;
+        current.units = units;
+        delete current.legacyCost;
+        savePortfolio();
+        renderPortfolio();
+        if (date && units > 0) {
+          showHistoricalPrices(portfolio[positionIndex]).then(renderPortfolio);
+        }
+      };
+      dateInput.addEventListener('change', saveLot);
+      unitsInput.addEventListener('change', saveLot);
+
+      const removeLot = document.createElement('button');
+      removeLot.type = 'button';
+      removeLot.className = 'holding-remove lot-remove';
+      removeLot.textContent = 'Fjern køb';
+      removeLot.setAttribute('aria-label', `Fjern køb ${lotIndex + 1} af ${item.name}`);
+      removeLot.addEventListener('click', () => {
+        portfolio[positionIndex].lots.splice(lotIndex, 1);
+        savePortfolio();
+        renderPortfolio();
+      });
+      lotRow.append(dateLabel, unitsLabel, removeLot);
+
+      const priceLine = document.createElement('p');
+      priceLine.className = 'holding-market-value';
+      const legacyCost = Number(lot.legacyCost);
+      if (!lot.date && legacyCost > 0) {
+        priceLine.textContent = `Tidligere indtastet købsbeløb: ${formatStockPrice(legacyCost, 'DKK')} · tilføj en dato for at beregne kursen`;
+      } else if (!lot.date) {
+        priceLine.textContent = 'Vælg købsdato for at hente historisk kurs.';
+      } else {
+        const historical = historicalPrices.get(`${item.symbol}:${lot.date}`);
+        if (historical && Number(lot.units) > 0) {
+          const cost = historical.price * Number(lot.units);
+          computedCost += cost;
+          priceLine.textContent = `Kurs ${historical.date}: ${formatStockPrice(historical.price, historical.currency)} · Købsværdi: ${formatStockPrice(cost, historical.currency)}`;
+        } else if (historical === null) {
+          hasUnpricedLot = true;
+          priceLine.textContent = 'Historisk kurs kunne ikke findes for denne dato.';
+        } else {
+          hasUnpricedLot = true;
+          priceLine.textContent = 'Henter historisk kurs…';
+        }
+      }
+      row.append(lotRow, priceLine);
+    });
+
+    const addLot = document.createElement('button');
+    addLot.type = 'button';
+    addLot.className = 'holding-add-lot';
+    addLot.textContent = '+ Tilføj køb';
+    addLot.addEventListener('click', () => {
+      portfolio[positionIndex].lots.push({ date: '', units: 0 });
       savePortfolio();
       renderPortfolio();
-    };
-    unitsInput.addEventListener('change', saveInputs);
-    costInput.addEventListener('change', saveInputs);
-    fields.append(unitsLabel, costLabel);
+    });
+    row.prepend(header);
+    row.append(addLot);
 
-    row.append(header, fields);
-    const quote = stockQuotes.get(item.symbol);
-    if (quote) {
+    if (lots.length && !hasUnpricedLot && lots.some((lot) => lot.date && Number(lot.units) > 0)) {
+      const total = document.createElement('p');
+      total.className = 'holding-total';
+      total.textContent = `Samlet købsbeløb: ${formatStockPrice(computedCost, currency)}`;
+      row.append(total);
+    }
+
+    const marketQuote = stockQuotes.get(item.symbol);
+    const totalUnits = lots.reduce((sum, lot) => sum + Number(lot.units || 0), 0);
+    if (marketQuote && totalUnits > 0) {
       const marketValue = document.createElement('p');
-      marketValue.className = 'holding-market-value';
-      marketValue.textContent = `Værdi efter seneste kurs: ${formatStockPrice(quote.price * Number(item.units), quote.currency)}`;
+      marketValue.className = 'holding-current-value';
+      marketValue.textContent = `Værdi efter seneste kurs: ${formatStockPrice(marketQuote.price * totalUnits, marketQuote.currency)}`;
       row.append(marketValue);
     }
     portfolioHoldings.append(row);
@@ -389,16 +523,17 @@ function renderSearchResults(items, message = '') {
     add.type = 'button';
     add.textContent = portfolio.some((holding) => holding.symbol === item.symbol) ? 'Tilføjet' : 'Tilføj';
     add.disabled = portfolio.some((holding) => holding.symbol === item.symbol);
-    add.addEventListener('click', async () => {
+    add.addEventListener('click', () => {
       if (portfolio.some((holding) => holding.symbol === item.symbol)) return;
-      portfolio.push({ ...item, units: 0, costTotal: 0 });
+      portfolio.push({ ...item, lots: [{ date: '', units: 0 }] });
       savePortfolio();
       renderPortfolio();
       add.textContent = 'Tilføjet';
       add.disabled = true;
-      await loadStockQuote(item).catch(() => {});
-      renderPortfolio();
-      renderStocks(stockTabs.find((tab) => tab.classList.contains('is-active'))?.dataset.stockGroup ?? 'technology');
+      loadStockQuote(item).catch(() => {}).then(() => {
+        renderPortfolio();
+        renderStocks(stockTabs.find((tab) => tab.classList.contains('is-active'))?.dataset.stockGroup ?? 'technology');
+      });
     });
     row.append(textBlock, add);
     searchResults.append(row);
@@ -407,6 +542,7 @@ function renderSearchResults(items, message = '') {
 
 async function searchPortfolioSymbols(query) {
   const trimmed = query.trim();
+  const requestId = ++searchRequest;
   if (trimmed.length < 2) {
     renderSearchResults([], '');
     return;
@@ -427,9 +563,11 @@ async function searchPortfolioSymbols(query) {
         quoteType: quote.quoteType,
         url: `https://finance.yahoo.com/quote/${encodeURIComponent(quote.symbol)}/`,
       }));
+    if (requestId !== searchRequest) return;
     const combined = [...localMatches, ...matches.filter((item) => !localMatches.some((known) => known.symbol === item.symbol))];
     renderSearchResults(combined, combined.length ? '' : 'Ingen aktier eller fonde fundet.');
   } catch {
+    if (requestId !== searchRequest) return;
     renderSearchResults(localMatches, localMatches.length ? '' : 'Søgningen er midlertidigt utilgængelig. Prøv igen senere.');
   }
 }
@@ -444,4 +582,7 @@ portfolioSearch.addEventListener('input', () => {
   searchTimer = window.setTimeout(() => searchPortfolioSymbols(portfolioSearch.value), 350);
 });
 renderPortfolio();
-
+portfolio.forEach((item) => {
+  showHistoricalPrices(item).then(renderPortfolio);
+  loadStockQuote(item).catch(() => {}).then(renderPortfolio);
+});
