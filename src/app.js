@@ -142,6 +142,7 @@ const stocks = [
   { symbol: 'DANSKE.CO', name: 'Danske Bank', exchange: 'Nasdaq Copenhagen', group: 'denmark', url: 'https://finance.yahoo.com/quote/DANSKE.CO/' },
 ];
 const stockList = document.querySelector('#stocks-list');
+const stocksStatus = document.querySelector('.stocks-live');
 const stockTabs = [...document.querySelectorAll('.stocks-tab')];
 const stockQuotes = new Map();
 
@@ -208,8 +209,8 @@ function renderStocks(group = 'technology') {
 stockTabs.forEach((tab) => tab.addEventListener('click', () => renderStocks(tab.dataset.stockGroup)));
 
 async function loadStockQuote(stock) {
-  const endpoint = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(stock.symbol)}?range=1d&interval=5m`;
-  const response = await fetch(endpoint, { cache: 'no-store' });
+  const endpoint = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(stock.symbol)}?range=1d&interval=1d`;
+  const response = await fetch(`https://proxy.cors.dev/${endpoint}`, { cache: 'no-store', credentials: 'omit' });
   if (!response.ok) throw new Error('Quote unavailable');
   const payload = await response.json();
   const result = payload.chart?.result?.[0];
@@ -225,7 +226,14 @@ async function loadStockQuote(stock) {
 }
 
 renderStocks('technology');
-Promise.allSettled(stocks.map(loadStockQuote)).then(() => renderStocks(
-  stockTabs.find((tab) => tab.classList.contains('is-active'))?.dataset.stockGroup ?? 'technology',
-));
+Promise.allSettled(stocks.map(loadStockQuote)).then((results) => {
+  const available = results.filter((result) => result.status === 'fulfilled').length;
+  if (stocksStatus) {
+    stocksStatus.lastChild.textContent = available
+      ? ` ${available} af ${stocks.length} kurser`
+      : ' Kurser utilgængelige';
+    stocksStatus.classList.toggle('has-error', available === 0);
+  }
+  renderStocks(stockTabs.find((tab) => tab.classList.contains('is-active'))?.dataset.stockGroup ?? 'technology');
+});
 
