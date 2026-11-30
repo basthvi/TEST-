@@ -133,3 +133,99 @@ fetch('./data/news.json', { cache: 'no-store' })
     newsUpdated.textContent = 'Nyhederne kunne ikke hentes';
     newsList.innerHTML = '<p class="news-empty">Der opstod en fejl ved hentning af nyheder. Prøv igen senere.</p>';
   });
+
+const stocks = [
+  { symbol: 'NVDA', name: 'NVIDIA', exchange: 'NASDAQ', group: 'technology', url: 'https://finance.yahoo.com/quote/NVDA/' },
+  { symbol: 'MSFT', name: 'Microsoft', exchange: 'NASDAQ', group: 'technology', url: 'https://finance.yahoo.com/quote/MSFT/' },
+  { symbol: 'AAPL', name: 'Apple', exchange: 'NASDAQ', group: 'technology', url: 'https://finance.yahoo.com/quote/AAPL/' },
+  { symbol: 'NVO.CO', name: 'Novo Nordisk', exchange: 'Nasdaq Copenhagen', group: 'denmark', url: 'https://finance.yahoo.com/quote/NVO.CO/' },
+  { symbol: 'DANSKE.CO', name: 'Danske Bank', exchange: 'Nasdaq Copenhagen', group: 'denmark', url: 'https://finance.yahoo.com/quote/DANSKE.CO/' },
+];
+const stockList = document.querySelector('#stocks-list');
+const stockTabs = [...document.querySelectorAll('.stocks-tab')];
+const stockQuotes = new Map();
+
+function formatStockPrice(value, currency) {
+  return new Intl.NumberFormat('da-DK', {
+    style: 'currency',
+    currency: currency || 'USD',
+    maximumFractionDigits: currency === 'DKK' ? 2 : 2,
+  }).format(value);
+}
+
+function renderStocks(group = 'technology') {
+  const selectedTab = stockTabs.find((tab) => tab.dataset.stockGroup === group);
+  stockTabs.forEach((tab) => {
+    const selected = tab === selectedTab;
+    tab.classList.toggle('is-active', selected);
+    tab.setAttribute('aria-selected', String(selected));
+  });
+  stockList.setAttribute('aria-labelledby', selectedTab?.id ?? 'stocks-tab-tech');
+  stockList.replaceChildren();
+
+  stocks.filter((stock) => group === 'all' || stock.group === group).forEach((stock) => {
+    const row = document.createElement('article');
+    row.className = 'stock-item';
+
+    const identity = document.createElement('div');
+    identity.className = 'stock-identity';
+    const name = document.createElement('strong');
+    name.textContent = stock.name;
+    const detail = document.createElement('span');
+    detail.textContent = `${stock.symbol} · ${stock.exchange}`;
+    identity.append(name, detail);
+
+    const quote = document.createElement('div');
+    quote.className = 'stock-quote';
+    const current = stockQuotes.get(stock.symbol);
+    if (current) {
+      const price = document.createElement('strong');
+      price.textContent = formatStockPrice(current.price, current.currency);
+      const change = document.createElement('span');
+      const positive = current.change >= 0;
+      change.className = `stock-change ${positive ? 'is-positive' : 'is-negative'}`;
+      change.textContent = `${positive ? '+' : ''}${current.change.toLocaleString('da-DK', { maximumFractionDigits: 2 })}%`;
+      quote.append(price, change);
+    } else {
+      const unavailable = document.createElement('span');
+      unavailable.className = 'stock-unavailable';
+      unavailable.textContent = 'Kurs ikke tilgængelig';
+      quote.append(unavailable);
+    }
+
+    const link = document.createElement('a');
+    link.className = 'stock-link';
+    link.href = stock.url;
+    link.target = '_blank';
+    link.rel = 'noopener noreferrer';
+    link.setAttribute('aria-label', `Se ${stock.name} hos Yahoo Finance`);
+    link.textContent = '↗';
+    row.append(identity, quote, link);
+    stockList.append(row);
+  });
+}
+
+stockTabs.forEach((tab) => tab.addEventListener('click', () => renderStocks(tab.dataset.stockGroup)));
+
+async function loadStockQuote(stock) {
+  const endpoint = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(stock.symbol)}?range=1d&interval=5m`;
+  const response = await fetch(endpoint, { cache: 'no-store' });
+  if (!response.ok) throw new Error('Quote unavailable');
+  const payload = await response.json();
+  const result = payload.chart?.result?.[0];
+  const meta = result?.meta;
+  const price = meta?.regularMarketPrice;
+  const previous = meta?.chartPreviousClose ?? meta?.previousClose;
+  if (typeof price !== 'number' || typeof previous !== 'number' || previous === 0) throw new Error('Quote unavailable');
+  stockQuotes.set(stock.symbol, {
+    price,
+    currency: meta.currency,
+    change: ((price - previous) / previous) * 100,
+  });
+}
+
+renderStocks('technology');
+Promise.allSettled(stocks.map(loadStockQuote)).then(() => renderStocks(
+  stockTabs.find((tab) => tab.classList.contains('is-active'))?.dataset.stockGroup ?? 'technology',
+));
+
