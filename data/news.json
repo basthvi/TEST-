@@ -1,12 +1,107 @@
 {
-  "updated": "2026-12-02T13:50:47Z",
+  "updated": "2026-12-03T18:06:08Z",
   "categories": {
     "economy": [
       {
-        "title": "USA-bank om 2027: Novo risikerer vækstdyk, mens Genmab stråler",
-        "url": "https://borsen.dk/nyheder/virksomheder/usa-bank-om-2027-novo-risikerer-vaekstdyk-mens-genmab-straler",
+        "title": "USA’s superrige er på vej mod et nyt mål: Nashville",
+        "url": "https://borsen.dk/nyheder/profinancialtimes/usas-superrige-er-pa-vej-mod-et-nyt-mal-nashville",
         "source": "Børsen",
-        "published": "2026-12-02T13:38:07Z",
+        "published": "2026-12-03T17:19:50Z",
+        "stocks": []
+      },
+      {
+        "title": "Aktiestatus i USA: Kryptopanik holder markedet tilbage – fokus på Nvidia og Huang-høring",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktiestatus-i-usa-kryptopanik-holder-markedet-tilbage-fokus-pa-nvidia-og-huang-horing",
+        "source": "Børsen",
+        "published": "2026-12-03T17:19:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
+      {
+        "title": "Danske privatinvestorer slog til, da Nvidia styrtdykkede",
+        "url": "https://borsen.dk/nyheder/investor/danske-privatinvestorer-slog-til-da-nvidia-styrtdykkede",
+        "source": "Børsen",
+        "published": "2026-12-03T17:04:33Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
+      {
+        "title": "Aktieluk i Europa: Sjette plusdag i træk – AI-aktierne gik i front",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-europa-sjette-plusdag-i-traek-ai-aktierne-gik-i-front",
+        "source": "Børsen",
+        "published": "2026-12-03T17:00:15Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
+      {
+        "title": "C25 i ny rekord – dansk aktie nu oppe 208 pct. siden marts",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/c25-i-ny-rekord-dansk-aktie-nu-oppe-208-pct-siden-marts",
+        "source": "Børsen",
+        "published": "2026-12-03T16:05:10Z",
+        "stocks": []
+      },
+      {
+        "title": "Pensionskæmper har skudt milliarder i forsvarsindustrien: “Et interessant marked”",
+        "url": "https://borsen.dk/nyheder/finans/pensionskaemper-har-skudt-milliarder-i-forsvarsindustrien-et-interessant-marked",
+        "source": "Børsen",
+        "published": "2026-12-03T15:58:42Z",
+        "stocks": []
+      },
+      {
+        "title": "“Cyberangreb rammer i flæng – her er virksomhedernes modtræk”",
+        "url": "https://borsen.dk/nyheder/opinion/cyberangreb-rammer-i-flaeng-her-er-virksomhedernes-modtraek",
+        "source": "Børsen",
+        "published": "2026-12-03T15:01:32Z",
+        "stocks": []
+      },
+      {
+        "title": "Aktieåbning i USA: Dårligt humør forud for Jensen Huangs visit i Kongressen",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieabning-i-usa-darligt-humor-forud-for-jensen-huangs-visit-i-kongressen",
+        "source": "Børsen",
+        "published": "2026-12-03T14:43:53Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
+      {
+        "title": "Tommy Ahlers er med: Erfarne iværksættere rejser 30 mio. kr.",
+        "url": "https://borsen.dk/nyheder/virksomheder/tommy-ahlers-er-med-erfarne-ivaerksaettere-rejser-30-mio-kr",
+        "source": "Børsen",
+        "published": "2026-12-03T14:21:21Z",
+        "stocks": []
+      },
+      {
+        "title": "Michael Rasmussen genopstiller til finansbestyrelse",
+        "url": "https://borsen.dk/nyheder/finans/michael-rasmussen-genopstiller-til-finansbestyrelse",
+        "source": "Børsen",
+        "published": "2026-12-03T13:33:31Z",
         "stocks": [
           {
             "company": "Danske Bank",
@@ -18,110 +113,23 @@
         ]
       },
       {
-        "title": "Analyse: Fortsat krig i to-tre år er den altoverskyggende post i Putins nye budget",
-        "url": "https://borsen.dk/nyheder/udland/analyse-fortsat-krig-i-to-tre-ar-er-den-altoverskyggende-post-i-putins-nye-budget",
+        "title": "Leo-topchef: “Forestil dig en verden, hvor europæerne ikke kan få adgang til de bedste behandlinger”",
+        "url": "https://borsen.dk/nyheder/opinion/leo-topchef-forestil-dig-en-verden-hvor-europaeerne-ikke-kan-fa-adgang-til-de-bedste-behandlinger",
         "source": "Børsen",
-        "published": "2026-12-02T13:35:26Z",
+        "published": "2026-12-03T13:26:13Z",
         "stocks": []
       },
       {
-        "title": "Milliardbrøler i amerikansk storbank koster hoveder",
-        "url": "https://borsen.dk/nyheder/finans/milliardbroler-i-amerikansk-storbank-koster-hoveder",
+        "title": "Av! I dag er det dyrere at køre i elbil end benzinbil",
+        "url": "https://borsen.dk/nyheder/okonomi/av-i-dag-er-det-dyrere-at-kore-i-elbil-end-benzinbil",
         "source": "Børsen",
-        "published": "2026-12-02T13:34:26Z",
+        "published": "2026-12-03T12:52:46Z",
         "stocks": [
           {
             "company": "Danske Bank",
             "ticker": "DANSKE",
             "exchange": "Nasdaq Copenhagen",
             "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Dagens prisoverblik: Elprisen eksploderer",
-        "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-elprisen-eksploderer",
-        "source": "Børsen",
-        "published": "2026-12-02T13:25:35Z",
-        "stocks": []
-      },
-      {
-        "title": "Salg af brændstof er steget med over 50 procent hos flere tankstationer",
-        "url": "https://www.dr.dk/nyheder/seneste/salg-af-braendstof-er-steget-med-over-50-procent-hos-flere-tankstationer",
-        "source": "DR",
-        "published": "2026-12-02T13:18:44Z",
-        "stocks": []
-      },
-      {
-        "title": "17 år i Clever sluttede med en fyreseddel: Nu begynder han forfra",
-        "url": "https://borsen.dk/nyheder/ledelse/17-ar-i-clever-sluttede-med-en-fyreseddel-nu-begynder-han-forfra",
-        "source": "Børsen",
-        "published": "2026-12-02T12:56:35Z",
-        "stocks": []
-      },
-      {
-        "title": "Har du firmabil på el? Så stiger din skat næste år",
-        "url": "https://borsen.dk/nyheder/okonomi/har-du-firmabil-pa-el-sa-stiger-din-skat-naeste-ar",
-        "source": "Børsen",
-        "published": "2026-12-02T12:47:37Z",
-        "stocks": []
-      },
-      {
-        "title": "“50 års indsats er fejlslagen: Tiden er løbet fra særlige EU-regler”",
-        "url": "https://borsen.dk/nyheder/opinion/50-ars-indsats-er-fejlslagen-tiden-er-lobet-fra-saerlige-eu-regler",
-        "source": "Børsen",
-        "published": "2026-12-02T12:17:34Z",
-        "stocks": []
-      },
-      {
-        "title": "Investor køber tabsramt dansk aktie – ser potentiale på 40 pct.",
-        "url": "https://borsen.dk/nyheder/investor/investor-kober-tabsramt-dansk-aktie-ser-potentiale-pa-40-pct",
-        "source": "Børsen",
-        "published": "2026-12-02T11:58:23Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Bankdirektør med speciale i de superrige forlader formueforvalter",
-        "url": "https://borsen.dk/nyheder/finans/bankdirektor-med-speciale-i-de-superrige-forlader-formueforvalter",
-        "source": "Børsen",
-        "published": "2026-12-02T11:52:38Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "15 af Warren Buffetts mest mindeværdige citater",
-        "url": "https://borsen.dk/nyheder/investor/15-af-warren-buffetts-mest-mindevaerdige-citater",
-        "source": "Børsen",
-        "published": "2026-12-02T11:49:05Z",
-        "stocks": []
-      },
-      {
-        "title": "Novo ville ikke kommentere lækkede lægelister: Nu indrømmer de det hele",
-        "url": "https://www.version2.dk/artikel/novo-ville-ikke-kommentere-laekkede-laegelister-nu-indroemmer-de-det-hele",
-        "source": "Version2",
-        "published": "2026-12-02T11:34:26Z",
-        "stocks": [
-          {
-            "company": "Novo Nordisk",
-            "ticker": "NOVO B",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Lægemidler og metabolisk sundhed",
             "kind": "theme"
           }
         ]
@@ -129,69 +137,10 @@
     ],
     "leadership": [
       {
-        "title": "USA-bank om 2027: Novo risikerer vækstdyk, mens Genmab stråler",
-        "url": "https://borsen.dk/nyheder/virksomheder/usa-bank-om-2027-novo-risikerer-vaekstdyk-mens-genmab-straler",
+        "title": "Aktieluk i Europa: Sjette plusdag i træk – AI-aktierne gik i front",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-europa-sjette-plusdag-i-traek-ai-aktierne-gik-i-front",
         "source": "Børsen",
-        "published": "2026-12-02T13:38:07Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "17 år i Clever sluttede med en fyreseddel: Nu begynder han forfra",
-        "url": "https://borsen.dk/nyheder/ledelse/17-ar-i-clever-sluttede-med-en-fyreseddel-nu-begynder-han-forfra",
-        "source": "Børsen",
-        "published": "2026-12-02T12:56:35Z",
-        "stocks": []
-      },
-      {
-        "title": "Bankdirektør med speciale i de superrige forlader formueforvalter",
-        "url": "https://borsen.dk/nyheder/finans/bankdirektor-med-speciale-i-de-superrige-forlader-formueforvalter",
-        "source": "Børsen",
-        "published": "2026-12-02T11:52:38Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Hun er arving til en milliardformue og blev lokket fra Deloitte med et særligt projekt",
-        "url": "https://borsen.dk/nyheder/pleasure/hun-er-arving-til-en-milliardformue-og-blev-lokket-fra-deloitte-med-et-saerligt-projekt",
-        "source": "Børsen",
-        "published": "2026-12-02T10:24:18Z",
-        "stocks": []
-      },
-      {
-        "title": "Ny topchef vil gøre Conscia til en sværvægter i Europa",
-        "url": "https://borsen.dk/nyheder/virksomheder/ny-topchef-vil-gore-conscia-til-en-svaervaegter-i-europa",
-        "source": "Børsen",
-        "published": "2026-12-02T09:16:06Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Nvidia-direktør puster til nervøsitet, mens verdens investorer tager afsked med legende",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/nvidia-direktor-puster-til-nervositet-mens-verdens-investorer-tager-afsked-med-legende",
-        "source": "Børsen",
-        "published": "2026-12-02T07:09:57Z",
+        "published": "2026-12-03T17:00:15Z",
         "stocks": [
           {
             "company": "NVIDIA",
@@ -203,10 +152,10 @@
         ]
       },
       {
-        "title": "Aktier i Asien: Tidlige stigninger aftager efter Nvidia-topchefs høring",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-asien-tidlige-stigninger-aftager-efter-nvidia-topchefs-horing",
+        "title": "Jensen Huang står skoleret i Kongressen – følg med her",
+        "url": "https://borsen.dk/nyheder/virksomheder/jensen-huang-star-skoleret-i-kongressen-folg-med-her",
         "source": "Børsen",
-        "published": "2026-12-02T05:48:34Z",
+        "published": "2026-12-03T15:03:26Z",
         "stocks": [
           {
             "company": "NVIDIA",
@@ -218,10 +167,17 @@
         ]
       },
       {
-        "title": "12 timers høring er slut: Nvidia-chef kritiseres for undvigende svar",
-        "url": "https://borsen.dk/nyheder/virksomheder/12-timers-horing-er-slut-nvidia-chef-kritiseres-for-undvigende-svar",
+        "title": "“Cyberangreb rammer i flæng – her er virksomhedernes modtræk”",
+        "url": "https://borsen.dk/nyheder/opinion/cyberangreb-rammer-i-flaeng-her-er-virksomhedernes-modtraek",
         "source": "Børsen",
-        "published": "2026-12-02T05:27:40Z",
+        "published": "2026-12-03T15:01:32Z",
+        "stocks": []
+      },
+      {
+        "title": "Aktieåbning i USA: Dårligt humør forud for Jensen Huangs visit i Kongressen",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieabning-i-usa-darligt-humor-forud-for-jensen-huangs-visit-i-kongressen",
+        "source": "Børsen",
+        "published": "2026-12-03T14:43:53Z",
         "stocks": [
           {
             "company": "NVIDIA",
@@ -233,40 +189,129 @@
         ]
       },
       {
-        "title": "Magasin har identificeret flere berørte efter datalæk",
-        "url": "https://borsen.dk/nyheder/virksomheder/magasin-har-identificeret-flere-berorte-efter-datalaek",
+        "title": "Tommy Ahlers er med: Erfarne iværksættere rejser 30 mio. kr.",
+        "url": "https://borsen.dk/nyheder/virksomheder/tommy-ahlers-er-med-erfarne-ivaerksaettere-rejser-30-mio-kr",
         "source": "Børsen",
-        "published": "2026-12-02T05:08:58Z",
+        "published": "2026-12-03T14:21:21Z",
         "stocks": []
       },
       {
-        "title": "Eisenkot nærmer sig regeringsdannelse uden Netanyahu",
-        "url": "https://borsen.dk/nyheder/udland/eisenkot-naermer-sig-regeringsdannelse-uden-netanyahu",
+        "title": "Michael Rasmussen genopstiller til finansbestyrelse",
+        "url": "https://borsen.dk/nyheder/finans/michael-rasmussen-genopstiller-til-finansbestyrelse",
         "source": "Børsen",
-        "published": "2026-12-01T20:25:50Z",
+        "published": "2026-12-03T13:33:31Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Forsikringschef stopper efter seks år i Protector",
+        "url": "https://borsen.dk/nyheder/finans/forsikringschef-stopper-efter-seks-ar-i-protector",
+        "source": "Børsen",
+        "published": "2026-12-03T13:33:25Z",
         "stocks": []
       },
       {
-        "title": "“Milliarder står stille hos Skat frem for at skabe vækst”",
-        "url": "https://borsen.dk/nyheder/opinion/milliarder-star-stille-hos-skat-frem-for-at-skabe-vaekst",
+        "title": "Leo-topchef: “Forestil dig en verden, hvor europæerne ikke kan få adgang til de bedste behandlinger”",
+        "url": "https://borsen.dk/nyheder/opinion/leo-topchef-forestil-dig-en-verden-hvor-europaeerne-ikke-kan-fa-adgang-til-de-bedste-behandlinger",
         "source": "Børsen",
-        "published": "2026-12-01T20:00:00Z",
+        "published": "2026-12-03T13:26:13Z",
         "stocks": []
       },
       {
-        "title": "Niels B. er ny Coloplast-formand: “En diamant, som godt kan slibes bedre”",
-        "url": "https://borsen.dk/nyheder/virksomheder/niels-b-er-ny-coloplast-formand-en-diamant-som-godt-kan-slibes-bedre",
+        "title": "Efter lokal jysk ballade: Microsoft leder efter ny placering til datacenter",
+        "url": "https://www.version2.dk/artikel/efter-lokal-jysk-ballade-microsoft-leder-efter-ny-placering-til-datacenter",
+        "source": "Version2",
+        "published": "2026-12-03T13:15:12Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Tidligere topchef og tysk eksminister slutter sig til dansk startup med milliarddrømme",
+        "url": "https://borsen.dk/nyheder/baeredygtig/tidligere-topchef-og-tysk-eksminister-slutter-sig-til-dansk-startup-med-milliarddromme",
         "source": "Børsen",
-        "published": "2026-12-01T16:39:03Z",
+        "published": "2026-12-03T13:06:54Z",
+        "stocks": []
+      },
+      {
+        "title": "Microsoft klar med ny topchef i Danmark",
+        "url": "https://borsen.dk/nyheder/virksomheder/microsoft-klar-med-ny-topchef-i-danmark",
+        "source": "Børsen",
+        "published": "2026-12-03T12:04:48Z",
+        "stocks": []
+      },
+      {
+        "title": "Microsoft Danmark ansætter ny chef",
+        "url": "https://www.dr.dk/nyheder/seneste/microsoft-danmark-ansaetter-ny-chef",
+        "source": "DR",
+        "published": "2026-12-03T11:27:36Z",
         "stocks": []
       }
     ],
     "technology": [
       {
-        "title": "Fransk AI-stifter slår tilbage mod Alex Karp: “Kolonial tankegang”",
-        "url": "https://borsen.dk/nyheder/ai/fransk-ai-stifter-slar-tilbage-mod-alex-karp-kolonial-tankegang",
+        "title": "Aktiestatus i USA: Kryptopanik holder markedet tilbage – fokus på Nvidia og Huang-høring",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktiestatus-i-usa-kryptopanik-holder-markedet-tilbage-fokus-pa-nvidia-og-huang-horing",
         "source": "Børsen",
-        "published": "2026-12-02T12:29:55Z",
+        "published": "2026-12-03T17:19:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
+      {
+        "title": "Danske privatinvestorer slog til, da Nvidia styrtdykkede",
+        "url": "https://borsen.dk/nyheder/investor/danske-privatinvestorer-slog-til-da-nvidia-styrtdykkede",
+        "source": "Børsen",
+        "published": "2026-12-03T17:04:33Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
+      {
+        "title": "Aktieluk i Europa: Sjette plusdag i træk – AI-aktierne gik i front",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-europa-sjette-plusdag-i-traek-ai-aktierne-gik-i-front",
+        "source": "Børsen",
+        "published": "2026-12-03T17:00:15Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
+      {
+        "title": "Microsoft skal finde ny placering til vestjysk datacenter",
+        "url": "https://borsen.dk/nyheder/virksomheder/microsoft-skal-finde-ny-placering-til-vestjysk-datacenter",
+        "source": "Børsen",
+        "published": "2026-12-03T16:37:00Z",
         "stocks": [
           {
             "company": "NVIDIA",
@@ -278,10 +323,68 @@
         ]
       },
       {
-        "title": "Novo ville ikke kommentere lækkede lægelister: Nu indrømmer de det hele",
-        "url": "https://www.version2.dk/artikel/novo-ville-ikke-kommentere-laekkede-laegelister-nu-indroemmer-de-det-hele",
+        "title": "“Cyberangreb rammer i flæng – her er virksomhedernes modtræk”",
+        "url": "https://borsen.dk/nyheder/opinion/cyberangreb-rammer-i-flaeng-her-er-virksomhedernes-modtraek",
+        "source": "Børsen",
+        "published": "2026-12-03T15:01:32Z",
+        "stocks": []
+      },
+      {
+        "title": "Tommy Ahlers er med: Erfarne iværksættere rejser 30 mio. kr.",
+        "url": "https://borsen.dk/nyheder/virksomheder/tommy-ahlers-er-med-erfarne-ivaerksaettere-rejser-30-mio-kr",
+        "source": "Børsen",
+        "published": "2026-12-03T14:21:21Z",
+        "stocks": []
+      },
+      {
+        "title": "Influencere skal nu fjerne indhold med deres børn, men Mascha Vang vil fortsætte: »Jeg synes altid, jeg har været ret velovervejet«",
+        "url": "https://www.version2.dk/artikel/influencere-skal-nu-fjerne-indhold-med-deres-boern-men-mascha-vang-vil-fortsaette-jeg-synes-altid",
         "source": "Version2",
-        "published": "2026-12-02T11:34:26Z",
+        "published": "2026-12-03T14:14:49Z",
+        "stocks": []
+      },
+      {
+        "title": "Efter lokal jysk ballade: Microsoft leder efter ny placering til datacenter",
+        "url": "https://www.version2.dk/artikel/efter-lokal-jysk-ballade-microsoft-leder-efter-ny-placering-til-datacenter",
+        "source": "Version2",
+        "published": "2026-12-03T13:15:12Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Tidligere topchef og tysk eksminister slutter sig til dansk startup med milliarddrømme",
+        "url": "https://borsen.dk/nyheder/baeredygtig/tidligere-topchef-og-tysk-eksminister-slutter-sig-til-dansk-startup-med-milliarddromme",
+        "source": "Børsen",
+        "published": "2026-12-03T13:06:54Z",
+        "stocks": []
+      },
+      {
+        "title": "NSA slår alarm: AI har fundet svagheder i krypteringen internettet hviler på",
+        "url": "https://www.version2.dk/artikel/nsa-slaar-alarm-ai-har-fundet-svagheder-i-krypteringen-internettet-hviler-paa",
+        "source": "Version2",
+        "published": "2026-12-03T12:55:15Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Intern mail afslører: Novo fyrede it-topchef og skrottede omstridt struktur efter hackerangreb",
+        "url": "https://www.version2.dk/artikel/intern-mail-afsloerer-novo-fyrede-it-topchef-og-skrottede-omstridt-struktur-efter-hackerangreb",
+        "source": "Version2",
+        "published": "2026-12-03T10:50:05Z",
         "stocks": [
           {
             "company": "Novo Nordisk",
@@ -293,133 +396,15 @@
         ]
       },
       {
-        "title": "Lægeformand blev rangeret på Novos hemmelige liste uden samtykke: Nu kræver hun handling fra industrien",
-        "url": "https://www.version2.dk/artikel/laegeformand-blev-rangeret-paa-novos-hemmelige-liste-uden-samtykke-nu-kraever-hun-handling-fra",
-        "source": "Version2",
-        "published": "2026-12-02T11:16:50Z",
+        "title": "Småkager fik Hillary i fedtefadet, og de fylder også hos Melania",
+        "url": "https://borsen.dk/nyheder/pleasure/smakager-fik-hillary-i-fedtefadet-og-de-fylder-ogsa-hos-melania",
+        "source": "Børsen",
+        "published": "2026-12-03T09:18:12Z",
         "stocks": [
           {
-            "company": "Novo Nordisk",
-            "ticker": "NOVO B",
+            "company": "Ørsted",
+            "ticker": "ORSTED",
             "exchange": "Nasdaq Copenhagen",
-            "reason": "Lægemidler og metabolisk sundhed",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Panik over data-aftale: ‘Kan blokere amerikanske selskaber fra store udbud’",
-        "url": "https://www.version2.dk/artikel/panik-over-data-aftale-kan-blokere-amerikanske-selskaber-fra-store-udbud",
-        "source": "Version2",
-        "published": "2026-12-02T10:40:00Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Ny topchef vil gøre Conscia til en sværvægter i Europa",
-        "url": "https://borsen.dk/nyheder/virksomheder/ny-topchef-vil-gore-conscia-til-en-svaervaegter-i-europa",
-        "source": "Børsen",
-        "published": "2026-12-02T09:16:06Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Stenrig fond er ny storaktionær i Netcompany",
-        "url": "https://borsen.dk/nyheder/virksomheder/stenrig-fond-er-ny-storaktionaer-i-netcompany",
-        "source": "Børsen",
-        "published": "2026-12-02T09:00:44Z",
-        "stocks": []
-      },
-      {
-        "title": "Honningkrukker lokker hackere: Nu peger forsker på nyt problem",
-        "url": "https://borsen.dk/nyheder/samfund/honningkrukker-lokker-hackere-nu-peger-forsker-pa-nyt-problem",
-        "source": "Børsen",
-        "published": "2026-12-02T08:42:49Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Analytiker spår stigning på 25 pct. i bankaktie – sådan åbner C25",
-        "url": "https://borsen.dk/nyheder/marketreports/analytiker-spar-stigning-pa-25-pct-i-bankaktie-sadan-abner-c25",
-        "source": "Børsen",
-        "published": "2026-12-02T08:11:01Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          },
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Dansk golfsucces solgt til kapitalfond",
-        "url": "https://borsen.dk/nyheder/virksomheder/dansk-golfsucces-solgt-til-kapitalfond",
-        "source": "Børsen",
-        "published": "2026-12-02T07:34:44Z",
-        "stocks": []
-      },
-      {
-        "title": "Magasin har identificeret flere berørte efter datalæk",
-        "url": "https://borsen.dk/nyheder/virksomheder/magasin-har-identificeret-flere-berorte-efter-datalaek",
-        "source": "Børsen",
-        "published": "2026-12-02T05:08:58Z",
-        "stocks": []
-      },
-      {
-        "title": "Efter kuldsejlet AI-forsøg på danske hospitaler: Eksperter vil have ny leverandør til Sundhedsplatformen",
-        "url": "https://www.version2.dk/artikel/efter-kuldsejlet-ai-forsoeg-paa-danske-hospitaler-eksperter-vil-have-ny-leverandoer-til",
-        "source": "Version2",
-        "published": "2026-12-02T04:00:00Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Aktieluk i USA: Nvidia og AI gav stærk decemberstart",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-nvidia-og-ai-gav-staerk-decemberstart",
-        "source": "Børsen",
-        "published": "2026-12-01T21:09:22Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
             "reason": "Selskabet nævnes i nyheden",
             "kind": "direct"
           }
@@ -428,95 +413,87 @@
     ],
     "society": [
       {
-        "title": "Frankrig og Holland enige om nyt forsvarssamarbejde",
-        "url": "https://www.dr.dk/nyheder/seneste/frankrig-og-holland-enige-om-nyt-forsvarssamarbejde",
+        "title": "SAS' kommende ejer vil skifte navn",
+        "url": "https://www.dr.dk/nyheder/seneste/sas-kommende-ejer-vil-skifte-navn",
         "source": "DR",
-        "published": "2026-12-02T13:22:02Z",
+        "published": "2026-12-03T17:31:54Z",
         "stocks": []
       },
       {
-        "title": "Salg af brændstof er steget med over 50 procent hos flere tankstationer",
-        "url": "https://www.dr.dk/nyheder/seneste/salg-af-braendstof-er-steget-med-over-50-procent-hos-flere-tankstationer",
+        "title": "Dansk svømmer ender langt fra medaljerne i VM-finale",
+        "url": "https://www.dr.dk/nyheder/seneste/dansk-svoemmer-ender-langt-fra-medaljerne-i-vm-finale",
         "source": "DR",
-        "published": "2026-12-02T13:18:44Z",
+        "published": "2026-12-03T13:47:01Z",
         "stocks": []
       },
       {
-        "title": "Rejsende kan igen forvente lange køer i Københavns Lufthavn",
-        "url": "https://www.dr.dk/nyheder/seneste/rejsende-kan-se-frem-til-lange-koeer-i-koebenhavns-lufthavn",
+        "title": "Microsoft Danmark ansætter ny chef",
+        "url": "https://www.dr.dk/nyheder/seneste/microsoft-danmark-ansaetter-ny-chef",
         "source": "DR",
-        "published": "2026-12-02T11:37:28Z",
-        "stocks": [
-          {
-            "company": "A.P. Møller–Mærsk",
-            "ticker": "MAERSK B",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Containerfragt og skibsfart",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Endnu en person er anholdt i sag om røveri af Pokémon-kort",
-        "url": "https://www.dr.dk/nyheder/seneste/endnu-en-person-er-anholdt-i-sag-om-roeveri-af-pokemon-kort",
-        "source": "DR",
-        "published": "2026-12-02T10:58:38Z",
+        "published": "2026-12-03T11:27:36Z",
         "stocks": []
       },
       {
-        "title": "Håndboldstjernen Emil Nielsen er den første finalist til stor pris",
-        "url": "https://www.dr.dk/sporten/seneste-sport/haandboldstjernen-emil-nielsen-er-den-foerst-finalist-til-stor-pris",
+        "title": "Brand i vaskehal på Avedøre Holme",
+        "url": "https://www.dr.dk/nyheder/seneste/brand-i-vaskehal-paa-avedoere-holme",
         "source": "DR",
-        "published": "2026-12-02T06:39:51Z",
+        "published": "2026-12-03T11:05:55Z",
         "stocks": []
       },
       {
-        "title": "Westernskuespillers navn fjernes fra californisk lufthavn",
-        "url": "https://www.dr.dk/nyheder/seneste/westernskuespillers-navn-fjernes-fra-californisk-lufthavn",
+        "title": "Utilstrækkeligt indeklima bringer DM i svømning i fare",
+        "url": "https://www.dr.dk/nyheder/seneste/utilstraekkeligt-indeklima-bringer-dm-i-svoemning-i-fare",
         "source": "DR",
-        "published": "2026-12-02T04:56:23Z",
+        "published": "2026-12-03T10:17:59Z",
         "stocks": []
       },
       {
-        "title": "28-årig mand idømt forvaring",
-        "url": "https://www.dr.dk/nyheder/seneste/28-aarig-mand-idoemt-forvaring",
+        "title": "Dansk aktieindeks sætter rekord",
+        "url": "https://www.dr.dk/nyheder/seneste/dansk-aktieindeks-saetter-rekord",
         "source": "DR",
-        "published": "2026-12-01T18:17:36Z",
+        "published": "2026-12-03T08:28:58Z",
         "stocks": []
       },
       {
-        "title": "To mindreårige for retten tiltalt for voldtægt og overgreb",
-        "url": "https://www.dr.dk/nyheder/seneste/mindreaarige-retten-tiltalt-voldtaegt-og-overgreb",
+        "title": "Podimo investerer i chat-funktion",
+        "url": "https://www.dr.dk/nyheder/seneste/podimo-investerer-i-chat-funktion",
         "source": "DR",
-        "published": "2026-12-01T18:14:05Z",
+        "published": "2026-12-03T08:27:06Z",
         "stocks": []
       },
       {
-        "title": "Veje opkaldes efter omsorgsfag",
-        "url": "https://www.dr.dk/nyheder/seneste/veje-opkaldes-efter-omsorgsfag",
+        "title": "Dansk svømmer scorer VM-finaleplads på yderste mandat",
+        "url": "https://www.dr.dk/nyheder/seneste/dansk-svoemmer-scorer-vm-finaleplads-paa-yderste-mandat",
         "source": "DR",
-        "published": "2026-12-01T18:12:41Z",
+        "published": "2026-12-03T06:51:38Z",
         "stocks": []
       },
       {
-        "title": "Fagforenings-demonstration førte til flere sigtelser",
-        "url": "https://www.dr.dk/nyheder/seneste/fagforenings-demonstration-foerte-til-flere-sigtelser",
+        "title": "Domstol i USA tillader alligevel henrettelse af manden bag Fort Hood-massakren",
+        "url": "https://www.dr.dk/nyheder/seneste/domstol-i-usa-tillader-alligevel-henrettelse-af-manden-bag-fort-hood-massakren",
         "source": "DR",
-        "published": "2026-12-01T16:48:50Z",
+        "published": "2026-12-02T22:50:43Z",
         "stocks": []
       },
       {
-        "title": "19-årig kenyaner idømmes fængsel for brandstiftelse i København",
-        "url": "https://www.dr.dk/nyheder/seneste/19-aarig-kenyaner-idoemmes-faengsel-brandstiftelse-i-koebenhavn",
+        "title": "Aalborg sikrer sig akkurat vigtig Champions League-sejr i vikartræners debut",
+        "url": "https://www.dr.dk/sporten/haandbold/liveblog-med-seneste-nyt-om-dansk-og-international-haandbold?focusId=12964119#liveblog-embed",
         "source": "DR",
-        "published": "2026-12-01T16:20:19Z",
+        "published": "2026-12-02T21:38:23Z",
         "stocks": []
       },
       {
-        "title": "Gambisk eks-minister idømt livstid for forbrydelser mod menneskeheden",
-        "url": "https://www.dr.dk/nyheder/seneste/gambisk-eks-minister-idoemt-livstid-forbrydelser-mod-menneskeheden",
+        "title": "Thomas Frank stadig uden Premier League-sejr efter absurd kollaps",
+        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12964064#liveblog-embed",
         "source": "DR",
-        "published": "2026-12-01T15:59:18Z",
+        "published": "2026-12-02T21:31:18Z",
+        "stocks": []
+      },
+      {
+        "title": "FC Midtjylland udnytter usikker FCK-keeper og tager først stik",
+        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12963374#liveblog-embed",
+        "source": "DR",
+        "published": "2026-12-02T20:27:46Z",
         "stocks": []
       }
     ]
