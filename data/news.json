@@ -1,7 +1,66 @@
 {
-  "updated": "2026-12-04T20:43:42Z",
+  "updated": "2026-12-05T07:35:35Z",
   "categories": {
     "economy": [
+      {
+        "title": "OpenAI satser hårdt på mere omsætning frem mod børsnotering",
+        "url": "https://borsen.dk/nyheder/ai/openai-satser-hardt-pa-mere-omsaetning-frem-mod-borsnotering",
+        "source": "Børsen",
+        "published": "2026-12-05T07:02:42Z",
+        "stocks": []
+      },
+      {
+        "title": "Nykredits opkøbsmanøvre er yderst sjælden: Men kæmpen har prøvet det før",
+        "url": "https://borsen.dk/nyheder/finans/nykredits-opkobsmanovre-er-yderst-sjaelden-men-kaempen-har-provet-det-for",
+        "source": "Børsen",
+        "published": "2026-12-05T07:01:26Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Nvidia bekræfter forsinket indberetning - ser \"væsentlige svagheder\" i intern kontrol",
+        "url": "https://borsen.dk/nyheder/udland/nvidia-bekraefter-forsinket-indberetning-ser-vaesentlige-svagheder-i-intern-kontrol",
+        "source": "Børsen",
+        "published": "2026-12-05T06:46:53Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
+      {
+        "title": "Frygt for spionage og sabotage får virksomheder til at granske deres ansatte",
+        "url": "https://borsen.dk/nyheder/virksomheder/frygt-for-spionage-og-sabotage-far-virksomheder-til-at-granske-deres-ansatte",
+        "source": "Børsen",
+        "published": "2026-12-05T06:00:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Nasdaq lukker med dyk",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/nasdaq-lukker-med-dyk",
+        "source": "Børsen",
+        "published": "2026-12-04T21:09:44Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "“Regeringen skal ikke gøre døden til en skattefælde for familievirksomheder”",
         "url": "https://borsen.dk/nyheder/opinion/regeringen-skal-ikke-gore-doden-til-en-skattefaelde-for-familievirksomheder",
@@ -77,8 +136,8 @@
         ]
       },
       {
-        "title": "Nvidia åbner med dyk",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/nvidia-abner-med-dyk",
+        "title": "Nvidia åbner med stort fald",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/nvidia-abner-med-stort-fald",
         "source": "Børsen",
         "published": "2026-12-04T14:55:17Z",
         "stocks": [
@@ -90,67 +149,31 @@
             "kind": "direct"
           }
         ]
-      },
+      }
+    ],
+    "leadership": [
       {
-        "title": "Sprængfarlig rapport om bilafgifter udskudt til 2027",
-        "url": "https://borsen.dk/nyheder/politik/spraengfarlig-rapport-om-bilafgifter-udskudt-til-2027",
+        "title": "Nvidia udskyder rapport i forbindelse med undersøgelse af spionsag",
+        "url": "https://borsen.dk/nyheder/udland/nvidia-udskyder-rapport-i-forbindelse-med-undersogelse-af-spionsag",
         "source": "Børsen",
-        "published": "2026-12-04T14:35:10Z",
-        "stocks": []
-      },
-      {
-        "title": "Dagens prisoverblik: De ekstreme elpriser lakker mod enden",
-        "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-de-ekstreme-elpriser-lakker-mod-enden",
-        "source": "Børsen",
-        "published": "2026-12-04T13:57:35Z",
-        "stocks": []
-      },
-      {
-        "title": "Ny jobrapport: 6000 færre job i USA i november",
-        "url": "https://borsen.dk/nyheder/okonomi/ny-jobrapport-6000-faerre-job-i-usa-i-november",
-        "source": "Børsen",
-        "published": "2026-12-04T13:35:17Z",
-        "stocks": []
-      },
-      {
-        "title": "Danske Bank-topchef går efter permanent formandspost i Finans Danmark",
-        "url": "https://borsen.dk/nyheder/finans/danske-bank-topchef-gar-efter-permanent-formandspost-i-finans-danmark",
-        "source": "Børsen",
-        "published": "2026-12-04T13:18:09Z",
+        "published": "2026-12-05T06:41:17Z",
         "stocks": [
           {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
             "reason": "Selskabet nævnes i nyheden",
             "kind": "direct"
           }
         ]
       },
       {
-        "title": "Banker ruster sig til milliardregning på cybersikkerhed",
-        "url": "https://borsen.dk/nyheder/finans/banker-ruster-sig-til-milliardregning-pa-cybersikkerhed",
+        "title": "Frygt for spionage og sabotage får virksomheder til at granske deres ansatte",
+        "url": "https://borsen.dk/nyheder/virksomheder/frygt-for-spionage-og-sabotage-far-virksomheder-til-at-granske-deres-ansatte",
         "source": "Børsen",
-        "published": "2026-12-04T13:12:39Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          },
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      }
-    ],
-    "leadership": [
+        "published": "2026-12-05T06:00:00Z",
+        "stocks": []
+      },
       {
         "title": "“Mere frihed er en tvivlsom gave, hvis lederen skal pakke den ud alene”",
         "url": "https://borsen.dk/nyheder/opinion/mere-frihed-er-en-tvivlsom-gave-hvis-lederen-skal-pakke-den-ud-alene",
@@ -232,13 +255,6 @@
         ]
       },
       {
-        "title": "FN-chef beder Israel åbne for nødhjælp til Gaza efter kraftig regn",
-        "url": "https://www.dr.dk/nyheder/seneste/fn-chef-beder-israel-aabne-noedhjaelp-til-gaza-efter-kraftig-regn",
-        "source": "DR",
-        "published": "2026-12-04T05:47:40Z",
-        "stocks": []
-      },
-      {
         "title": "Efter lokal jysk ballade: Microsoft leder efter ny placering til datacenter",
         "url": "https://www.version2.dk/artikel/efter-lokal-jysk-ballade-microsoft-leder-efter-ny-placering-til-datacenter",
         "source": "Version2",
@@ -267,12 +283,51 @@
             "kind": "theme"
           }
         ]
+      }
+    ],
+    "technology": [
+      {
+        "title": "Nvidia bekræfter forsinket indberetning - ser \"væsentlige svagheder\" i intern kontrol",
+        "url": "https://borsen.dk/nyheder/udland/nvidia-bekraefter-forsinket-indberetning-ser-vaesentlige-svagheder-i-intern-kontrol",
+        "source": "Børsen",
+        "published": "2026-12-05T06:46:53Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
       },
       {
-        "title": "AI-toppens drejebog er fundet frem igen - så husk at holde øje på bolden",
-        "url": "https://www.version2.dk/artikel/ai-toppens-drejebog-er-fundet-frem-igen-saa-husk-holde-oeje-paa-bolden",
+        "title": "Nvidia udskyder rapport i forbindelse med undersøgelse af spionsag",
+        "url": "https://borsen.dk/nyheder/udland/nvidia-udskyder-rapport-i-forbindelse-med-undersogelse-af-spionsag",
+        "source": "Børsen",
+        "published": "2026-12-05T06:41:17Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
+      {
+        "title": "Blogindlæg: Kryptografiske sætningsskader",
+        "url": "https://www.version2.dk/holdning/kryptografiske-saetningsskader",
         "source": "Version2",
-        "published": "2026-12-03T08:41:58Z",
+        "published": "2026-12-05T05:33:03Z",
+        "stocks": []
+      },
+      {
+        "title": "Nasdaq lukker med dyk",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/nasdaq-lukker-med-dyk",
+        "source": "Børsen",
+        "published": "2026-12-04T21:09:44Z",
         "stocks": [
           {
             "company": "NVIDIA",
@@ -282,9 +337,7 @@
             "kind": "theme"
           }
         ]
-      }
-    ],
-    "technology": [
+      },
       {
         "title": "“AI kan renovere et hus på få sekunder. Men regningen lander hos køberen”",
         "url": "https://borsen.dk/nyheder/opinion/ai-kan-renovere-et-hus-pa-fa-sekunder-men-regningen-lander-hos-koberen",
@@ -331,8 +384,8 @@
         ]
       },
       {
-        "title": "Nvidia åbner med dyk",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/nvidia-abner-med-dyk",
+        "title": "Nvidia åbner med stort fald",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/nvidia-abner-med-stort-fald",
         "source": "Børsen",
         "published": "2026-12-04T14:55:17Z",
         "stocks": [
@@ -395,45 +448,58 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Efter USA-konflikt: Heine bygger Grønlands cyberberedskab fra bunden",
-        "url": "https://www.version2.dk/artikel/efter-usa-konflikt-heine-bygger-groenlands-cyberberedskab-fra-bunden",
-        "source": "Version2",
-        "published": "2026-12-04T11:30:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Kryptojagt sluger knap halvdelen af strømmen til norske datacentre",
-        "url": "https://www.version2.dk/artikel/kryptojagt-sluger-knap-halvdelen-af-stroemmen-til-norske-datacentre",
-        "source": "Version2",
-        "published": "2026-12-04T09:46:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Flex-trafik også ramt af datalæk",
-        "url": "https://www.dr.dk/nyheder/seneste/flex-trafik-ogsaa-ramt-af-datalaek",
-        "source": "DR",
-        "published": "2026-12-04T08:43:44Z",
-        "stocks": []
-      },
-      {
-        "title": "Fragtfirma og mediehus har fået stjålet oplysninger – få overblik over de seneste cyberangreb her",
-        "url": "https://borsen.dk/nyheder/virksomheder/fragtfirma-og-mediehus-har-faet-stjalet-oplysninger-fa-overblik-over-de-seneste-cyberangreb-her",
-        "source": "Børsen",
-        "published": "2026-12-04T07:21:05Z",
-        "stocks": [
-          {
-            "company": "DSV",
-            "ticker": "DSV",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Logistik og fragt",
-            "kind": "theme"
-          }
-        ]
       }
     ],
     "society": [
+      {
+        "title": "Serbisk borger udleveret til Danmark - sigtet for drab i marts",
+        "url": "https://www.dr.dk/nyheder/seneste/serbisk-borger-udlevere-til-danmark-sigtet-drab-i-marts",
+        "source": "DR",
+        "published": "2026-12-05T07:08:52Z",
+        "stocks": []
+      },
+      {
+        "title": "Narko bliver smuglet i post og pakker",
+        "url": "https://www.dr.dk/nyheder/seneste/narko-bliver-smuglet-i-post-og-pakker",
+        "source": "DR",
+        "published": "2026-12-05T06:53:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Udlændinge er taget som gidsler i Pakistan",
+        "url": "https://www.dr.dk/nyheder/seneste/udlaendinge-er-taget-som-gidsler-i-pakistan",
+        "source": "DR",
+        "published": "2026-12-05T06:43:43Z",
+        "stocks": []
+      },
+      {
+        "title": "Elprisen falder efter flere dages højdespringere",
+        "url": "https://www.dr.dk/nyheder/seneste/elprisen-falder-efter-flere-dages-hoejdespringere",
+        "source": "DR",
+        "published": "2026-12-05T05:34:37Z",
+        "stocks": []
+      },
+      {
+        "title": "USA's FN-ambassadør bliver ny pressesekretær i Det Hvide Hus",
+        "url": "https://www.dr.dk/nyheder/seneste/usa-s-fn-ambassadoer-bliver-ny-pressesekretaer-i-det-hvide-hus",
+        "source": "DR",
+        "published": "2026-12-05T04:33:29Z",
+        "stocks": []
+      },
+      {
+        "title": "Amerikansk pilot reddet efter nedstyrtning af kampfly nær Hormuzstrædet",
+        "url": "https://www.dr.dk/nyheder/seneste/amerikansk-pilot-reddet-efter-nedstyrtning-af-kampfly-naer-hormuzstraedet",
+        "source": "DR",
+        "published": "2026-12-05T04:28:48Z",
+        "stocks": []
+      },
+      {
+        "title": "Trump benåder afdøde Billie Holiday for narkodom",
+        "url": "https://www.dr.dk/nyheder/seneste/trump-benaader-afdoede-billie-holiday-narkodom",
+        "source": "DR",
+        "published": "2026-12-04T21:18:06Z",
+        "stocks": []
+      },
       {
         "title": "Mindst 23 mennesker omkommet i forlis ud for Tunesien",
         "url": "https://www.dr.dk/nyheder/seneste/mindst-23-mennesker-omkommet-i-forlis-ud-tunesien",
@@ -467,55 +533,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/jysk-tilbagekalder-asbestholdig-pyntenisse",
         "source": "DR",
         "published": "2026-12-04T15:29:10Z",
-        "stocks": []
-      },
-      {
-        "title": "Politiet skal sætte bøder for håndholdt mobil under kørsel på pause",
-        "url": "https://www.dr.dk/nyheder/seneste/politiet-skal-saette-boeder-haandholdt-mobil-under-koersel-paa-pause",
-        "source": "DR",
-        "published": "2026-12-04T14:53:04Z",
-        "stocks": []
-      },
-      {
-        "title": "Ekspertgruppes anbefalinger om nye bilafgifter udskudt",
-        "url": "https://www.dr.dk/nyheder/seneste/ekspertgruppes-anbefalinger-om-nye-bilafgifter-udskudt",
-        "source": "DR",
-        "published": "2026-12-04T14:47:11Z",
-        "stocks": []
-      },
-      {
-        "title": "Amerikansk kongetal falder",
-        "url": "https://www.dr.dk/nyheder/seneste/amerikansk-kongetal-falder",
-        "source": "DR",
-        "published": "2026-12-04T13:58:36Z",
-        "stocks": []
-      },
-      {
-        "title": "Tre personer varetægtsfængslet efter fund af stoffer for flere millioner",
-        "url": "https://www.dr.dk/nyheder/seneste/tre-personer-varetaegtsfaengslet-efter-fund-af-stoffer-flere-millioner",
-        "source": "DR",
-        "published": "2026-12-04T12:43:07Z",
-        "stocks": []
-      },
-      {
-        "title": "Sundhedsstyrelsen advarer om farligt stof i ecstasypiller",
-        "url": "https://www.dr.dk/nyheder/seneste/sundhedsstyrelsen-advarer-om-farligt-stof-i-ecstasypiller",
-        "source": "DR",
-        "published": "2026-12-04T11:58:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Vi er helt vilde med at gå til koncert",
-        "url": "https://www.dr.dk/nyheder/seneste/vi-er-helt-vilde-med-gaa-til-koncert",
-        "source": "DR",
-        "published": "2026-12-04T09:35:45Z",
-        "stocks": []
-      },
-      {
-        "title": "Ældre kvinde forsøgt svindlet til at købe guld for seks millioner kroner",
-        "url": "https://www.dr.dk/nyheder/seneste/aeldre-dame-forsoegt-svindlet-til-koebe-guld-seks-millioner-kroner",
-        "source": "DR",
-        "published": "2026-12-04T09:09:39Z",
         "stocks": []
       }
     ]
