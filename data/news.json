@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-05T17:08:10Z",
+  "updated": "2026-12-06T01:39:46Z",
   "categories": {
     "economy": [
+      {
+        "title": "“Just don’t do it: Nike viser, hvordan man kan effektivisere sig væk fra vækst”",
+        "url": "https://borsen.dk/nyheder/opinion/just-dont-do-it-nike-viser-hvordan-man-kan-effektivisere-sig-vaek-fra-vaekst",
+        "source": "Børsen",
+        "published": "2026-12-05T19:13:55Z",
+        "stocks": []
+      },
       {
         "title": "Amerikansk centralbank skal sætte retningen for markederne",
         "url": "https://borsen.dk/nyheder/generelt/amerikansk-centralbank-skal-saette-retningen-for-markederne",
@@ -118,21 +125,6 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Nvidia bekræfter forsinket indberetning - ser \"væsentlige svagheder\" i intern kontrol",
-        "url": "https://borsen.dk/nyheder/udland/nvidia-bekraefter-forsinket-indberetning-ser-vaesentlige-svagheder-i-intern-kontrol",
-        "source": "Børsen",
-        "published": "2026-12-05T06:46:53Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "Selskabet nævnes i nyheden",
-            "kind": "direct"
-          }
-        ]
       }
     ],
     "leadership": [
@@ -217,21 +209,6 @@
         "stocks": []
       },
       {
-        "title": "Danske Bank-topchef går efter permanent formandspost i Finans Danmark",
-        "url": "https://borsen.dk/nyheder/finans/danske-bank-topchef-gar-efter-permanent-formandspost-i-finans-danmark",
-        "source": "Børsen",
-        "published": "2026-12-04T13:18:09Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Selskabet nævnes i nyheden",
-            "kind": "direct"
-          }
-        ]
-      },
-      {
         "title": "Efter lokal jysk ballade: Microsoft leder efter ny placering til datacenter",
         "url": "https://www.version2.dk/artikel/efter-lokal-jysk-ballade-microsoft-leder-efter-ny-placering-til-datacenter",
         "source": "Version2",
@@ -275,6 +252,13 @@
             "kind": "theme"
           }
         ]
+      },
+      {
+        "title": "Tidligere britisk cyberchef om kryptopanik: »Hysteriet i weekenden var derfor ubegrundet«",
+        "url": "https://www.version2.dk/artikel/tidligere-britisk-cyberchef-om-kryptopanik-hysteriet-i-weekenden-var-derfor-ubegrundet",
+        "source": "Version2",
+        "published": "2026-12-01T08:06:00Z",
+        "stocks": []
       }
     ],
     "technology": [
@@ -445,6 +429,20 @@
     ],
     "society": [
       {
+        "title": "Togtrafikken genoptages i Jylland efter politiarbejde",
+        "url": "https://www.dr.dk/nyheder/seneste/tog-holder-stille-flere-steder-i-jylland",
+        "source": "DR",
+        "published": "2026-12-05T20:59:02Z",
+        "stocks": []
+      },
+      {
+        "title": "Droner, geder og finskytter indsat for at finde undsluppet tiger i Indien",
+        "url": "https://www.dr.dk/nyheder/seneste/droner-geder-og-finskytter-indsat-finde-undsluppet-tiger-i-indien",
+        "source": "DR",
+        "published": "2026-12-05T17:09:15Z",
+        "stocks": []
+      },
+      {
         "title": "Tysker mistænkes for langvarig kidnapning af barn",
         "url": "https://www.dr.dk/nyheder/seneste/tysker-mistaenkes-langvarig-kidnapning-af-barn",
         "source": "DR",
@@ -512,20 +510,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/trump-benaader-afdoede-billie-holiday-narkodom",
         "source": "DR",
         "published": "2026-12-04T21:18:06Z",
-        "stocks": []
-      },
-      {
-        "title": "Mindst 23 mennesker omkommet i forlis ud for Tunesien",
-        "url": "https://www.dr.dk/nyheder/seneste/mindst-23-mennesker-omkommet-i-forlis-ud-tunesien",
-        "source": "DR",
-        "published": "2026-12-04T20:32:48Z",
-        "stocks": []
-      },
-      {
-        "title": "Højesteret afviser at udskyde henrettelsen af manden bag Fort Hood-massakren",
-        "url": "https://www.dr.dk/nyheder/seneste/hoejesteret-afviser-udskyde-henrettelsen-af-manden-bag-fort-hood-massakren",
-        "source": "DR",
-        "published": "2026-12-04T19:50:38Z",
         "stocks": []
       }
     ]
