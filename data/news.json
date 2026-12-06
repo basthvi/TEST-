@@ -1,7 +1,35 @@
 {
-  "updated": "2026-12-06T13:21:00Z",
+  "updated": "2026-12-06T22:45:26Z",
   "categories": {
     "economy": [
+      {
+        "title": "“Når folk på Lolland går tidligt på pension, er det et problem. Hvad med Gentofte?”",
+        "url": "https://borsen.dk/nyheder/opinion/nar-folk-pa-lolland-gar-tidligt-pa-pension-er-det-et-problem-hvad-med-gentofte",
+        "source": "Børsen",
+        "published": "2026-12-06T20:00:00Z",
+        "stocks": []
+      },
+      {
+        "title": "“Bag regeringens historiske skatteaftale gemmer sig en regning til danskerne”",
+        "url": "https://borsen.dk/nyheder/opinion/bag-regeringens-historiske-skatteaftale-gemmer-sig-en-regning-til-danskerne",
+        "source": "Børsen",
+        "published": "2026-12-06T19:00:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Amerikanske børser åbner for nattehandel – møder skepsis på Wall Street",
+        "url": "https://borsen.dk/nyheder/investor/amerikanske-borser-abner-for-nattehandel-moder-skepsis-pa-wall-street",
+        "source": "Børsen",
+        "published": "2026-12-06T16:23:03Z",
+        "stocks": []
+      },
+      {
+        "title": "“Europa har glemt, at frihed forudsætter magt”",
+        "url": "https://borsen.dk/nyheder/opinion/europa-har-glemt-at-frihed-forudsaetter-magt",
+        "source": "Børsen",
+        "published": "2026-12-06T16:00:00Z",
+        "stocks": []
+      },
       {
         "title": "Dagens prisoverblik: Følg elprisen time for time",
         "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-folg-elprisen-time-for-time",
@@ -89,45 +117,44 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "“Panikangreb på aktiemarkederne giver plads til julerally”",
-        "url": "https://borsen.dk/nyheder/opinion/panikangreb-pa-aktiemarkederne-giver-plads-til-julerally",
-        "source": "Børsen",
-        "published": "2026-12-05T12:01:07Z",
-        "stocks": []
-      },
-      {
-        "title": "Guiden til julegaver, der er (næsten) umulige at importere",
-        "url": "https://borsen.dk/nyheder/okonomi/guiden-til-julegaver-der-er-naesten-umulige-at-importere",
-        "source": "Børsen",
-        "published": "2026-12-05T11:30:00Z",
-        "stocks": []
-      },
-      {
-        "title": "SEC går efter kasakhisk finansmand i sag om aktiehandler for milliarder",
-        "url": "https://borsen.dk/nyheder/udland/sec-gar-efter-kasakhisk-finansmand-i-sag-om-aktiehandler-for-milliarder",
-        "source": "Børsen",
-        "published": "2026-12-05T11:18:05Z",
-        "stocks": []
-      },
-      {
-        "title": "Kontanter for 3,2 mia. kr. er gået endeligt op i røg",
-        "url": "https://borsen.dk/nyheder/finans/kontanter-for-32-mia-kr-er-gaet-endeligt-op-i-rog",
-        "source": "Børsen",
-        "published": "2026-12-05T10:51:20Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
       }
     ],
     "leadership": [
+      {
+        "title": "FCK-cheftræner kalder sit røde kort 'utilgiveligt' og kritiserer dommerpræstationen",
+        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12994266#liveblog-embed",
+        "source": "DR",
+        "published": "2026-12-06T20:36:02Z",
+        "stocks": []
+      },
+      {
+        "title": "Oppositionsleder har regering klar i Israel – skal nu godkendes",
+        "url": "https://borsen.dk/nyheder/udland/oppositionsleder-har-regering-klar-i-israel-skal-nu-godkendes",
+        "source": "Børsen",
+        "published": "2026-12-06T19:55:51Z",
+        "stocks": []
+      },
+      {
+        "title": "FCK-chef får rødt kort efter vildt VAR-drama i Horsens",
+        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12993782#liveblog-embed",
+        "source": "DR",
+        "published": "2026-12-06T19:13:51Z",
+        "stocks": []
+      },
+      {
+        "title": "Analyse: Farlige forbindelser øger risici for en Tredje Verdenskrig",
+        "url": "https://borsen.dk/nyheder/udland/analyse-farlige-forbindelser-oger-risici-for-en-tredje-verdenskrig",
+        "source": "Børsen",
+        "published": "2026-12-06T17:00:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Skyggekrig ulmer i blå blok: To ledere stormer frem",
+        "url": "https://borsen.dk/nyheder/perspektiv/skyggekrig-ulmer-i-bla-blok-to-ledere-stormer-frem",
+        "source": "Børsen",
+        "published": "2026-12-06T15:00:00Z",
+        "stocks": []
+      },
       {
         "title": "Chuck Schumer går på pension som Demokraternes senatsleder i 2028",
         "url": "https://borsen.dk/nyheder/udland/chuck-schumer-gar-pa-pension-som-demokraternes-senatsleder-i-2028",
@@ -183,57 +210,6 @@
         "url": "https://borsen.dk/nyheder/opinion/chefer-leder-efter-fejl-det-forkerte-sted",
         "source": "Børsen",
         "published": "2026-12-05T17:02:27Z",
-        "stocks": []
-      },
-      {
-        "title": "MI6-chef advarer om svære tider og kalder Macron-historie totalt falsk",
-        "url": "https://borsen.dk/nyheder/udland/mi6-chef-advarer-om-svaere-tider-og-kalder-macron-historie-totalt-falsk",
-        "source": "Børsen",
-        "published": "2026-12-05T12:42:08Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "“Der er stadig god grund til at holde julefrokost”",
-        "url": "https://borsen.dk/nyheder/opinion/der-er-stadig-god-grund-til-at-holde-julefrokost",
-        "source": "Børsen",
-        "published": "2026-12-05T08:01:09Z",
-        "stocks": []
-      },
-      {
-        "title": "Nvidia udskyder rapport i forbindelse med undersøgelse af spionsag",
-        "url": "https://borsen.dk/nyheder/udland/nvidia-udskyder-rapport-i-forbindelse-med-undersogelse-af-spionsag",
-        "source": "Børsen",
-        "published": "2026-12-05T06:41:17Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "Selskabet nævnes i nyheden",
-            "kind": "direct"
-          }
-        ]
-      },
-      {
-        "title": "Frygt for spionage og sabotage får virksomheder til at granske deres ansatte",
-        "url": "https://borsen.dk/nyheder/virksomheder/frygt-for-spionage-og-sabotage-far-virksomheder-til-at-granske-deres-ansatte",
-        "source": "Børsen",
-        "published": "2026-12-05T06:00:00Z",
-        "stocks": []
-      },
-      {
-        "title": "“Mere frihed er en tvivlsom gave, hvis lederen skal pakke den ud alene”",
-        "url": "https://borsen.dk/nyheder/opinion/mere-frihed-er-en-tvivlsom-gave-hvis-lederen-skal-pakke-den-ud-alene",
-        "source": "Børsen",
-        "published": "2026-12-04T18:02:06Z",
         "stocks": []
       }
     ],
@@ -343,21 +319,6 @@
         ]
       },
       {
-        "title": "Nvidia udskyder rapport i forbindelse med undersøgelse af spionsag",
-        "url": "https://borsen.dk/nyheder/udland/nvidia-udskyder-rapport-i-forbindelse-med-undersogelse-af-spionsag",
-        "source": "Børsen",
-        "published": "2026-12-05T06:41:17Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "Selskabet nævnes i nyheden",
-            "kind": "direct"
-          }
-        ]
-      },
-      {
         "title": "Blogindlæg: Kryptografiske sætningsskader",
         "url": "https://www.version2.dk/holdning/kryptografiske-saetningsskader",
         "source": "Version2",
@@ -365,37 +326,84 @@
         "stocks": []
       },
       {
-        "title": "Nasdaq lukker med dyk",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/nasdaq-lukker-med-dyk",
-        "source": "Børsen",
-        "published": "2026-12-04T21:09:44Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
+        "title": "Efter USA-konflikt: Heine bygger Grønlands cyberberedskab fra bunden",
+        "url": "https://www.version2.dk/artikel/efter-usa-konflikt-heine-bygger-groenlands-cyberberedskab-fra-bunden",
+        "source": "Version2",
+        "published": "2026-12-04T11:30:00Z",
+        "stocks": []
       },
       {
-        "title": "“AI kan renovere et hus på få sekunder. Men regningen lander hos køberen”",
-        "url": "https://borsen.dk/nyheder/opinion/ai-kan-renovere-et-hus-pa-fa-sekunder-men-regningen-lander-hos-koberen",
-        "source": "Børsen",
-        "published": "2026-12-04T19:00:00Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
+        "title": "Kryptojagt sluger knap halvdelen af strømmen til norske datacentre",
+        "url": "https://www.version2.dk/artikel/kryptojagt-sluger-knap-halvdelen-af-stroemmen-til-norske-datacentre",
+        "source": "Version2",
+        "published": "2026-12-04T09:46:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Influencere skal nu fjerne indhold med deres børn, men Mascha Vang vil fortsætte: »Jeg synes altid, jeg har været ret velovervejet«",
+        "url": "https://www.version2.dk/artikel/influencere-skal-nu-fjerne-indhold-med-deres-boern-men-mascha-vang-vil-fortsaette-jeg-synes-altid",
+        "source": "Version2",
+        "published": "2026-12-03T14:14:49Z",
+        "stocks": []
       }
     ],
     "society": [
+      {
+        "title": "USA angreb eget F-16-kampfly, der styrtede ned nær Hormuzstrædet, ifølge foreløbig undersøgelse",
+        "url": "https://www.dr.dk/nyheder/seneste/usa-skoed-eget-f-16-kampfly-ned-naer-hormuzstraedet-ifoelge-foreloebig-undersoegelse",
+        "source": "DR",
+        "published": "2026-12-06T21:10:02Z",
+        "stocks": []
+      },
+      {
+        "title": "FCK-cheftræner kalder sit røde kort 'utilgiveligt' og kritiserer dommerpræstationen",
+        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12994266#liveblog-embed",
+        "source": "DR",
+        "published": "2026-12-06T20:36:02Z",
+        "stocks": []
+      },
+      {
+        "title": "WHO efter øget vold: Ebola-smitte er på vej ud af kontrol i DR Congo",
+        "url": "https://www.dr.dk/nyheder/seneste/who-efter-oeget-vold-ebola-smitte-er-paa-vej-ud-af-kontrol-i-dr-congo",
+        "source": "DR",
+        "published": "2026-12-06T19:48:19Z",
+        "stocks": []
+      },
+      {
+        "title": "FCK-chef får rødt kort efter vildt VAR-drama i Horsens",
+        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12993782#liveblog-embed",
+        "source": "DR",
+        "published": "2026-12-06T19:13:51Z",
+        "stocks": []
+      },
+      {
+        "title": "Droner og helikoptere skal beskytte franske østers mod tyverier",
+        "url": "https://www.dr.dk/nyheder/seneste/droner-og-helikoptere-skal-beskytte-franske-oesters-mod-tyverier",
+        "source": "DR",
+        "published": "2026-12-06T18:40:35Z",
+        "stocks": []
+      },
+      {
+        "title": "Lynanalyse: Bøvlet vej til EM for Danmark",
+        "url": "https://www.dr.dk/sporten/fodbold/landsholdet/hvordan-bliver-danmarks-vej-til-em?focusId=12993423#liveblog-embed",
+        "source": "DR",
+        "published": "2026-12-06T18:21:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Brøndby redder et point i vital kamp om top-seks",
+        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=12992121#liveblog-embed",
+        "source": "DR",
+        "published": "2026-12-06T16:57:58Z",
+        "stocks": []
+      },
+      {
+        "title": "Over 800 migranter ankom lørdag til Storbritannien i små både",
+        "url": "https://www.dr.dk/nyheder/seneste/over-800-migranter-ankom-loerdag-til-storbritannien-i-smaa-baade",
+        "source": "DR",
+        "published": "2026-12-06T14:11:42Z",
+        "stocks": []
+      },
       {
         "title": "Fund af 1,3 kilo amfetamin fører til varetægtsfængsling",
         "url": "https://www.dr.dk/nyheder/seneste/fund-af-1-3-kilo-amfetamin-foerer-til-varetaegtsfaengsling",
@@ -422,62 +430,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/koebenhavn-ser-ud-til-blive-en-gaagade-rigere",
         "source": "DR",
         "published": "2026-12-06T10:19:45Z",
-        "stocks": []
-      },
-      {
-        "title": "Mand dræbt i hajangreb i Australien",
-        "url": "https://www.dr.dk/nyheder/seneste/mand-draebt-i-hajangreb-i-australien",
-        "source": "DR",
-        "published": "2026-12-06T09:25:37Z",
-        "stocks": []
-      },
-      {
-        "title": "Bilist sigtes for at stikke af fra hjælpeløs mand",
-        "url": "https://www.dr.dk/nyheder/seneste/bilist-sigtes-stikke-af-fra-hjaelpeloes-mand",
-        "source": "DR",
-        "published": "2026-12-06T09:13:27Z",
-        "stocks": []
-      },
-      {
-        "title": "Israel har udført målrettet angreb mod Hamas-leder",
-        "url": "https://www.dr.dk/nyheder/seneste/israel-har-udfoert-maalrettet-angreb-mod-hamas-leder",
-        "source": "DR",
-        "published": "2026-12-06T08:19:12Z",
-        "stocks": []
-      },
-      {
-        "title": "Digital svindel får selskaber til at tilbyde ny forsikring",
-        "url": "https://www.dr.dk/nyheder/seneste/digital-svindel-faar-selskaber-til-tilbyde-ny-forsikring",
-        "source": "DR",
-        "published": "2026-12-06T06:35:56Z",
-        "stocks": []
-      },
-      {
-        "title": "Togtrafikken genoptages i Jylland efter politiarbejde",
-        "url": "https://www.dr.dk/nyheder/seneste/tog-holder-stille-flere-steder-i-jylland",
-        "source": "DR",
-        "published": "2026-12-05T20:59:02Z",
-        "stocks": []
-      },
-      {
-        "title": "Droner, geder og finskytter indsat for at finde undsluppet tiger i Indien",
-        "url": "https://www.dr.dk/nyheder/seneste/droner-geder-og-finskytter-indsat-finde-undsluppet-tiger-i-indien",
-        "source": "DR",
-        "published": "2026-12-05T17:09:15Z",
-        "stocks": []
-      },
-      {
-        "title": "Tysker mistænkes for langvarig kidnapning af barn",
-        "url": "https://www.dr.dk/nyheder/seneste/tysker-mistaenkes-langvarig-kidnapning-af-barn",
-        "source": "DR",
-        "published": "2026-12-05T15:35:30Z",
-        "stocks": []
-      },
-      {
-        "title": "Midlertidige botilbud skal løse problem med ulovlige ventelister",
-        "url": "https://www.dr.dk/nyheder/seneste/midlertidige-botilbud-skal-loese-problem-med-ulovlige-ventelister",
-        "source": "DR",
-        "published": "2026-12-05T09:31:03Z",
         "stocks": []
       }
     ]
