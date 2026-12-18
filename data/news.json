@@ -1,7 +1,44 @@
 {
-  "updated": "2026-12-17T20:32:24Z",
+  "updated": "2026-12-18T05:10:17Z",
   "categories": {
     "economy": [
+      {
+        "title": "Én type renter falder: Her er, hvad boligejere skal holde øje med",
+        "url": "https://borsen.dk/nyheder/okonomi/en-type-renter-falder-her-er-hvad-boligejere-skal-holde-oje-med",
+        "source": "Børsen",
+        "published": "2026-12-18T05:00:00Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Republikanere vendte sig mod Trump-minister i opsigtsvækkende høring: “Du skader dit land”",
+        "url": "https://borsen.dk/nyheder/udland/republikanere-vendte-sig-mod-trump-minister-i-opsigtsvaekkende-horing-du-skader-dit-land",
+        "source": "Børsen",
+        "published": "2026-12-17T23:47:42Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
+      {
+        "title": "Amerikanske aktier lukker med markant fremgang",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/amerikanske-aktier-lukker-med-markant-fremgang",
+        "source": "Børsen",
+        "published": "2026-12-17T21:21:58Z",
+        "stocks": []
+      },
       {
         "title": "“Det offentlige mindsker løngabet – erhvervslivet står stille”",
         "url": "https://borsen.dk/nyheder/opinion/det-offentlige-mindsker-longabet-erhvervslivet-star-stille",
@@ -91,62 +128,25 @@
         ]
       },
       {
+        "title": "Nationalbanken følger ECB og hæver renten",
+        "url": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3",
+        "source": "DR",
+        "published": "2026-12-17T16:10:44Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
         "title": "Dansk aktie spås tocifret stigning: Her er tre aktier i fokus",
         "url": "https://borsen.dk/nyheder/marketreports/dansk-aktie-spas-tocifret-stigning-her-er-tre-aktier-i-fokus",
         "source": "Børsen",
         "published": "2026-12-17T16:05:13Z",
-        "stocks": []
-      },
-      {
-        "title": "Bocian: Ny renteforhøjelse bliver næppe den sidste",
-        "url": "https://borsen.dk/nyheder/okonomi/bocian-ny-renteforhojelse-bliver-naeppe-den-sidste",
-        "source": "Børsen",
-        "published": "2026-12-17T15:48:35Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Vagthund: Banker halter efter i våbenkapløb mod hackere",
-        "url": "https://borsen.dk/nyheder/finans/vagthund-banker-halter-efter-i-vabenkaplob-mod-hackere",
-        "source": "Børsen",
-        "published": "2026-12-17T15:14:07Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Nasdaq åbner med stor stigning",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/nasdaq-abner-med-stor-stigning",
-        "source": "Børsen",
-        "published": "2026-12-17T14:55:23Z",
-        "stocks": [
-          {
-            "company": "Novo Nordisk",
-            "ticker": "NOVO B",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Lægemidler og metabolisk sundhed",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Byggematerialekoncern får ny topchef efter enorme tab",
-        "url": "https://borsen.dk/nyheder/virksomheder/byggematerialekoncern-far-ny-topchef-efter-enorme-tab",
-        "source": "Børsen",
-        "published": "2026-12-17T14:26:58Z",
         "stocks": []
       }
     ],
@@ -239,28 +239,43 @@
         "stocks": []
       },
       {
-        "title": "Tidligere overvismand står i spidsen: Her er regeringens nye arbejdslivskommission",
-        "url": "https://borsen.dk/nyheder/politik/tidligere-overvismand-star-i-spidsen-her-er-regeringens-nye-arbejdslivskommission",
-        "source": "Børsen",
-        "published": "2026-12-17T09:16:55Z",
-        "stocks": []
-      },
-      {
-        "title": "USA’s tidligere udenrigsminister: Nu står Putin i katastrofal situation",
-        "url": "https://borsen.dk/nyheder/perspektiv/usas-tidligere-udenrigsminister-nu-star-putin-i-katastrofal-situation",
-        "source": "Børsen",
-        "published": "2026-12-17T09:02:23Z",
-        "stocks": []
-      },
-      {
         "title": "Kryptering væltede Patricks chikanesag: Nu advarer ekspert om »grundlæggende retssikkerhedsproblem«",
         "url": "https://www.version2.dk/artikel/kryptering-vaeltede-patricks-chikanesag-nu-advarer-ekspert-om-grundlaeggende-retssikkerhedsproblem",
         "source": "Version2",
         "published": "2026-12-16T04:00:00Z",
         "stocks": []
+      },
+      {
+        "title": "Blogindlæg: Hvorfor kan LA ikke lide Theta ?",
+        "url": "https://www.version2.dk/holdning/hvorfor-kan-la-ikke-lide-theta",
+        "source": "Version2",
+        "published": "2026-12-15T12:26:28Z",
+        "stocks": []
+      },
+      {
+        "title": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
+        "url": "https://www.version2.dk/holdning/saadan-tackler-vi-udvikling-med-agenter-praktiske-erfaringer-fra-frontlinjen",
+        "source": "Version2",
+        "published": "2026-12-11T14:00:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
       }
     ],
     "technology": [
+      {
+        "title": "Amerikanske aktier lukker med markant fremgang",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/amerikanske-aktier-lukker-med-markant-fremgang",
+        "source": "Børsen",
+        "published": "2026-12-17T21:21:58Z",
+        "stocks": []
+      },
       {
         "title": "“Renten står i vejen for julerally på aktiemarkedet”",
         "url": "https://borsen.dk/nyheder/opinion/renten-star-i-vejen-for-julerally-pa-aktiemarkedet",
@@ -392,12 +407,35 @@
         "source": "Børsen",
         "published": "2026-12-17T10:01:33Z",
         "stocks": []
+      }
+    ],
+    "society": [
+      {
+        "title": "Mudderskred dræber mindst 19 ved bjerge i Peru",
+        "url": "https://www.dr.dk/nyheder/seneste/mudderskred-draeber-mindst-19-ved-bjerge-i-peru",
+        "source": "DR",
+        "published": "2026-12-18T04:28:09Z",
+        "stocks": []
       },
       {
-        "title": "Analytiker: Demants væksttempo vil aftage i 2027",
-        "url": "https://borsen.dk/nyheder/virksomheder/analytiker-demants-vaeksttempo-vil-aftage-i-2027",
-        "source": "Børsen",
-        "published": "2026-12-17T09:49:04Z",
+        "title": "Mindst 13 omkommet i mudderskred i Peru",
+        "url": "https://www.dr.dk/nyheder/seneste/mindst-13-omkommet-i-mudderskred-i-peru",
+        "source": "DR",
+        "published": "2026-12-17T17:45:15Z",
+        "stocks": []
+      },
+      {
+        "title": "Repræsentanternes Hus stemmer for forbud mod kinesiske biler",
+        "url": "https://www.dr.dk/nyheder/seneste/repraesentanternes-hus-stemmer-forbud-mod-kinesiske-biler",
+        "source": "DR",
+        "published": "2026-12-17T16:52:04Z",
+        "stocks": []
+      },
+      {
+        "title": "Nationalbanken følger ECB og hæver renten",
+        "url": "https://www.dr.dk/nyheder/seneste/nationalbanken-foelger-ecb-og-haever-renten-3",
+        "source": "DR",
+        "published": "2026-12-17T16:10:44Z",
         "stocks": [
           {
             "company": "Danske Bank",
@@ -407,8 +445,71 @@
             "kind": "theme"
           }
         ]
+      },
+      {
+        "title": "Formodet bagmand i narkosag udleveret fra Dubai og varetægtsfængslet",
+        "url": "https://www.dr.dk/nyheder/seneste/formodet-bagmand-i-narkosag-udleveret-fra-dubai-og-varetaegtsfaengslet",
+        "source": "DR",
+        "published": "2026-12-17T15:57:43Z",
+        "stocks": []
+      },
+      {
+        "title": "Lidl tilbagekalder ænder",
+        "url": "https://www.dr.dk/nyheder/seneste/lidl-tilbagekalder-aender",
+        "source": "DR",
+        "published": "2026-12-17T15:17:39Z",
+        "stocks": []
+      },
+      {
+        "title": "21-årig tiltalt for at fremme terror på sociale medier",
+        "url": "https://www.dr.dk/nyheder/seneste/21-aarig-tiltalt-fremme-terror-paa-sociale-medier",
+        "source": "DR",
+        "published": "2026-12-17T14:31:18Z",
+        "stocks": []
+      },
+      {
+        "title": "Flere anholdt efter knivstikkeri i Nysted på Lolland",
+        "url": "https://www.dr.dk/nyheder/seneste/flere-anholdt-efter-knivstikkeri-i-nysted-paa-lolland",
+        "source": "DR",
+        "published": "2026-12-17T14:19:26Z",
+        "stocks": []
+      },
+      {
+        "title": "ECB hæver renten",
+        "url": "https://www.dr.dk/nyheder/seneste/ecb-haever-renten",
+        "source": "DR",
+        "published": "2026-12-17T13:38:04Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Imran Rashid er ny formand for Børnerådet",
+        "url": "https://www.dr.dk/nyheder/seneste/imran-rashid-er-ny-formand-boerneraadet",
+        "source": "DR",
+        "published": "2026-12-17T13:09:01Z",
+        "stocks": []
+      },
+      {
+        "title": "Til februar bliver de første spadestik taget til Københavns nye metrolinje",
+        "url": "https://www.dr.dk/nyheder/seneste/til-februar-bliver-de-foerste-spadestik-taget-til-koebenhavns-nye-metrolinje",
+        "source": "DR",
+        "published": "2026-12-17T11:43:50Z",
+        "stocks": []
+      },
+      {
+        "title": "EU vedtager den 22. sanktionspakke mod Rusland",
+        "url": "https://www.dr.dk/nyheder/seneste/eu-vedtager-den-22-sanktionspakke-mod-rusland",
+        "source": "DR",
+        "published": "2026-12-17T11:30:32Z",
+        "stocks": []
       }
-    ],
-    "society": []
+    ]
   }
 }
