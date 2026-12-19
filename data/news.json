@@ -1,7 +1,51 @@
 {
-  "updated": "2026-12-19T14:04:20Z",
+  "updated": "2026-12-19T19:47:15Z",
   "categories": {
     "economy": [
+      {
+        "title": "Historisk oprustning åbner milliardmarked for danske entreprenører",
+        "url": "https://borsen.dk/nyheder/virksomheder/historisk-oprustning-abner-milliardmarked-for-danske-entreprenorer",
+        "source": "Børsen",
+        "published": "2026-12-19T17:49:26Z",
+        "stocks": []
+      },
+      {
+        "title": "“Anthropics uvirkelige virkelighed løfter barren for innovation”",
+        "url": "https://borsen.dk/nyheder/opinion/anthropics-uvirkelige-virkelighed-lofter-barren-for-innovation",
+        "source": "Børsen",
+        "published": "2026-12-19T16:00:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Borgmesteren fra Cannes vil vende op og ned på Frankrig",
+        "url": "https://borsen.dk/nyheder/portraet/borgmesteren-fra-cannes-vil-vende-op-og-ned-pa-frankrig",
+        "source": "Børsen",
+        "published": "2026-12-19T15:00:56Z",
+        "stocks": []
+      },
+      {
+        "title": "Novo anlægger sag mod 32 selskaber for kopier af storsællert",
+        "url": "https://borsen.dk/nyheder/virksomheder/novo-anlaegger-sag-mod-32-selskaber-for-kopier-af-storsaellert",
+        "source": "Børsen",
+        "published": "2026-12-19T14:34:21Z",
+        "stocks": [
+          {
+            "company": "Novo Nordisk",
+            "ticker": "NOVO B",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Lægemidler og metabolisk sundhed",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "Førerløse lastbiler vinder frem i USA: Ekspert ser store gevinster for transportsektoren",
         "url": "https://borsen.dk/nyheder/virksomheder/forerlose-lastbiler-vinder-frem-i-usa-ekspert-ser-store-gevinster-for-transportsektoren",
@@ -81,45 +125,38 @@
             "kind": "theme"
           }
         ]
-      },
+      }
+    ],
+    "leadership": [
       {
-        "title": "Tunge investorer vil købe aktier i vækstmarkederne – bør du følge efter?",
-        "url": "https://borsen.dk/nyheder/investor/tunge-investorer-vil-kobe-aktier-i-vaekstmarkederne-bor-du-folge-efter",
+        "title": "“Tech-giganterne former fremtiden med et kvindesyn fra fortiden”",
+        "url": "https://borsen.dk/nyheder/opinion/tech-giganterne-former-fremtiden-med-et-kvindesyn-fra-fortiden",
         "source": "Børsen",
-        "published": "2026-12-19T05:00:00Z",
+        "published": "2026-12-19T19:00:00Z",
         "stocks": []
       },
       {
-        "title": "Aktieluk i USA: Micron tabte pusten i ellers fortsat grønt marked",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-micron-tabte-pusten-i-ellers-fortsat-gront-marked",
+        "title": "Historisk oprustning åbner milliardmarked for danske entreprenører",
+        "url": "https://borsen.dk/nyheder/virksomheder/historisk-oprustning-abner-milliardmarked-for-danske-entreprenorer",
         "source": "Børsen",
-        "published": "2026-12-18T21:09:13Z",
+        "published": "2026-12-19T17:49:26Z",
         "stocks": []
       },
       {
-        "title": "Professor: Danfoss-produkter i Rusland bør få myndigheder til at reagere",
-        "url": "https://borsen.dk/nyheder/virksomheder/professor-danfoss-produkter-i-rusland-bor-fa-myndigheder-til-at-reagere",
+        "title": "“Anthropics uvirkelige virkelighed løfter barren for innovation”",
+        "url": "https://borsen.dk/nyheder/opinion/anthropics-uvirkelige-virkelighed-lofter-barren-for-innovation",
         "source": "Børsen",
-        "published": "2026-12-18T20:23:28Z",
+        "published": "2026-12-19T16:00:00Z",
         "stocks": [
           {
-            "company": "A.P. Møller–Mærsk",
-            "ticker": "MAERSK B",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Containerfragt og skibsfart",
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
             "kind": "theme"
           }
         ]
       },
-      {
-        "title": "“Erhvervslivet overser sit eget produktivitetsproblem”",
-        "url": "https://borsen.dk/nyheder/opinion/erhvervslivet-overser-sit-eget-produktivitetsproblem",
-        "source": "Børsen",
-        "published": "2026-12-18T19:00:00Z",
-        "stocks": []
-      }
-    ],
-    "leadership": [
       {
         "title": "Firmajulegaven er blevet en millionforretning – og en forventning",
         "url": "https://borsen.dk/nyheder/okonomi/firmajulegaven-er-blevet-en-millionforretning-og-en-forventning",
@@ -213,30 +250,31 @@
         "source": "Børsen",
         "published": "2026-12-18T12:14:53Z",
         "stocks": []
-      },
-      {
-        "title": "Novos USA-chef: “Kritisk vigtig” lancering af nyt salgshåb",
-        "url": "https://borsen.dk/nyheder/virksomheder/novos-usa-chef-kritisk-vigtig-lancering-af-nyt-salgshab",
-        "source": "Børsen",
-        "published": "2026-12-18T11:09:37Z",
-        "stocks": []
-      },
-      {
-        "title": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
-        "url": "https://www.version2.dk/artikel/kraenkerbrillen-til-debat-i-sverige-skal-de-forbydes-i-den-offentlige-sektor",
-        "source": "Version2",
-        "published": "2026-12-18T09:07:32Z",
-        "stocks": []
-      },
-      {
-        "title": "Kryptering væltede Patricks chikanesag: Nu advarer ekspert om »grundlæggende retssikkerhedsproblem«",
-        "url": "https://www.version2.dk/artikel/kryptering-vaeltede-patricks-chikanesag-nu-advarer-ekspert-om-grundlaeggende-retssikkerhedsproblem",
-        "source": "Version2",
-        "published": "2026-12-16T04:00:00Z",
-        "stocks": []
       }
     ],
     "technology": [
+      {
+        "title": "“Tech-giganterne former fremtiden med et kvindesyn fra fortiden”",
+        "url": "https://borsen.dk/nyheder/opinion/tech-giganterne-former-fremtiden-med-et-kvindesyn-fra-fortiden",
+        "source": "Børsen",
+        "published": "2026-12-19T19:00:00Z",
+        "stocks": []
+      },
+      {
+        "title": "“Anthropics uvirkelige virkelighed løfter barren for innovation”",
+        "url": "https://borsen.dk/nyheder/opinion/anthropics-uvirkelige-virkelighed-lofter-barren-for-innovation",
+        "source": "Børsen",
+        "published": "2026-12-19T16:00:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "Hvor bliver AI-gevinsterne af? Det kigger tunge investorer efter nu",
         "url": "https://borsen.dk/nyheder/investor/hvor-bliver-ai-gevinsterne-af-det-kigger-tunge-investorer-efter-nu",
@@ -341,28 +379,35 @@
         ]
       },
       {
-        "title": "“Et cyberangreb behøver ikke ramme de største virksomheder for at skade dansk økonomi”",
-        "url": "https://borsen.dk/nyheder/opinion/et-cyberangreb-behover-ikke-ramme-de-storste-virksomheder-for-at-skade-dansk-okonomi",
-        "source": "Børsen",
-        "published": "2026-12-18T11:41:33Z",
-        "stocks": []
-      },
-      {
         "title": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
         "url": "https://www.version2.dk/artikel/elbil-maal-naaet-tre-aar-foer-tid-danskerne-har-overhalet-vores-forventninger-indenom",
         "source": "Version2",
         "published": "2026-12-18T11:21:32Z",
         "stocks": []
-      },
-      {
-        "title": "Mangel på salt kan bremse udviklingen af atomdrevne skibe",
-        "url": "https://www.version2.dk/artikel/mangel-paa-salt-kan-bremse-udviklingen-af-atomdrevne-skibe",
-        "source": "Version2",
-        "published": "2026-12-18T11:03:29Z",
-        "stocks": []
       }
     ],
     "society": [
+      {
+        "title": "Nye sammenstød i Bangladesh koster mindst fem livet",
+        "url": "https://www.dr.dk/nyheder/seneste/nye-sammenstoed-i-bangladesh-koster-mindst-fem-livet",
+        "source": "DR",
+        "published": "2026-12-19T18:59:40Z",
+        "stocks": []
+      },
+      {
+        "title": "Ikea vil åbne op mod 300 små butikker de kommende år",
+        "url": "https://www.dr.dk/nyheder/seneste/ikea-vil-aabne-op-mod-300-smaa-butikker-de-kommende-aar",
+        "source": "DR",
+        "published": "2026-12-19T18:17:37Z",
+        "stocks": []
+      },
+      {
+        "title": "Milliarddyrt dansk James Bond-spil får en efterfølger",
+        "url": "https://www.dr.dk/nyheder/seneste/milliarddyrt-dansk-james-bond-spil-faar-en-efterfoelger",
+        "source": "DR",
+        "published": "2026-12-19T15:38:20Z",
+        "stocks": []
+      },
       {
         "title": "Cyklist i kritisk tilstand efter påkørsel: Formodet flugtbilist anholdt",
         "url": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-formodet-flugtbilist-anholdt",
@@ -424,27 +469,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/te-tilbagekaldes",
         "source": "DR",
         "published": "2026-12-18T14:55:13Z",
-        "stocks": []
-      },
-      {
-        "title": "Carlsberg sælger sin canadiske forretning",
-        "url": "https://www.dr.dk/nyheder/seneste/carlsberg-saelger-sin-canadiske-forretning",
-        "source": "DR",
-        "published": "2026-12-18T14:13:16Z",
-        "stocks": []
-      },
-      {
-        "title": "Eksperter vil se på muligt forbud mod AfD",
-        "url": "https://www.dr.dk/nyheder/udland/eksperter-vil-se-paa-muligt-forbud-mod-afd",
-        "source": "DR",
-        "published": "2026-12-18T13:17:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Tortillabrød tilbagekaldes efter fund af dyrelort",
-        "url": "https://www.dr.dk/nyheder/seneste/tortillabroed-tilbagekaldes-efter-fund-af-dyrelort",
-        "source": "DR",
-        "published": "2026-12-18T12:54:37Z",
         "stocks": []
       }
     ]
