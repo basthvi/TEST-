@@ -1,7 +1,94 @@
 {
-  "updated": "2026-12-19T05:00:08Z",
+  "updated": "2026-12-19T14:04:20Z",
   "categories": {
     "economy": [
+      {
+        "title": "Førerløse lastbiler vinder frem i USA: Ekspert ser store gevinster for transportsektoren",
+        "url": "https://borsen.dk/nyheder/virksomheder/forerlose-lastbiler-vinder-frem-i-usa-ekspert-ser-store-gevinster-for-transportsektoren",
+        "source": "Børsen",
+        "published": "2026-12-19T13:00:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Dagens prisoverblik: Tjek elprisen time for time",
+        "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-tjek-elprisen-time-for-time",
+        "source": "Børsen",
+        "published": "2026-12-19T12:16:35Z",
+        "stocks": []
+      },
+      {
+        "title": "Hvor bliver AI-gevinsterne af? Det kigger tunge investorer efter nu",
+        "url": "https://borsen.dk/nyheder/investor/hvor-bliver-ai-gevinsterne-af-det-kigger-tunge-investorer-efter-nu",
+        "source": "Børsen",
+        "published": "2026-12-19T11:00:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Novos vægttabspille kommer på markedet i Danmark – høj efterspørgsel ventes",
+        "url": "https://borsen.dk/nyheder/generelt/novos-vaegttabspille-kommer-pa-markedet-i-danmark-hoj-eftersporgsel-ventes",
+        "source": "Børsen",
+        "published": "2026-12-19T10:48:12Z",
+        "stocks": [
+          {
+            "company": "Novo Nordisk",
+            "ticker": "NOVO B",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
+      {
+        "title": "“Arveafgift forvanskes til arverabat”",
+        "url": "https://borsen.dk/nyheder/opinion/arveafgift-forvanskes-til-arverabat",
+        "source": "Børsen",
+        "published": "2026-12-19T09:30:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Firmajulegaven er blevet en millionforretning – og en forventning",
+        "url": "https://borsen.dk/nyheder/okonomi/firmajulegaven-er-blevet-en-millionforretning-og-en-forventning",
+        "source": "Børsen",
+        "published": "2026-12-19T09:00:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Efter syv år blev Birgitte Bonnesen frikendt – nu gør hun klar til et nyt liv",
+        "url": "https://borsen.dk/nyheder/pleasure/efter-syv-ar-blev-birgitte-bonnesen-frikendt-nu-gor-hun-klar-til-et-nyt-liv",
+        "source": "Børsen",
+        "published": "2026-12-19T08:01:49Z",
+        "stocks": []
+      },
+      {
+        "title": "Bankansatte sidder i saksen ved mistænkelige handler – ny dom kan lette tågen",
+        "url": "https://borsen.dk/nyheder/finans/bankansatte-sidder-i-saksen-ved-mistaenkelige-handler-ny-dom-kan-lette-tagen",
+        "source": "Børsen",
+        "published": "2026-12-19T06:00:00Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Tunge investorer vil købe aktier i vækstmarkederne – bør du følge efter?",
+        "url": "https://borsen.dk/nyheder/investor/tunge-investorer-vil-kobe-aktier-i-vaekstmarkederne-bor-du-folge-efter",
+        "source": "Børsen",
+        "published": "2026-12-19T05:00:00Z",
+        "stocks": []
+      },
       {
         "title": "Aktieluk i USA: Micron tabte pusten i ellers fortsat grønt marked",
         "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-micron-tabte-pusten-i-ellers-fortsat-gront-marked",
@@ -30,96 +117,16 @@
         "source": "Børsen",
         "published": "2026-12-18T19:00:00Z",
         "stocks": []
-      },
-      {
-        "title": "Verisure bekræfter købstilbud fra kapitalfond",
-        "url": "https://borsen.dk/nyheder/virksomheder/verisure-bekraefter-kobstilbud-fra-kapitalfond",
-        "source": "Børsen",
-        "published": "2026-12-18T18:08:43Z",
-        "stocks": []
-      },
-      {
-        "title": "Aktiestatus i USA: Micron går mod strømmen i fortsat positivt marked",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktiestatus-i-usa-micron-gar-mod-strommen-i-fortsat-positivt-marked",
-        "source": "Børsen",
-        "published": "2026-12-18T17:17:54Z",
-        "stocks": []
-      },
-      {
-        "title": "Aktier i Europa: Plusserne voksede – alarmselskab til vejrs på opkøbsrygte",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-europa-plusserne-voksede-alarmselskab-til-vejrs-pa-opkobsrygte",
-        "source": "Børsen",
-        "published": "2026-12-18T17:09:52Z",
-        "stocks": []
-      },
-      {
-        "title": "Novo-aktien vender rundt – Demant stryger til tops i C25",
-        "url": "https://borsen.dk/nyheder/marketreports/novo-aktien-vender-rundt-demant-stryger-til-tops-i-c25",
-        "source": "Børsen",
-        "published": "2026-12-18T16:04:11Z",
-        "stocks": []
-      },
-      {
-        "title": "Techaktier er under pres – men én AI-aktie er steget 40 pct. på en måned",
-        "url": "https://borsen.dk/nyheder/investor/techaktier-er-under-pres-men-en-ai-aktie-er-steget-40-pct-pa-en-maned",
-        "source": "Børsen",
-        "published": "2026-12-18T15:45:00Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Aktieåbning i USA: Chipkæmpe dæmper købsappetitten",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieabning-i-usa-chipkaempe-daemper-kobsappetitten",
-        "source": "Børsen",
-        "published": "2026-12-18T14:49:31Z",
-        "stocks": []
-      },
-      {
-        "title": "Finanstilsynet beder Fynske Bank skrue ned for væksten",
-        "url": "https://borsen.dk/nyheder/finans/finanstilsynet-beder-fynske-bank-skrue-ned-for-vaeksten",
-        "source": "Børsen",
-        "published": "2026-12-18T13:15:17Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "“Når stress bliver en driftsrisiko”",
-        "url": "https://borsen.dk/nyheder/opinion/nar-stress-bliver-en-driftsrisiko",
-        "source": "Børsen",
-        "published": "2026-12-18T12:14:53Z",
-        "stocks": []
-      },
-      {
-        "title": "Danske Bank var 11 dage om at informere kunder om hackerangreb",
-        "url": "https://borsen.dk/nyheder/finans/danske-bank-var-11-dage-om-at-informere-kunder-om-hackerangreb",
-        "source": "Børsen",
-        "published": "2026-12-18T11:55:58Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Selskabet nævnes i nyheden",
-            "kind": "direct"
-          }
-        ]
       }
     ],
     "leadership": [
+      {
+        "title": "Firmajulegaven er blevet en millionforretning – og en forventning",
+        "url": "https://borsen.dk/nyheder/okonomi/firmajulegaven-er-blevet-en-millionforretning-og-en-forventning",
+        "source": "Børsen",
+        "published": "2026-12-19T09:00:00Z",
+        "stocks": []
+      },
       {
         "title": "Mangione får 35,5 års fængsel for drab på forsikringsboss",
         "url": "https://borsen.dk/nyheder/udland/mangione-far-355-ars-faengsel-for-drab-pa-forsikringsboss",
@@ -222,29 +229,29 @@
         "stocks": []
       },
       {
-        "title": "Karen Frøsig stod bag fyring af Eccos topchef",
-        "url": "https://borsen.dk/nyheder/virksomheder/karen-frosig-stod-bag-fyring-af-eccos-topchef",
-        "source": "Børsen",
-        "published": "2026-12-18T09:03:14Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "“Nemlig har gjort det, mange ledelser forsømmer: Valgt fra”",
-        "url": "https://borsen.dk/nyheder/opinion/nemlig-har-gjort-det-mange-ledelser-forsommer-valgt-fra",
-        "source": "Børsen",
-        "published": "2026-12-18T07:37:22Z",
+        "title": "Kryptering væltede Patricks chikanesag: Nu advarer ekspert om »grundlæggende retssikkerhedsproblem«",
+        "url": "https://www.version2.dk/artikel/kryptering-vaeltede-patricks-chikanesag-nu-advarer-ekspert-om-grundlaeggende-retssikkerhedsproblem",
+        "source": "Version2",
+        "published": "2026-12-16T04:00:00Z",
         "stocks": []
       }
     ],
     "technology": [
+      {
+        "title": "Hvor bliver AI-gevinsterne af? Det kigger tunge investorer efter nu",
+        "url": "https://borsen.dk/nyheder/investor/hvor-bliver-ai-gevinsterne-af-det-kigger-tunge-investorer-efter-nu",
+        "source": "Børsen",
+        "published": "2026-12-19T11:00:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "Aktieluk i USA: Micron tabte pusten i ellers fortsat grønt marked",
         "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-micron-tabte-pusten-i-ellers-fortsat-gront-marked",
@@ -353,16 +360,16 @@
         "source": "Version2",
         "published": "2026-12-18T11:03:29Z",
         "stocks": []
-      },
-      {
-        "title": "Volvo-spareplan møder hård kritik: »Det kan blive katastrofalt«",
-        "url": "https://www.version2.dk/artikel/volvo-spareplan-moeder-haard-kritik-det-kan-blive-katastrofalt",
-        "source": "Version2",
-        "published": "2026-12-18T10:00:23Z",
-        "stocks": []
       }
     ],
     "society": [
+      {
+        "title": "Cyklist i kritisk tilstand efter påkørsel: Formodet flugtbilist anholdt",
+        "url": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-formodet-flugtbilist-anholdt",
+        "source": "DR",
+        "published": "2026-12-19T09:33:57Z",
+        "stocks": []
+      },
       {
         "title": "Cyklist i kritisk tilstand efter påkørsel i Aarhus",
         "url": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-i-aarhus",
@@ -439,21 +446,6 @@
         "source": "DR",
         "published": "2026-12-18T12:54:37Z",
         "stocks": []
-      },
-      {
-        "title": "Millionbøde til Realkredit Danmark",
-        "url": "https://www.dr.dk/nyheder/seneste/millionboede-til-realkredit-danmark",
-        "source": "DR",
-        "published": "2026-12-18T11:37:24Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
       }
     ]
   }
