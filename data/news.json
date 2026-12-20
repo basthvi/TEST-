@@ -1,7 +1,58 @@
 {
-  "updated": "2026-12-19T19:47:15Z",
+  "updated": "2026-12-20T14:27:20Z",
   "categories": {
     "economy": [
+      {
+        "title": "“AI kan øge produktiviteten – og svække konkurrencekraften”",
+        "url": "https://borsen.dk/nyheder/opinion/ai-kan-oge-produktiviteten-og-svaekke-konkurrencekraften",
+        "source": "Børsen",
+        "published": "2026-12-20T14:15:37Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Stark-topchef: “Vi er blevet lidt for forelskede i fejl”",
+        "url": "https://borsen.dk/nyheder/opinion/stark-topchef-vi-er-blevet-lidt-for-forelskede-i-fejl",
+        "source": "Børsen",
+        "published": "2026-12-20T13:09:17Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Dagens prisoverblik: Tjek prisen på el, gas og brændstof",
+        "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-tjek-prisen-pa-el-gas-og-braendstof",
+        "source": "Børsen",
+        "published": "2026-12-20T12:23:35Z",
+        "stocks": []
+      },
+      {
+        "title": "Overset pensionsgrænse kan koste dyrt: Tjek den før nytår",
+        "url": "https://borsen.dk/nyheder/okonomi/overset-pensionsgraense-kan-koste-dyrt-tjek-den-for-nytar",
+        "source": "Børsen",
+        "published": "2026-12-20T11:00:58Z",
+        "stocks": []
+      },
+      {
+        "title": "Efter ministerhøring: USA sortlister Megaspeeds indonesiske forretning og 46 andre selskaber",
+        "url": "https://borsen.dk/nyheder/udland/efter-ministerhoring-usa-sortlister-megaspeeds-indonesiske-forretning-og-46-andre-selskaber",
+        "source": "Børsen",
+        "published": "2026-12-20T10:15:00Z",
+        "stocks": []
+      },
       {
         "title": "Historisk oprustning åbner milliardmarked for danske entreprenører",
         "url": "https://borsen.dk/nyheder/virksomheder/historisk-oprustning-abner-milliardmarked-for-danske-entreprenorer",
@@ -54,13 +105,6 @@
         "stocks": []
       },
       {
-        "title": "Dagens prisoverblik: Tjek elprisen time for time",
-        "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-tjek-elprisen-time-for-time",
-        "source": "Børsen",
-        "published": "2026-12-19T12:16:35Z",
-        "stocks": []
-      },
-      {
         "title": "Hvor bliver AI-gevinsterne af? Det kigger tunge investorer efter nu",
         "url": "https://borsen.dk/nyheder/investor/hvor-bliver-ai-gevinsterne-af-det-kigger-tunge-investorer-efter-nu",
         "source": "Børsen",
@@ -89,45 +133,61 @@
             "kind": "direct"
           }
         ]
-      },
-      {
-        "title": "“Arveafgift forvanskes til arverabat”",
-        "url": "https://borsen.dk/nyheder/opinion/arveafgift-forvanskes-til-arverabat",
-        "source": "Børsen",
-        "published": "2026-12-19T09:30:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Firmajulegaven er blevet en millionforretning – og en forventning",
-        "url": "https://borsen.dk/nyheder/okonomi/firmajulegaven-er-blevet-en-millionforretning-og-en-forventning",
-        "source": "Børsen",
-        "published": "2026-12-19T09:00:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Efter syv år blev Birgitte Bonnesen frikendt – nu gør hun klar til et nyt liv",
-        "url": "https://borsen.dk/nyheder/pleasure/efter-syv-ar-blev-birgitte-bonnesen-frikendt-nu-gor-hun-klar-til-et-nyt-liv",
-        "source": "Børsen",
-        "published": "2026-12-19T08:01:49Z",
-        "stocks": []
-      },
-      {
-        "title": "Bankansatte sidder i saksen ved mistænkelige handler – ny dom kan lette tågen",
-        "url": "https://borsen.dk/nyheder/finans/bankansatte-sidder-i-saksen-ved-mistaenkelige-handler-ny-dom-kan-lette-tagen",
-        "source": "Børsen",
-        "published": "2026-12-19T06:00:00Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
       }
     ],
     "leadership": [
+      {
+        "title": "Stark-topchef: “Vi er blevet lidt for forelskede i fejl”",
+        "url": "https://borsen.dk/nyheder/opinion/stark-topchef-vi-er-blevet-lidt-for-forelskede-i-fejl",
+        "source": "Børsen",
+        "published": "2026-12-20T13:09:17Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Overset pensionsgrænse kan koste dyrt: Tjek den før nytår",
+        "url": "https://borsen.dk/nyheder/okonomi/overset-pensionsgraense-kan-koste-dyrt-tjek-den-for-nytar",
+        "source": "Børsen",
+        "published": "2026-12-20T11:00:58Z",
+        "stocks": []
+      },
+      {
+        "title": "AI sætter turbo på unge advokaters karriere: “De, der har lyst til at læne sig ind i det her, har enormt meget at vinde”",
+        "url": "https://borsen.dk/nyheder/ai/ai-saetter-turbo-pa-unge-advokaters-karriere-de-der-har-lyst-til-at-laene-sig-ind-i-det-her-har-enormt-meget-at-vinde",
+        "source": "Børsen",
+        "published": "2026-12-20T07:30:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Shippingtopchef: USA er selv ved at rive den gamle verdensorden fra hinanden",
+        "url": "https://borsen.dk/nyheder/virksomheder/shippingtopchef-usa-er-selv-ved-at-rive-den-gamle-verdensorden-fra-hinanden",
+        "source": "Børsen",
+        "published": "2026-12-20T05:00:00Z",
+        "stocks": [
+          {
+            "company": "A.P. Møller–Mærsk",
+            "ticker": "MAERSK B",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Containerfragt og skibsfart",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "“Tech-giganterne former fremtiden med et kvindesyn fra fortiden”",
         "url": "https://borsen.dk/nyheder/opinion/tech-giganterne-former-fremtiden-med-et-kvindesyn-fra-fortiden",
@@ -186,73 +246,66 @@
         "stocks": []
       },
       {
-        "title": "Novochef flytter Lilly-duel fra vægt til trapper",
-        "url": "https://borsen.dk/nyheder/virksomheder/novochef-flytter-lilly-duel-fra-vaegt-til-trapper",
-        "source": "Børsen",
-        "published": "2026-12-18T15:15:00Z",
-        "stocks": [
-          {
-            "company": "Novo Nordisk",
-            "ticker": "NOVO B",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Selskabet nævnes i nyheden",
-            "kind": "direct"
-          }
-        ]
-      },
-      {
-        "title": "Coloplast finder ny direktør til problembarn",
-        "url": "https://borsen.dk/nyheder/virksomheder/coloplast-finder-ny-direktor-til-problembarn",
-        "source": "Børsen",
-        "published": "2026-12-18T13:18:43Z",
-        "stocks": [
-          {
-            "company": "Novo Nordisk",
-            "ticker": "NOVO B",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Lægemidler og metabolisk sundhed",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Cadeler flytter hjemsted til Storbritannien og får direkte notering i New York",
-        "url": "https://borsen.dk/nyheder/virksomheder/cadeler-flytter-hjemsted-til-storbritannien-og-far-direkte-notering-i-new-york",
-        "source": "Børsen",
-        "published": "2026-12-18T12:42:25Z",
-        "stocks": [
-          {
-            "company": "Vestas",
-            "ticker": "VWS",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Vindmøller og vindenergi",
-            "kind": "theme"
-          },
-          {
-            "company": "Ørsted",
-            "ticker": "ORSTED",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Havvind og energiprojekter",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Efter krak: Eksdirektør må selv betale for deltagelse i kongeligt skydeselskab",
-        "url": "https://borsen.dk/nyheder/virksomheder/efter-krak-eksdirektor-ma-selv-betale-for-deltagelse-i-kongeligt-skydeselskab",
-        "source": "Børsen",
-        "published": "2026-12-18T12:31:00Z",
-        "stocks": []
-      },
-      {
-        "title": "“Når stress bliver en driftsrisiko”",
-        "url": "https://borsen.dk/nyheder/opinion/nar-stress-bliver-en-driftsrisiko",
-        "source": "Børsen",
-        "published": "2026-12-18T12:14:53Z",
+        "title": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
+        "url": "https://www.version2.dk/artikel/kraenkerbrillen-til-debat-i-sverige-skal-de-forbydes-i-den-offentlige-sektor",
+        "source": "Version2",
+        "published": "2026-12-18T09:07:32Z",
         "stocks": []
       }
     ],
     "technology": [
+      {
+        "title": "“AI kan øge produktiviteten – og svække konkurrencekraften”",
+        "url": "https://borsen.dk/nyheder/opinion/ai-kan-oge-produktiviteten-og-svaekke-konkurrencekraften",
+        "source": "Børsen",
+        "published": "2026-12-20T14:15:37Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Stark-topchef: “Vi er blevet lidt for forelskede i fejl”",
+        "url": "https://borsen.dk/nyheder/opinion/stark-topchef-vi-er-blevet-lidt-for-forelskede-i-fejl",
+        "source": "Børsen",
+        "published": "2026-12-20T13:09:17Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Blogindlæg: Pladsproblemerne i Datamuseum.dk",
+        "url": "https://www.version2.dk/holdning/pladsproblemerne-i-datamuseumdk",
+        "source": "Version2",
+        "published": "2026-12-20T11:11:49Z",
+        "stocks": []
+      },
+      {
+        "title": "AI sætter turbo på unge advokaters karriere: “De, der har lyst til at læne sig ind i det her, har enormt meget at vinde”",
+        "url": "https://borsen.dk/nyheder/ai/ai-saetter-turbo-pa-unge-advokaters-karriere-de-der-har-lyst-til-at-laene-sig-ind-i-det-her-har-enormt-meget-at-vinde",
+        "source": "Børsen",
+        "published": "2026-12-20T07:30:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "“Tech-giganterne former fremtiden med et kvindesyn fra fortiden”",
         "url": "https://borsen.dk/nyheder/opinion/tech-giganterne-former-fremtiden-med-et-kvindesyn-fra-fortiden",
@@ -327,58 +380,6 @@
         "stocks": []
       },
       {
-        "title": "Techaktier er under pres – men én AI-aktie er steget 40 pct. på en måned",
-        "url": "https://borsen.dk/nyheder/investor/techaktier-er-under-pres-men-en-ai-aktie-er-steget-40-pct-pa-en-maned",
-        "source": "Børsen",
-        "published": "2026-12-18T15:45:00Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Novochef flytter Lilly-duel fra vægt til trapper",
-        "url": "https://borsen.dk/nyheder/virksomheder/novochef-flytter-lilly-duel-fra-vaegt-til-trapper",
-        "source": "Børsen",
-        "published": "2026-12-18T15:15:00Z",
-        "stocks": [
-          {
-            "company": "Novo Nordisk",
-            "ticker": "NOVO B",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Selskabet nævnes i nyheden",
-            "kind": "direct"
-          }
-        ]
-      },
-      {
-        "title": "Aktieåbning i USA: Chipkæmpe dæmper købsappetitten",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieabning-i-usa-chipkaempe-daemper-kobsappetitten",
-        "source": "Børsen",
-        "published": "2026-12-18T14:49:31Z",
-        "stocks": []
-      },
-      {
-        "title": "Danske Bank var 11 dage om at informere kunder om hackerangreb",
-        "url": "https://borsen.dk/nyheder/finans/danske-bank-var-11-dage-om-at-informere-kunder-om-hackerangreb",
-        "source": "Børsen",
-        "published": "2026-12-18T11:55:58Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Selskabet nævnes i nyheden",
-            "kind": "direct"
-          }
-        ]
-      },
-      {
         "title": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
         "url": "https://www.version2.dk/artikel/elbil-maal-naaet-tre-aar-foer-tid-danskerne-har-overhalet-vores-forventninger-indenom",
         "source": "Version2",
@@ -387,6 +388,34 @@
       }
     ],
     "society": [
+      {
+        "title": "Påkørt cyklist uden for livsfare",
+        "url": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
+        "source": "DR",
+        "published": "2026-12-20T12:34:35Z",
+        "stocks": []
+      },
+      {
+        "title": "Dansk rekord slået med 0,01 sekund",
+        "url": "https://www.dr.dk/nyheder/seneste/dansk-rekord-slaaet-med-0-01-sekund",
+        "source": "DR",
+        "published": "2026-12-20T11:59:44Z",
+        "stocks": []
+      },
+      {
+        "title": "Iran forbyder GTA 6",
+        "url": "https://www.dr.dk/nyheder/seneste/iran-forbyder-gta-6",
+        "source": "DR",
+        "published": "2026-12-20T11:26:46Z",
+        "stocks": []
+      },
+      {
+        "title": "Jordan henretter flere terrordømte",
+        "url": "https://www.dr.dk/nyheder/seneste/jordan-henretter-flere-terrordoemte",
+        "source": "DR",
+        "published": "2026-12-20T05:49:20Z",
+        "stocks": []
+      },
       {
         "title": "Nye sammenstød i Bangladesh koster mindst fem livet",
         "url": "https://www.dr.dk/nyheder/seneste/nye-sammenstoed-i-bangladesh-koster-mindst-fem-livet",
@@ -441,34 +470,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/usa-betegner-nve-netvaerk-som-terrororganisation",
         "source": "DR",
         "published": "2026-12-18T19:03:11Z",
-        "stocks": []
-      },
-      {
-        "title": "Fire varetægtsfængslet for millionkup mod guldsmed",
-        "url": "https://www.dr.dk/nyheder/seneste/fire-varetaegtsfaengslet-millionkup-mod-guldsmed",
-        "source": "DR",
-        "published": "2026-12-18T16:53:04Z",
-        "stocks": []
-      },
-      {
-        "title": "Teenagere dømt for voldtægt af mindreårige",
-        "url": "https://www.dr.dk/nyheder/seneste/teenagere-doemt-voldtaegt-af-mindreaarige",
-        "source": "DR",
-        "published": "2026-12-18T15:59:08Z",
-        "stocks": []
-      },
-      {
-        "title": "Tre varetægtsfængslet for knivstikkeri i Nysted",
-        "url": "https://www.dr.dk/nyheder/seneste/tre-varetaegtsfaengslet-knivstikkeri-i-nysted",
-        "source": "DR",
-        "published": "2026-12-18T14:57:49Z",
-        "stocks": []
-      },
-      {
-        "title": "Te tilbagekaldes",
-        "url": "https://www.dr.dk/nyheder/seneste/te-tilbagekaldes",
-        "source": "DR",
-        "published": "2026-12-18T14:55:13Z",
         "stocks": []
       }
     ]
