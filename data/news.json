@@ -1,7 +1,21 @@
 {
-  "updated": "2026-12-20T14:27:20Z",
+  "updated": "2026-12-20T19:58:46Z",
   "categories": {
     "economy": [
+      {
+        "title": "“Andelsboligejerne har udsigt til et skattesmæk, der kan vare i årtier”",
+        "url": "https://borsen.dk/nyheder/opinion/andelsboligejerne-har-udsigt-til-et-skattesmaek-der-kan-vare-i-artier",
+        "source": "Børsen",
+        "published": "2026-12-20T18:10:25Z",
+        "stocks": []
+      },
+      {
+        "title": "Er din portefølje godt nok dækket ind? Her er eksperters tjekliste",
+        "url": "https://borsen.dk/nyheder/investor/er-din-portefolje-godt-nok-daekket-ind-her-er-eksperters-tjekliste",
+        "source": "Børsen",
+        "published": "2026-12-20T16:00:09Z",
+        "stocks": []
+      },
       {
         "title": "“AI kan øge produktiviteten – og svække konkurrencekraften”",
         "url": "https://borsen.dk/nyheder/opinion/ai-kan-oge-produktiviteten-og-svaekke-konkurrencekraften",
@@ -103,39 +117,16 @@
         "source": "Børsen",
         "published": "2026-12-19T13:00:00Z",
         "stocks": []
-      },
-      {
-        "title": "Hvor bliver AI-gevinsterne af? Det kigger tunge investorer efter nu",
-        "url": "https://borsen.dk/nyheder/investor/hvor-bliver-ai-gevinsterne-af-det-kigger-tunge-investorer-efter-nu",
-        "source": "Børsen",
-        "published": "2026-12-19T11:00:00Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Novos vægttabspille kommer på markedet i Danmark – høj efterspørgsel ventes",
-        "url": "https://borsen.dk/nyheder/generelt/novos-vaegttabspille-kommer-pa-markedet-i-danmark-hoj-eftersporgsel-ventes",
-        "source": "Børsen",
-        "published": "2026-12-19T10:48:12Z",
-        "stocks": [
-          {
-            "company": "Novo Nordisk",
-            "ticker": "NOVO B",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Selskabet nævnes i nyheden",
-            "kind": "direct"
-          }
-        ]
       }
     ],
     "leadership": [
+      {
+        "title": "Mindst én er dræbt af skud under Hizbollah-protest i Beirut",
+        "url": "https://borsen.dk/nyheder/udland/mindst-en-er-draebt-af-skud-under-hizbollah-protest-i-beirut",
+        "source": "Børsen",
+        "published": "2026-12-20T16:03:44Z",
+        "stocks": []
+      },
       {
         "title": "Stark-topchef: “Vi er blevet lidt for forelskede i fejl”",
         "url": "https://borsen.dk/nyheder/opinion/stark-topchef-vi-er-blevet-lidt-for-forelskede-i-fejl",
@@ -244,16 +235,16 @@
         "source": "Børsen",
         "published": "2026-12-18T19:00:00Z",
         "stocks": []
-      },
-      {
-        "title": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
-        "url": "https://www.version2.dk/artikel/kraenkerbrillen-til-debat-i-sverige-skal-de-forbydes-i-den-offentlige-sektor",
-        "source": "Version2",
-        "published": "2026-12-18T09:07:32Z",
-        "stocks": []
       }
     ],
     "technology": [
+      {
+        "title": "“Hvorfor bygge en dyr it-platform, før vi kender behovet?”",
+        "url": "https://borsen.dk/nyheder/opinion/hvorfor-bygge-en-dyr-it-platform-for-vi-kender-behovet",
+        "source": "Børsen",
+        "published": "2026-12-20T17:00:00Z",
+        "stocks": []
+      },
       {
         "title": "“AI kan øge produktiviteten – og svække konkurrencekraften”",
         "url": "https://borsen.dk/nyheder/opinion/ai-kan-oge-produktiviteten-og-svaekke-konkurrencekraften",
@@ -351,43 +342,35 @@
         "stocks": []
       },
       {
-        "title": "Kinesisk forsker bruger Open AI’s nye model til at finde svagheder i kryptering",
-        "url": "https://borsen.dk/nyheder/profinancialtimes/kinesisk-forsker-bruger-open-ais-nye-model-til-at-finde-svagheder-i-kryptering",
-        "source": "Børsen",
-        "published": "2026-12-18T18:00:00Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Aktiestatus i USA: Micron går mod strømmen i fortsat positivt marked",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktiestatus-i-usa-micron-gar-mod-strommen-i-fortsat-positivt-marked",
-        "source": "Børsen",
-        "published": "2026-12-18T17:17:54Z",
-        "stocks": []
-      },
-      {
-        "title": "Briterne skal være enige om, hvornår børn må få en smartphone",
-        "url": "https://borsen.dk/nyheder/udland/briterne-skal-vaere-enige-om-hvornar-born-ma-fa-en-smartphone",
-        "source": "Børsen",
-        "published": "2026-12-18T17:00:00Z",
-        "stocks": []
-      },
-      {
         "title": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
         "url": "https://www.version2.dk/artikel/elbil-maal-naaet-tre-aar-foer-tid-danskerne-har-overhalet-vores-forventninger-indenom",
         "source": "Version2",
         "published": "2026-12-18T11:21:32Z",
         "stocks": []
+      },
+      {
+        "title": "Mangel på salt kan bremse udviklingen af atomdrevne skibe",
+        "url": "https://www.version2.dk/artikel/mangel-paa-salt-kan-bremse-udviklingen-af-atomdrevne-skibe",
+        "source": "Version2",
+        "published": "2026-12-18T11:03:29Z",
+        "stocks": []
+      },
+      {
+        "title": "Volvo-spareplan møder hård kritik: »Det kan blive katastrofalt«",
+        "url": "https://www.version2.dk/artikel/volvo-spareplan-moeder-haard-kritik-det-kan-blive-katastrofalt",
+        "source": "Version2",
+        "published": "2026-12-18T10:00:23Z",
+        "stocks": []
       }
     ],
     "society": [
+      {
+        "title": "USA's militær dræber fire i bådangreb",
+        "url": "https://www.dr.dk/nyheder/seneste/usa-s-militaer-draeber-fire-i-baadangreb",
+        "source": "DR",
+        "published": "2026-12-20T14:27:09Z",
+        "stocks": []
+      },
       {
         "title": "Påkørt cyklist uden for livsfare",
         "url": "https://www.dr.dk/nyheder/seneste/paakoert-cyklist-uden-livsfare",
@@ -463,13 +446,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/syv-brandmaend-doemt-doedsbrande-i-chile",
         "source": "DR",
         "published": "2026-12-18T21:05:42Z",
-        "stocks": []
-      },
-      {
-        "title": "USA betegner NVE-netværk som terrororganisation",
-        "url": "https://www.dr.dk/nyheder/seneste/usa-betegner-nve-netvaerk-som-terrororganisation",
-        "source": "DR",
-        "published": "2026-12-18T19:03:11Z",
         "stocks": []
       }
     ]
