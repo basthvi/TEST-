@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-20T23:27:51Z",
+  "updated": "2026-12-21T05:25:36Z",
   "categories": {
     "economy": [
+      {
+        "title": "PFA fjerner liste over bandlyste selskaber",
+        "url": "https://borsen.dk/nyheder/finans/pfa-fjerner-liste-over-bandlyste-selskaber",
+        "source": "Børsen",
+        "published": "2026-12-21T05:00:00Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "“Andelsboligejerne har udsigt til et skattesmæk, der kan vare i årtier”",
         "url": "https://borsen.dk/nyheder/opinion/andelsboligejerne-har-udsigt-til-et-skattesmaek-der-kan-vare-i-artier",
@@ -110,13 +125,6 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Førerløse lastbiler vinder frem i USA: Ekspert ser store gevinster for transportsektoren",
-        "url": "https://borsen.dk/nyheder/virksomheder/forerlose-lastbiler-vinder-frem-i-usa-ekspert-ser-store-gevinster-for-transportsektoren",
-        "source": "Børsen",
-        "published": "2026-12-19T13:00:00Z",
-        "stocks": []
       }
     ],
     "leadership": [
@@ -335,13 +343,6 @@
         ]
       },
       {
-        "title": "Aktieluk i USA: Micron tabte pusten i ellers fortsat grønt marked",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-micron-tabte-pusten-i-ellers-fortsat-gront-marked",
-        "source": "Børsen",
-        "published": "2026-12-18T21:09:13Z",
-        "stocks": []
-      },
-      {
         "title": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
         "url": "https://www.version2.dk/artikel/elbil-maal-naaet-tre-aar-foer-tid-danskerne-har-overhalet-vores-forventninger-indenom",
         "source": "Version2",
@@ -361,9 +362,30 @@
         "source": "Version2",
         "published": "2026-12-18T10:00:23Z",
         "stocks": []
+      },
+      {
+        "title": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
+        "url": "https://www.version2.dk/artikel/kraenkerbrillen-til-debat-i-sverige-skal-de-forbydes-i-den-offentlige-sektor",
+        "source": "Version2",
+        "published": "2026-12-18T09:07:32Z",
+        "stocks": []
       }
     ],
     "society": [
+      {
+        "title": "Region Østdanmark får to akutnumre",
+        "url": "https://www.dr.dk/nyheder/seneste/region-oestdanmark-faar-akutnumre",
+        "source": "DR",
+        "published": "2026-12-21T05:17:58Z",
+        "stocks": []
+      },
+      {
+        "title": "Ny Avengers-film slår rekord for billetsalg",
+        "url": "https://www.dr.dk/nyheder/seneste/ny-avengers-film-slaar-rekord-billetsalg",
+        "source": "DR",
+        "published": "2026-12-21T05:00:57Z",
+        "stocks": []
+      },
       {
         "title": "USA's militær dræber fire i bådangreb",
         "url": "https://www.dr.dk/nyheder/seneste/usa-s-militaer-draeber-fire-i-baadangreb",
@@ -432,20 +454,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/cyklist-i-kritisk-tilstand-efter-paakoersel-i-aarhus",
         "source": "DR",
         "published": "2026-12-19T04:51:23Z",
-        "stocks": []
-      },
-      {
-        "title": "Trump truer med at trække soldater ud af Sydkorea",
-        "url": "https://www.dr.dk/nyheder/seneste/trump-truer-med-traekke-soldater-ud-af-sydkorea",
-        "source": "DR",
-        "published": "2026-12-18T23:08:15Z",
-        "stocks": []
-      },
-      {
-        "title": "Syv brandmænd dømt for dødsbrande i Chile",
-        "url": "https://www.dr.dk/nyheder/seneste/syv-brandmaend-doemt-doedsbrande-i-chile",
-        "source": "DR",
-        "published": "2026-12-18T21:05:42Z",
         "stocks": []
       }
     ]
