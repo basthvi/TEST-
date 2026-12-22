@@ -1,10 +1,83 @@
 {
-  "updated": "2026-12-21T17:51:54Z",
+  "updated": "2026-12-22T02:05:50Z",
   "categories": {
     "economy": [
       {
-        "title": "Anthropics dykker efter meldinger om nye udfrodringer for datacenter",
-        "url": "https://borsen.dk/nyheder/udland/anthropics-dykker-efter-meldinger-om-nye-udfrodringer-for-datacenter",
+        "title": "Bank of America ser stor vækst inden for cybersikkerhed",
+        "url": "https://borsen.dk/nyheder/udland/bank-of-america-ser-stor-vaekst-inden-for-cybersikkerhed",
+        "source": "Børsen",
+        "published": "2026-12-21T21:26:42Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          },
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Aktieluk i USA: Wall Street forlængede rallyet mandag - Anthropic dykkede",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-wall-street-forlaengede-rallyet-mandag-anthropic-dykkede",
+        "source": "Børsen",
+        "published": "2026-12-21T21:07:01Z",
+        "stocks": []
+      },
+      {
+        "title": "“I 2027 er alle aktiescenarier skrøbelige som glas”",
+        "url": "https://borsen.dk/nyheder/opinion/i-2027-er-alle-aktiescenarier-skrobelige-som-glas",
+        "source": "Børsen",
+        "published": "2026-12-21T19:59:14Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "X-Energy løftes af atomaftale med Amazon",
+        "url": "https://borsen.dk/nyheder/virksomheder/x-energy-loftes-af-atomaftale-med-amazon",
+        "source": "Børsen",
+        "published": "2026-12-21T19:21:41Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Udsigt til ny global rekordlåntagning i 2027",
+        "url": "https://borsen.dk/nyheder/investor/udsigt-til-ny-global-rekordlantagning-i-2027",
+        "source": "Børsen",
+        "published": "2026-12-21T19:03:51Z",
+        "stocks": []
+      },
+      {
+        "title": "S-politiker vil ramme Ecco med nye sanktioner",
+        "url": "https://borsen.dk/nyheder/politik/s-politiker-vil-ramme-ecco-med-nye-sanktioner",
+        "source": "Børsen",
+        "published": "2026-12-21T18:55:07Z",
+        "stocks": []
+      },
+      {
+        "title": "Anthropics dykker efter meldinger om nye udfordringer for datacenter",
+        "url": "https://borsen.dk/nyheder/udland/anthropics-dykker-efter-meldinger-om-nye-udfordringer-for-datacenter",
         "source": "Børsen",
         "published": "2026-12-21T17:44:19Z",
         "stocks": [
@@ -67,51 +140,39 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Novo-aktien faldt på ny: Her er tre aktier i fokus",
-        "url": "https://borsen.dk/nyheder/marketreports/novo-aktien-faldt-pa-ny-her-er-tre-aktier-i-fokus",
-        "source": "Børsen",
-        "published": "2026-12-21T16:08:30Z",
-        "stocks": []
-      },
-      {
-        "title": "Europæerne ventes at skrue op for julehandlen",
-        "url": "https://borsen.dk/nyheder/okonomi/europaeerne-ventes-at-skrue-op-for-julehandlen",
-        "source": "Børsen",
-        "published": "2026-12-21T16:07:16Z",
-        "stocks": []
-      },
-      {
-        "title": "Flügger iværksætter aktietilbagekøbsprogram på 5 mio. kr.",
-        "url": "https://borsen.dk/nyheder/virksomheder/flugger-ivaerksaetter-aktietilbagekobsprogram-pa-5-mio-kr",
-        "source": "Børsen",
-        "published": "2026-12-21T15:49:26Z",
-        "stocks": []
-      },
-      {
-        "title": "Aktieåbning i USA: Teknologigiganter fører an i grøn handelsstart",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieabning-i-usa-teknologigiganter-forer-an-i-gron-handelsstart",
-        "source": "Børsen",
-        "published": "2026-12-21T14:47:19Z",
-        "stocks": []
-      },
-      {
-        "title": "Carlsbergs børsnotering af indisk datterselskab møder stor interesse",
-        "url": "https://borsen.dk/nyheder/virksomheder/carlsbergs-borsnotering-af-indisk-datterselskab-moder-stor-interesse",
-        "source": "Børsen",
-        "published": "2026-12-21T14:44:55Z",
-        "stocks": []
-      },
-      {
-        "title": "TCM Group kæmper med væksten: \"Afspejler et svært marked\"",
-        "url": "https://borsen.dk/nyheder/virksomheder/tcm-group-kaemper-med-vaeksten-afspejler-et-svaert-marked",
-        "source": "Børsen",
-        "published": "2026-12-21T14:38:59Z",
-        "stocks": []
       }
     ],
     "leadership": [
+      {
+        "title": "Jensen Huang til Nvidias ansatte: Jeg svigtede jer",
+        "url": "https://borsen.dk/nyheder/udland/jensen-huang-til-nvidias-ansatte-jeg-svigtede-jer",
+        "source": "Børsen",
+        "published": "2026-12-21T19:23:08Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
+      {
+        "title": "Plesner skrotter lange e-læringsforløb: Nu skal kolleger lære hinanden at bruge AI",
+        "url": "https://borsen.dk/nyheder/ai/plesner-skrotter-lange-e-laeringsforlob-nu-skal-kolleger-laere-hinanden-at-bruge-ai",
+        "source": "Børsen",
+        "published": "2026-12-21T18:02:54Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "Topchef i plantebøfselskab fyret",
         "url": "https://borsen.dk/nyheder/virksomheder/topchef-i-plantebofselskab-fyret",
@@ -197,12 +258,36 @@
             "kind": "theme"
           }
         ]
+      }
+    ],
+    "technology": [
+      {
+        "title": "Bank of America ser stor vækst inden for cybersikkerhed",
+        "url": "https://borsen.dk/nyheder/udland/bank-of-america-ser-stor-vaekst-inden-for-cybersikkerhed",
+        "source": "Børsen",
+        "published": "2026-12-21T21:26:42Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          },
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
       },
       {
-        "title": "Efter lokal jysk ballade: Microsoft leder efter ny placering til datacenter",
-        "url": "https://www.version2.dk/artikel/efter-lokal-jysk-ballade-microsoft-leder-efter-ny-placering-til-datacenter",
-        "source": "Version2",
-        "published": "2026-12-03T13:15:12Z",
+        "title": "“I 2027 er alle aktiescenarier skrøbelige som glas”",
+        "url": "https://borsen.dk/nyheder/opinion/i-2027-er-alle-aktiescenarier-skrobelige-som-glas",
+        "source": "Børsen",
+        "published": "2026-12-21T19:59:14Z",
         "stocks": [
           {
             "company": "NVIDIA",
@@ -214,25 +299,38 @@
         ]
       },
       {
-        "title": "Intern mail afslører: Novo fyrede it-topchef og skrottede omstridt struktur efter hackerangreb",
-        "url": "https://www.version2.dk/artikel/intern-mail-afsloerer-novo-fyrede-it-topchef-og-skrottede-omstridt-struktur-efter-hackerangreb",
-        "source": "Version2",
-        "published": "2026-12-03T10:50:05Z",
+        "title": "X-Energy løftes af atomaftale med Amazon",
+        "url": "https://borsen.dk/nyheder/virksomheder/x-energy-loftes-af-atomaftale-med-amazon",
+        "source": "Børsen",
+        "published": "2026-12-21T19:21:41Z",
         "stocks": [
           {
-            "company": "Novo Nordisk",
-            "ticker": "NOVO B",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Lægemidler og metabolisk sundhed",
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
             "kind": "theme"
           }
         ]
-      }
-    ],
-    "technology": [
+      },
       {
-        "title": "Anthropics dykker efter meldinger om nye udfrodringer for datacenter",
-        "url": "https://borsen.dk/nyheder/udland/anthropics-dykker-efter-meldinger-om-nye-udfrodringer-for-datacenter",
+        "title": "Plesner skrotter lange e-læringsforløb: Nu skal kolleger lære hinanden at bruge AI",
+        "url": "https://borsen.dk/nyheder/ai/plesner-skrotter-lange-e-laeringsforlob-nu-skal-kolleger-laere-hinanden-at-bruge-ai",
+        "source": "Børsen",
+        "published": "2026-12-21T18:02:54Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Anthropics dykker efter meldinger om nye udfordringer for datacenter",
+        "url": "https://borsen.dk/nyheder/udland/anthropics-dykker-efter-meldinger-om-nye-udfordringer-for-datacenter",
         "source": "Børsen",
         "published": "2026-12-21T17:44:19Z",
         "stocks": [
@@ -293,37 +391,23 @@
         "source": "Børsen",
         "published": "2026-12-21T08:01:37Z",
         "stocks": []
-      },
-      {
-        "title": "Techaktier genfinder formen: Sådan bliver handelsdagen",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/techaktier-genfinder-formen-sadan-bliver-handelsdagen",
-        "source": "Børsen",
-        "published": "2026-12-21T07:10:32Z",
-        "stocks": []
-      },
-      {
-        "title": "Aktier i Asien: Stiger i kølvandet på positiv fredag i USA",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-asien-stiger-i-kolvandet-pa-positiv-fredag-i-usa",
-        "source": "Børsen",
-        "published": "2026-12-21T05:40:22Z",
-        "stocks": []
-      },
-      {
-        "title": "Blogindlæg: Pladsproblemerne i Datamuseum.dk",
-        "url": "https://www.version2.dk/holdning/pladsproblemerne-i-datamuseumdk",
-        "source": "Version2",
-        "published": "2026-12-20T11:11:49Z",
-        "stocks": []
-      },
-      {
-        "title": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
-        "url": "https://www.version2.dk/artikel/elbil-maal-naaet-tre-aar-foer-tid-danskerne-har-overhalet-vores-forventninger-indenom",
-        "source": "Version2",
-        "published": "2026-12-18T11:21:32Z",
-        "stocks": []
       }
     ],
     "society": [
+      {
+        "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
+        "url": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
+        "source": "DR",
+        "published": "2026-12-22T00:43:54Z",
+        "stocks": []
+      },
+      {
+        "title": "FN peger på ny midlertidig generalsekretær",
+        "url": "https://www.dr.dk/nyheder/seneste/fn-udpeger-ny-midlertidig-generalsekretaer",
+        "source": "DR",
+        "published": "2026-12-21T21:29:26Z",
+        "stocks": []
+      },
       {
         "title": "Preben Elkjær stopper på Viaplay efter 29 år",
         "url": "https://www.dr.dk/nyheder/seneste/preben-elkjaer-stopper-paa-viaplay-efter-29-aar",
@@ -392,20 +476,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/holdkammerat-hylder-nhl-dansker-efter-debut",
         "source": "DR",
         "published": "2026-12-21T07:17:47Z",
-        "stocks": []
-      },
-      {
-        "title": "Beskæftigelsen faldt en smule i oktober",
-        "url": "https://www.dr.dk/nyheder/seneste/beskaeftigelsen-faldt-en-smule-i-oktober",
-        "source": "DR",
-        "published": "2026-12-21T07:10:55Z",
-        "stocks": []
-      },
-      {
-        "title": "Skuespiller Lance Henriksen er død",
-        "url": "https://www.dr.dk/nyheder/seneste/skuespiller-lance-henriksen-er-doed",
-        "source": "DR",
-        "published": "2026-12-21T06:49:42Z",
         "stocks": []
       }
     ]
