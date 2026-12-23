@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-22T19:14:22Z",
+  "updated": "2026-12-23T00:26:07Z",
   "categories": {
     "economy": [
+      {
+        "title": "Aktieluk i USA: Nedtur til Nvidia og AMD tyngede aktierne",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-nedtur-til-nvidia-og-amd-tyngede-aktierne",
+        "source": "Børsen",
+        "published": "2026-12-22T21:20:42Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
       {
         "title": "Lunar har brændt milliarder af: Ekspert kalder ny pengeindsprøjtning nødvendig",
         "url": "https://borsen.dk/nyheder/finans/lunar-har-braendt-milliarder-af-ekspert-kalder-ny-pengeindsprojtning-nodvendig",
@@ -118,13 +133,6 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Kendt skattefinte på arv stopper til nytår",
-        "url": "https://borsen.dk/nyheder/okonomi/kendt-skattefinte-pa-arv-stopper-til-nytar",
-        "source": "Børsen",
-        "published": "2026-12-22T12:47:16Z",
-        "stocks": []
       }
     ],
     "leadership": [
@@ -246,25 +254,17 @@
         "stocks": []
       },
       {
-        "title": "Asiens aktier falder – tech trækker ned",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/asiens-aktier-falder-tech-traekker-ned",
-        "source": "Børsen",
-        "published": "2026-12-22T05:44:02Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
         "title": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
         "url": "https://www.version2.dk/artikel/kraenkerbrillen-til-debat-i-sverige-skal-de-forbydes-i-den-offentlige-sektor",
         "source": "Version2",
         "published": "2026-12-18T09:07:32Z",
+        "stocks": []
+      },
+      {
+        "title": "Kryptering væltede Patricks chikanesag: Nu advarer ekspert om »grundlæggende retssikkerhedsproblem«",
+        "url": "https://www.version2.dk/artikel/kryptering-vaeltede-patricks-chikanesag-nu-advarer-ekspert-om-grundlaeggende-retssikkerhedsproblem",
+        "source": "Version2",
+        "published": "2026-12-16T04:00:00Z",
         "stocks": []
       }
     ],
@@ -373,44 +373,42 @@
         "stocks": []
       },
       {
-        "title": "Asiens aktier falder – tech trækker ned",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/asiens-aktier-falder-tech-traekker-ned",
-        "source": "Børsen",
-        "published": "2026-12-22T05:44:02Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Kongressen strammer eksportkontrol med mikrochips efter Nvidia-skandale",
-        "url": "https://borsen.dk/nyheder/virksomheder/kongressen-strammer-eksportkontrol-med-mikrochips-efter-nvidia-skandale",
-        "source": "Børsen",
-        "published": "2026-12-22T05:25:54Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "Selskabet nævnes i nyheden",
-            "kind": "direct"
-          }
-        ]
-      },
-      {
         "title": "Theta sender data til USA: »Jeg troede, de ville køre mere europæisk«",
         "url": "https://www.version2.dk/artikel/theta-sender-data-til-usa-jeg-troede-de-ville-koere-mere-europaeisk",
         "source": "Version2",
         "published": "2026-12-21T09:18:05Z",
         "stocks": []
+      },
+      {
+        "title": "Blogindlæg: Pladsproblemerne i Datamuseum.dk",
+        "url": "https://www.version2.dk/holdning/pladsproblemerne-i-datamuseumdk",
+        "source": "Version2",
+        "published": "2026-12-20T11:11:49Z",
+        "stocks": []
+      },
+      {
+        "title": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
+        "url": "https://www.version2.dk/artikel/elbil-maal-naaet-tre-aar-foer-tid-danskerne-har-overhalet-vores-forventninger-indenom",
+        "source": "Version2",
+        "published": "2026-12-18T11:21:32Z",
+        "stocks": []
       }
     ],
     "society": [
+      {
+        "title": "Russiske missilangreb rammer boliger i Kyiv og dræber mindst én",
+        "url": "https://www.dr.dk/nyheder/seneste/russiske-missilangreb-rammer-boliger-i-kyiv-og-draeber-mindst-en",
+        "source": "DR",
+        "published": "2026-12-22T22:54:07Z",
+        "stocks": []
+      },
+      {
+        "title": "Over 50 personer tiltalt for drab efter eksplosion i Beirut i 2020",
+        "url": "https://www.dr.dk/nyheder/seneste/over-50-personer-tiltalt-drab-efter-eksplosion-i-beirut-i-2020",
+        "source": "DR",
+        "published": "2026-12-22T20:48:02Z",
+        "stocks": []
+      },
       {
         "title": "Efter Nordic Waste-jordskred: Det går fremad for naturen i Alling Å",
         "url": "https://www.dr.dk/nyheder/seneste/efter-nordic-waste-jordskred-det-gaar-fremad-naturen-i-alling-aa",
@@ -488,20 +486,6 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "NBA-stjerne i chok over afbrudt samarbejde med Nike",
-        "url": "https://www.dr.dk/nyheder/seneste/nba-stjerne-i-chok-over-afbrudt-samarbejde-med-nike",
-        "source": "DR",
-        "published": "2026-12-22T06:31:58Z",
-        "stocks": []
-      },
-      {
-        "title": "Irans Revolutionsgarde: Vi har angrebet amerikansk mål i Kuwait",
-        "url": "https://www.dr.dk/nyheder/seneste/irans-revolutionsgarde-vi-har-angrebet-amerikansk-maal-i-kuwait",
-        "source": "DR",
-        "published": "2026-12-22T00:43:54Z",
-        "stocks": []
       }
     ]
   }
