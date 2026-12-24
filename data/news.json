@@ -1,7 +1,59 @@
 {
-  "updated": "2026-12-24T00:13:55Z",
+  "updated": "2026-12-24T11:24:37Z",
   "categories": {
     "economy": [
+      {
+        "title": "Global formuerådgiver ser aktier stige 20 pct.: Her hendes scenarier for 2027",
+        "url": "https://borsen.dk/nyheder/investor/global-formueradgiver-ser-aktier-stige-20-pct-her-hendes-scenarier-for-2027",
+        "source": "Børsen",
+        "published": "2026-12-24T10:58:03Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "De har forvandlet snuskede øvelokaler til en ren forretning – nu satser de internationalt",
+        "url": "https://borsen.dk/nyheder/ledelse/de-har-forvandlet-snuskede-ovelokaler-til-en-ren-forretning-nu-satser-de-internationalt",
+        "source": "Børsen",
+        "published": "2026-12-24T08:57:44Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Overblik: Her er analytikernes syn på de største danske aktier",
+        "url": "https://borsen.dk/nyheder/investor/overblik-her-er-analytikernes-syn-pa-de-storste-danske-aktier",
+        "source": "Børsen",
+        "published": "2026-12-24T08:36:52Z",
+        "stocks": []
+      },
+      {
+        "title": "Ingen gider eje AL Sydbanks juletræer – heller ikke banken selv",
+        "url": "https://borsen.dk/nyheder/finans/ingen-gider-eje-al-sydbanks-juletraeer-heller-ikke-banken-selv",
+        "source": "Børsen",
+        "published": "2026-12-24T06:00:00Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "Aktieluk i USA: Aktier steg solidt med Nvidia og Broadcom i front",
         "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-aktier-steg-solidt-med-nvidia-og-broadcom-i-front",
@@ -97,37 +149,24 @@
         "source": "Børsen",
         "published": "2026-12-23T17:05:04Z",
         "stocks": []
-      },
-      {
-        "title": "\"Tåbelig beslutning\": Ryanair stopper alle flyvninger fra Oslo",
-        "url": "https://borsen.dk/nyheder/udland/tabelig-beslutning-ryanair-stopper-alle-flyvninger-fra-oslo",
-        "source": "Børsen",
-        "published": "2026-12-23T15:52:11Z",
-        "stocks": []
-      },
-      {
-        "title": "Guldpris i pænt dyk: På vej mod værste år siden 2013 efter inflationsdata",
-        "url": "https://borsen.dk/nyheder/investor/guldpris-i-paent-dyk-pa-vej-mod-vaerste-ar-siden-2013-efter-inflationsdata",
-        "source": "Børsen",
-        "published": "2026-12-23T15:20:48Z",
-        "stocks": []
-      },
-      {
-        "title": "Direktør i dronevirksomhed går af",
-        "url": "https://borsen.dk/nyheder/virksomheder/direktor-i-dronevirksomhed-gar-af",
-        "source": "Børsen",
-        "published": "2026-12-23T15:18:55Z",
-        "stocks": []
-      },
-      {
-        "title": "Aktieåbning i USA: Høj inflation slår teknologiaktierne tilbage igen",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieabning-i-usa-hoj-inflation-slar-teknologiaktierne-tilbage-igen",
-        "source": "Børsen",
-        "published": "2026-12-23T14:49:03Z",
-        "stocks": []
       }
     ],
     "leadership": [
+      {
+        "title": "Global formuerådgiver ser aktier stige 20 pct.: Her hendes scenarier for 2027",
+        "url": "https://borsen.dk/nyheder/investor/global-formueradgiver-ser-aktier-stige-20-pct-her-hendes-scenarier-for-2027",
+        "source": "Børsen",
+        "published": "2026-12-24T10:58:03Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
         "url": "https://borsen.dk/nyheder/udland/tidligere-centralbankchef-skal-forsoge-at-danne-regering-i-serbien",
@@ -244,16 +283,23 @@
         "source": "Version2",
         "published": "2026-12-18T09:07:32Z",
         "stocks": []
-      },
-      {
-        "title": "Kryptering væltede Patricks chikanesag: Nu advarer ekspert om »grundlæggende retssikkerhedsproblem«",
-        "url": "https://www.version2.dk/artikel/kryptering-vaeltede-patricks-chikanesag-nu-advarer-ekspert-om-grundlaeggende-retssikkerhedsproblem",
-        "source": "Version2",
-        "published": "2026-12-16T04:00:00Z",
-        "stocks": []
       }
     ],
     "technology": [
+      {
+        "title": "Space X erkender hastighedsbegrænsninger på Ukraines brug af Starlink",
+        "url": "https://borsen.dk/nyheder/udland/space-x-erkender-hastighedsbegraensninger-pa-ukraines-brug-af-starlink",
+        "source": "Børsen",
+        "published": "2026-12-24T08:23:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Sådan blev open source hverdag for 16.000 ansatte i Østrigs militær: »Vi skal fungere, når intet andet gør«",
+        "url": "https://www.version2.dk/artikel/saadan-blev-open-source-hverdag-16000-ansatte-i-oestrigs-militaer-vi-skal-fungere-naar-intet-andet-0",
+        "source": "Version2",
+        "published": "2026-12-24T07:00:00Z",
+        "stocks": []
+      },
       {
         "title": "Aktieluk i USA: Aktier steg solidt med Nvidia og Broadcom i front",
         "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-aktier-steg-solidt-med-nvidia-og-broadcom-i-front",
@@ -355,28 +401,14 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Theta sender data til USA: »Jeg troede, de ville køre mere europæisk«",
-        "url": "https://www.version2.dk/artikel/theta-sender-data-til-usa-jeg-troede-de-ville-koere-mere-europaeisk",
-        "source": "Version2",
-        "published": "2026-12-21T09:18:05Z",
-        "stocks": []
-      },
-      {
-        "title": "Blogindlæg: Pladsproblemerne i Datamuseum.dk",
-        "url": "https://www.version2.dk/holdning/pladsproblemerne-i-datamuseumdk",
-        "source": "Version2",
-        "published": "2026-12-20T11:11:49Z",
-        "stocks": []
       }
     ],
     "society": [
       {
-        "title": "USA og Kina forlænger handelsvåbenhvile",
-        "url": "https://www.dr.dk/nyheder/seneste/usa-og-kina-forlaenger-handelsvaabenhvile",
+        "title": "Strømafbrydelser flere steder i hovedstadsområdet",
+        "url": "https://www.dr.dk/nyheder/seneste/stroemafbrydelser-flere-steder-i-hovedstadsomraadet",
         "source": "DR",
-        "published": "2026-12-23T23:45:30Z",
+        "published": "2026-12-24T09:09:31Z",
         "stocks": []
       },
       {
