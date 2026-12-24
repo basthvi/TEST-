@@ -1,7 +1,74 @@
 {
-  "updated": "2026-12-23T18:57:27Z",
+  "updated": "2026-12-24T00:13:55Z",
   "categories": {
     "economy": [
+      {
+        "title": "Aktieluk i USA: Aktier steg solidt med Nvidia og Broadcom i front",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-aktier-steg-solidt-med-nvidia-og-broadcom-i-front",
+        "source": "Børsen",
+        "published": "2026-12-23T21:11:23Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
+      {
+        "title": "USA og Kina enige om forlængelse af handelsvåbenhvile i seks måneder",
+        "url": "https://borsen.dk/nyheder/udland/usa-og-kina-enige-om-forlaengelse-af-handelsvabenhvile-i-seks-maneder",
+        "source": "Børsen",
+        "published": "2026-12-23T21:03:01Z",
+        "stocks": []
+      },
+      {
+        "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
+        "url": "https://borsen.dk/nyheder/udland/tidligere-centralbankchef-skal-forsoge-at-danne-regering-i-serbien",
+        "source": "Børsen",
+        "published": "2026-12-23T19:26:59Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
+        "url": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
+        "source": "DR",
+        "published": "2026-12-23T19:24:28Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Wall Street venter stærkt comeback til guldet i 2027",
+        "url": "https://borsen.dk/nyheder/udland/wall-street-venter-staerkt-comeback-til-guldet-i-2027",
+        "source": "Børsen",
+        "published": "2026-12-23T19:13:56Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "Space X belønnes for historisk førstegangsbedrift",
         "url": "https://borsen.dk/nyheder/udland/space-x-belonnes-for-historisk-forstegangsbedrift",
@@ -58,60 +125,39 @@
         "source": "Børsen",
         "published": "2026-12-23T14:49:03Z",
         "stocks": []
-      },
-      {
-        "title": "Ny måling: Et flertal afviser at sende flere penge til EU",
-        "url": "https://borsen.dk/nyheder/udland/ny-maling-et-flertal-afviser-at-sende-flere-penge-til-eu",
-        "source": "Børsen",
-        "published": "2026-12-23T13:59:49Z",
-        "stocks": []
-      },
-      {
-        "title": "Dagens prisoverblik: Tjek prisen på el juleaften time for time",
-        "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-tjek-prisen-pa-el-juleaften-time-for-time",
-        "source": "Børsen",
-        "published": "2026-12-23T13:35:14Z",
-        "stocks": []
-      },
-      {
-        "title": "Så meget stiger skatten, når omstridt loft indføres",
-        "url": "https://borsen.dk/nyheder/politik/sa-meget-stiger-skatten-nar-omstridt-loft-indfores",
-        "source": "Børsen",
-        "published": "2026-12-23T12:00:00Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Chefstrateg ser fire grunde til aktieoptur i 2027",
-        "url": "https://borsen.dk/nyheder/investor/chefstrateg-ser-fire-grunde-til-aktieoptur-i-2027",
-        "source": "Børsen",
-        "published": "2026-12-23T11:38:54Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Hvilke sange hørte danske profiler mest i år? Gæt med her",
-        "url": "https://borsen.dk/nyheder/quiz/hvilke-sange-horte-danske-profiler-mest-i-ar-gaet-med-her",
-        "source": "Børsen",
-        "published": "2026-12-23T11:30:46Z",
-        "stocks": []
       }
     ],
     "leadership": [
+      {
+        "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
+        "url": "https://borsen.dk/nyheder/udland/tidligere-centralbankchef-skal-forsoge-at-danne-regering-i-serbien",
+        "source": "Børsen",
+        "published": "2026-12-23T19:26:59Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
+        "url": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
+        "source": "DR",
+        "published": "2026-12-23T19:24:28Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "Særligt én ting bekymrer Vattenfalls topchef: “Vi taler ikke om det i samme omfang”",
         "url": "https://borsen.dk/nyheder/baeredygtig/saerligt-en-ting-bekymrer-vattenfalls-topchef-vi-taler-ikke-om-det-i-samme-omfang",
@@ -205,31 +251,31 @@
         "source": "Version2",
         "published": "2026-12-16T04:00:00Z",
         "stocks": []
-      },
+      }
+    ],
+    "technology": [
       {
-        "title": "Blogindlæg: Hvorfor kan LA ikke lide Theta ?",
-        "url": "https://www.version2.dk/holdning/hvorfor-kan-la-ikke-lide-theta",
-        "source": "Version2",
-        "published": "2026-12-15T12:26:28Z",
-        "stocks": []
-      },
-      {
-        "title": "Vidensindlæg: Sådan tackler vi udvikling med agenter: Praktiske erfaringer fra frontlinjen",
-        "url": "https://www.version2.dk/holdning/saadan-tackler-vi-udvikling-med-agenter-praktiske-erfaringer-fra-frontlinjen",
-        "source": "Version2",
-        "published": "2026-12-11T14:00:00Z",
+        "title": "Aktieluk i USA: Aktier steg solidt med Nvidia og Broadcom i front",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-aktier-steg-solidt-med-nvidia-og-broadcom-i-front",
+        "source": "Børsen",
+        "published": "2026-12-23T21:11:23Z",
         "stocks": [
           {
             "company": "NVIDIA",
             "ticker": "NVDA",
             "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
           }
         ]
-      }
-    ],
-    "technology": [
+      },
+      {
+        "title": "Sikkerhedsbrud hos IT-leverandør rammer 32.000 Sunset Boulevard-kunder",
+        "url": "https://borsen.dk/nyheder/virksomheder/sikkerhedsbrud-hos-it-leverandor-rammer-32000-sunset-boulevard-kunder",
+        "source": "Børsen",
+        "published": "2026-12-23T19:09:21Z",
+        "stocks": []
+      },
       {
         "title": "Særligt én ting bekymrer Vattenfalls topchef: “Vi taler ikke om det i samme omfang”",
         "url": "https://borsen.dk/nyheder/baeredygtig/saerligt-en-ting-bekymrer-vattenfalls-topchef-vi-taler-ikke-om-det-i-samme-omfang",
@@ -296,21 +342,6 @@
         "stocks": []
       },
       {
-        "title": "Aktier i Asien: Bekymringer om chiprestriktioner trykker aktiestemningen",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-asien-bekymringer-om-chiprestriktioner-trykker-aktiestemningen",
-        "source": "Børsen",
-        "published": "2026-12-23T05:37:49Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
         "title": "Han har trukket, Apple, Google og Meta i retten: Nu går topadvokat efter ChatGPT med en sag fra Vordingborg",
         "url": "https://www.version2.dk/artikel/han-har-trukket-apple-google-og-meta-i-retten-nu-gaar-topadvokat-efter-chatgpt-med-en-sag-fra",
         "source": "Version2",
@@ -338,16 +369,45 @@
         "source": "Version2",
         "published": "2026-12-20T11:11:49Z",
         "stocks": []
-      },
-      {
-        "title": "Elbil-mål nået tre år før tid: »Danskerne har overhalet vores forventninger indenom«",
-        "url": "https://www.version2.dk/artikel/elbil-maal-naaet-tre-aar-foer-tid-danskerne-har-overhalet-vores-forventninger-indenom",
-        "source": "Version2",
-        "published": "2026-12-18T11:21:32Z",
-        "stocks": []
       }
     ],
     "society": [
+      {
+        "title": "USA og Kina forlænger handelsvåbenhvile",
+        "url": "https://www.dr.dk/nyheder/seneste/usa-og-kina-forlaenger-handelsvaabenhvile",
+        "source": "DR",
+        "published": "2026-12-23T23:45:30Z",
+        "stocks": []
+      },
+      {
+        "title": "FN's Generalforsamling udpeger midlertidig afløser for Guterres",
+        "url": "https://www.dr.dk/nyheder/seneste/fn-s-generalforsamling-udpeger-midlertidig-afloeser-guterres",
+        "source": "DR",
+        "published": "2026-12-23T20:50:16Z",
+        "stocks": []
+      },
+      {
+        "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
+        "url": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
+        "source": "DR",
+        "published": "2026-12-23T19:24:28Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Hackerangreb rammer 32.000 kunder hos Sunset Boulevard",
+        "url": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
+        "source": "DR",
+        "published": "2026-12-23T19:15:37Z",
+        "stocks": []
+      },
       {
         "title": "Flere end 50 døde efter mudderskred i Peru",
         "url": "https://www.dr.dk/nyheder/seneste/flere-end-50-doede-efter-mudderskred-i-peru",
@@ -402,34 +462,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/spanien-melder-ogsaa-fra-til-naeste-aars-eurovision",
         "source": "DR",
         "published": "2026-12-23T13:01:18Z",
-        "stocks": []
-      },
-      {
-        "title": "Ingen opdaterede influenzatal op til juleaften",
-        "url": "https://www.dr.dk/nyheder/seneste/ingen-opdaterede-influenzatal-op-til-juleaften",
-        "source": "DR",
-        "published": "2026-12-23T12:05:13Z",
-        "stocks": []
-      },
-      {
-        "title": "Uefa-præsident stiller spørgsmål til Rusland-boykot",
-        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13093276#liveblog-embed",
-        "source": "DR",
-        "published": "2026-12-23T09:47:49Z",
-        "stocks": []
-      },
-      {
-        "title": "Kenya er erklæret fri for ebola",
-        "url": "https://www.dr.dk/nyheder/seneste/kenya-er-erklaeret-fri-ebola",
-        "source": "DR",
-        "published": "2026-12-23T07:25:04Z",
-        "stocks": []
-      },
-      {
-        "title": "35 minearbejdere er fanget i oversvømmet guldmine i Bolivia",
-        "url": "https://www.dr.dk/nyheder/seneste/35-minearbejdere-er-fanget-i-oversvoemmet-guldmine-i-bolivia",
-        "source": "DR",
-        "published": "2026-12-23T00:48:35Z",
         "stocks": []
       }
     ]
