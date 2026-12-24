@@ -1,7 +1,36 @@
 {
-  "updated": "2026-12-24T11:24:37Z",
+  "updated": "2026-12-24T18:41:05Z",
   "categories": {
     "economy": [
+      {
+        "title": "Nordea har finansieret grønne projekter for 16 mia. kr. – og ser nye muligheder",
+        "url": "https://borsen.dk/nyheder/baeredygtig/nordea-har-finansieret-gronne-projekter-for-16-mia-kr-og-ser-nye-muligheder",
+        "source": "Børsen",
+        "published": "2026-12-24T14:45:21Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Dagens prisoverblik: Følg elprisen time for time",
+        "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-folg-elprisen-time-for-time",
+        "source": "Børsen",
+        "published": "2026-12-24T12:12:14Z",
+        "stocks": []
+      },
+      {
+        "title": "Carlsbergs indiske datterselskab får flyvende børsdebut",
+        "url": "https://borsen.dk/nyheder/investor/carlsbergs-indiske-datterselskab-far-flyvende-borsdebut",
+        "source": "Børsen",
+        "published": "2026-12-24T11:24:27Z",
+        "stocks": []
+      },
       {
         "title": "Global formuerådgiver ser aktier stige 20 pct.: Her hendes scenarier for 2027",
         "url": "https://borsen.dk/nyheder/investor/global-formueradgiver-ser-aktier-stige-20-pct-her-hendes-scenarier-for-2027",
@@ -120,43 +149,14 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Space X belønnes for historisk førstegangsbedrift",
-        "url": "https://borsen.dk/nyheder/udland/space-x-belonnes-for-historisk-forstegangsbedrift",
-        "source": "Børsen",
-        "published": "2026-12-23T17:54:24Z",
-        "stocks": []
-      },
-      {
-        "title": "Aktiestatus i USA: Nvidia og Broadcom trækker aktier i plus - SpaceX belønnes",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktiestatus-i-usa-nvidia-og-broadcom-traekker-aktier-i-plus-spacex-belonnes",
-        "source": "Børsen",
-        "published": "2026-12-23T17:22:00Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "Selskabet nævnes i nyheden",
-            "kind": "direct"
-          }
-        ]
-      },
-      {
-        "title": "Aktieluk i Europa: Lukrativt bud sendte Imperial Brands til tops i grønt marked",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-europa-lukrativt-bud-sendte-imperial-brands-til-tops-i-gront-marked",
-        "source": "Børsen",
-        "published": "2026-12-23T17:05:04Z",
-        "stocks": []
       }
     ],
     "leadership": [
       {
-        "title": "Global formuerådgiver ser aktier stige 20 pct.: Her hendes scenarier for 2027",
-        "url": "https://borsen.dk/nyheder/investor/global-formueradgiver-ser-aktier-stige-20-pct-her-hendes-scenarier-for-2027",
+        "title": "Nordea har finansieret grønne projekter for 16 mia. kr. – og ser nye muligheder",
+        "url": "https://borsen.dk/nyheder/baeredygtig/nordea-har-finansieret-gronne-projekter-for-16-mia-kr-og-ser-nye-muligheder",
         "source": "Børsen",
-        "published": "2026-12-24T10:58:03Z",
+        "published": "2026-12-24T14:45:21Z",
         "stocks": [
           {
             "company": "Danske Bank",
@@ -164,6 +164,28 @@
             "exchange": "Nasdaq Copenhagen",
             "reason": "Banker, renter og kredit",
             "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Domstol forbyder Meta at sælge smartbriller i Holland",
+        "url": "https://borsen.dk/nyheder/virksomheder/domstol-forbyder-meta-at-saelge-smartbriller-i-holland",
+        "source": "Børsen",
+        "published": "2026-12-24T12:43:50Z",
+        "stocks": []
+      },
+      {
+        "title": "Singapore rejser sigtelse mod selskab bag Nvidia-skandale",
+        "url": "https://borsen.dk/nyheder/virksomheder/singapore-rejser-sigtelse-mod-selskab-bag-nvidia-skandale",
+        "source": "Børsen",
+        "published": "2026-12-24T12:31:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
           }
         ]
       },
@@ -241,51 +263,58 @@
         ]
       },
       {
-        "title": "Chefstrateg ser fire grunde til aktieoptur i 2027",
-        "url": "https://borsen.dk/nyheder/investor/chefstrateg-ser-fire-grunde-til-aktieoptur-i-2027",
-        "source": "Børsen",
-        "published": "2026-12-23T11:38:54Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Hvilke sange hørte danske profiler mest i år? Gæt med her",
-        "url": "https://borsen.dk/nyheder/quiz/hvilke-sange-horte-danske-profiler-mest-i-ar-gaet-med-her",
-        "source": "Børsen",
-        "published": "2026-12-23T11:30:46Z",
-        "stocks": []
-      },
-      {
-        "title": "Vestager får første bestyrelsespost i erhvervslivet: Én ting var “meget afgørende”",
-        "url": "https://borsen.dk/nyheder/virksomheder/vestager-far-forste-bestyrelsespost-i-erhvervslivet-en-ting-var-meget-afgorende",
-        "source": "Børsen",
-        "published": "2026-12-23T11:12:39Z",
-        "stocks": [
-          {
-            "company": "Novo Nordisk",
-            "ticker": "NOVO B",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Lægemidler og metabolisk sundhed",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
         "title": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
         "url": "https://www.version2.dk/artikel/kraenkerbrillen-til-debat-i-sverige-skal-de-forbydes-i-den-offentlige-sektor",
         "source": "Version2",
         "published": "2026-12-18T09:07:32Z",
         "stocks": []
+      },
+      {
+        "title": "Kryptering væltede Patricks chikanesag: Nu advarer ekspert om »grundlæggende retssikkerhedsproblem«",
+        "url": "https://www.version2.dk/artikel/kryptering-vaeltede-patricks-chikanesag-nu-advarer-ekspert-om-grundlaeggende-retssikkerhedsproblem",
+        "source": "Version2",
+        "published": "2026-12-16T04:00:00Z",
+        "stocks": []
       }
     ],
     "technology": [
+      {
+        "title": "Snart kan AI forbedre sig selv. Det gør det sværere at holde teknologien under kontrol",
+        "url": "https://borsen.dk/nyheder/proeconomist/snart-kan-ai-forbedre-sig-selv-det-gor-det-svaerere-at-holde-teknologien-under-kontrol",
+        "source": "Børsen",
+        "published": "2026-12-24T14:10:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Domstol forbyder Meta at sælge smartbriller i Holland",
+        "url": "https://borsen.dk/nyheder/virksomheder/domstol-forbyder-meta-at-saelge-smartbriller-i-holland",
+        "source": "Børsen",
+        "published": "2026-12-24T12:43:50Z",
+        "stocks": []
+      },
+      {
+        "title": "Singapore rejser sigtelse mod selskab bag Nvidia-skandale",
+        "url": "https://borsen.dk/nyheder/virksomheder/singapore-rejser-sigtelse-mod-selskab-bag-nvidia-skandale",
+        "source": "Børsen",
+        "published": "2026-12-24T12:31:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
       {
         "title": "Space X erkender hastighedsbegrænsninger på Ukraines brug af Starlink",
         "url": "https://borsen.dk/nyheder/udland/space-x-erkender-hastighedsbegraensninger-pa-ukraines-brug-af-starlink",
@@ -372,38 +401,73 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Verdens bedste restaurant har tre stjerner, men ingen hvide duge",
-        "url": "https://borsen.dk/nyheder/pleasure/verdens-bedste-restaurant-har-tre-stjerner-men-ingen-hvide-duge",
-        "source": "Børsen",
-        "published": "2026-12-23T12:05:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Hvilke sange hørte danske profiler mest i år? Gæt med her",
-        "url": "https://borsen.dk/nyheder/quiz/hvilke-sange-horte-danske-profiler-mest-i-ar-gaet-med-her",
-        "source": "Børsen",
-        "published": "2026-12-23T11:30:46Z",
-        "stocks": []
-      },
-      {
-        "title": "Han har trukket, Apple, Google og Meta i retten: Nu går topadvokat efter ChatGPT med en sag fra Vordingborg",
-        "url": "https://www.version2.dk/artikel/han-har-trukket-apple-google-og-meta-i-retten-nu-gaar-topadvokat-efter-chatgpt-med-en-sag-fra",
-        "source": "Version2",
-        "published": "2026-12-23T04:00:00Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
       }
     ],
     "society": [
+      {
+        "title": "Politiet efterlyser 83-årig kvinde i Sorø",
+        "url": "https://www.dr.dk/nyheder/seneste/politiet-efterlyser-83-aarig-kvinde-i-soroe",
+        "source": "DR",
+        "published": "2026-12-24T17:50:46Z",
+        "stocks": []
+      },
+      {
+        "title": "Norsk politi stopper 'julenisse' i kørestol på E6",
+        "url": "https://www.dr.dk/nyheder/seneste/norsk-politi-stopper-julenisse-i-koerestol-paa-e6",
+        "source": "DR",
+        "published": "2026-12-24T17:36:08Z",
+        "stocks": []
+      },
+      {
+        "title": "Macron giver Irans præsident røffel over køle- og frysediske",
+        "url": "https://www.dr.dk/nyheder/seneste/macron-giver-irans-praesident-roeffel-over-koele-og-frysediske",
+        "source": "DR",
+        "published": "2026-12-24T15:07:10Z",
+        "stocks": []
+      },
+      {
+        "title": "Lynnedslag dræber seks under fodboldkamp i Sydafrika",
+        "url": "https://www.dr.dk/nyheder/seneste/lynnedslag-draeber-seks-under-fodboldkamp-i-sydafrika",
+        "source": "DR",
+        "published": "2026-12-24T14:17:22Z",
+        "stocks": []
+      },
+      {
+        "title": "Bevæbnede mænd på motorcykler dræber mindst 30 civile i Burkina Faso",
+        "url": "https://www.dr.dk/nyheder/seneste/bevaebnede-maend-paa-motorcykler-draeber-mindst-30-civile-i-burkina-faso",
+        "source": "DR",
+        "published": "2026-12-24T13:55:47Z",
+        "stocks": []
+      },
+      {
+        "title": "Domstol forbyder salg af Metas 'smarte' briller",
+        "url": "https://www.dr.dk/nyheder/seneste/domstol-forbyder-salg-af-metas-smarte-briller",
+        "source": "DR",
+        "published": "2026-12-24T11:59:59Z",
+        "stocks": []
+      },
+      {
+        "title": "27 dræbt i mistænkt selvmordsangreb i Pakistan",
+        "url": "https://www.dr.dk/nyheder/seneste/27-draebt-i-mistaenkt-selvmordsangreb-i-pakistan",
+        "source": "DR",
+        "published": "2026-12-24T11:51:54Z",
+        "stocks": []
+      },
+      {
+        "title": "Saunaer ved havnebad i Aarhus i brand torsdag morgen",
+        "url": "https://www.dr.dk/nyheder/seneste/saunaer-ved-havnebad-i-aarhus-i-brand-torsdag-morgen",
+        "source": "DR",
+        "published": "2026-12-24T11:49:47Z",
+        "stocks": [
+          {
+            "company": "A.P. Møller–Mærsk",
+            "ticker": "MAERSK B",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Containerfragt og skibsfart",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "Strømafbrydelser flere steder i hovedstadsområdet",
         "url": "https://www.dr.dk/nyheder/seneste/stroemafbrydelser-flere-steder-i-hovedstadsomraadet",
@@ -438,62 +502,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/hackerangreb-rammer-32-000-kunder-hos-sunset-boulevard",
         "source": "DR",
         "published": "2026-12-23T19:15:37Z",
-        "stocks": []
-      },
-      {
-        "title": "Flere end 50 døde efter mudderskred i Peru",
-        "url": "https://www.dr.dk/nyheder/seneste/flere-end-50-doede-efter-mudderskred-i-peru",
-        "source": "DR",
-        "published": "2026-12-23T18:43:20Z",
-        "stocks": []
-      },
-      {
-        "title": "Røde Kors uddeler julehjælp til rekordmange",
-        "url": "https://www.dr.dk/nyheder/seneste/roede-kors-uddeler-julehjaelp-til-rekordmange",
-        "source": "DR",
-        "published": "2026-12-23T18:19:26Z",
-        "stocks": []
-      },
-      {
-        "title": "Frankrig rykker præsidentvalg for at undgå 1. maj-uro",
-        "url": "https://www.dr.dk/nyheder/seneste/frankrig-rykker-praesidentvalg-undgaa-1-maj-uro",
-        "source": "DR",
-        "published": "2026-12-23T16:53:30Z",
-        "stocks": []
-      },
-      {
-        "title": "Unge mænd stoppet med 73 kilo nytårskrudt i bilen",
-        "url": "https://www.dr.dk/nyheder/seneste/unge-maend-stoppet-med-73-kilo-nytaarskrudt-i-bilen",
-        "source": "DR",
-        "published": "2026-12-23T15:28:27Z",
-        "stocks": []
-      },
-      {
-        "title": "Offentligt toilet sprængt i småstykker",
-        "url": "https://www.dr.dk/nyheder/seneste/offentligt-toilet-spraengt-i-smaastykker",
-        "source": "DR",
-        "published": "2026-12-23T15:21:09Z",
-        "stocks": []
-      },
-      {
-        "title": "Region Sjælland får ventetiden ned på flere områder",
-        "url": "https://www.dr.dk/nyheder/seneste/region-sjaelland-faar-ventetiden-ned-paa-flere-omraader",
-        "source": "DR",
-        "published": "2026-12-23T14:15:17Z",
-        "stocks": []
-      },
-      {
-        "title": "Nordmand idømt fire års fængsel i Rusland",
-        "url": "https://www.dr.dk/nyheder/seneste/nordmand-idoemt-fire-aars-faengsel-i-rusland",
-        "source": "DR",
-        "published": "2026-12-23T14:07:05Z",
-        "stocks": []
-      },
-      {
-        "title": "Spanien melder også fra til næste års Eurovision",
-        "url": "https://www.dr.dk/nyheder/seneste/spanien-melder-ogsaa-fra-til-naeste-aars-eurovision",
-        "source": "DR",
-        "published": "2026-12-23T13:01:18Z",
         "stocks": []
       }
     ]
