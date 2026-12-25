@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T15:39:56Z",
+  "updated": "2026-12-25T21:17:12Z",
   "categories": {
     "economy": [
       {
@@ -257,21 +257,6 @@
         ]
       },
       {
-        "title": "Tidligere centralbankchef skal forsøge at danne regering i Serbien",
-        "url": "https://www.dr.dk/nyheder/seneste/tidligere-centralbankchef-skal-forsoege-danne-regering-i-serbien",
-        "source": "DR",
-        "published": "2026-12-23T19:24:28Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
         "title": "Særligt én ting bekymrer Vattenfalls topchef: “Vi taler ikke om det i samme omfang”",
         "url": "https://borsen.dk/nyheder/baeredygtig/saerligt-en-ting-bekymrer-vattenfalls-topchef-vi-taler-ikke-om-det-i-samme-omfang",
         "source": "Børsen",
@@ -291,9 +276,23 @@
         "source": "Version2",
         "published": "2026-12-16T04:00:00Z",
         "stocks": []
+      },
+      {
+        "title": "Blogindlæg: Hvorfor kan LA ikke lide Theta ?",
+        "url": "https://www.version2.dk/holdning/hvorfor-kan-la-ikke-lide-theta",
+        "source": "Version2",
+        "published": "2026-12-15T12:26:28Z",
+        "stocks": []
       }
     ],
     "technology": [
+      {
+        "title": "Teleselskab:  Vi ringer mindre til jul, men bruger meget mere data",
+        "url": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
+        "source": "DR",
+        "published": "2026-12-25T16:17:17Z",
+        "stocks": []
+      },
       {
         "title": "Dansker arbejdede otte år under Elon Musk: “Jeg var længst om at opdage, at jeg havde solgt ud”",
         "url": "https://borsen.dk/nyheder/virksomheder/dansker-arbejdede-otte-ar-under-elon-musk-jeg-var-laengst-om-at-opdage-at-jeg-havde-solgt-ud",
@@ -402,16 +401,51 @@
             "kind": "direct"
           }
         ]
-      },
-      {
-        "title": "Sikkerhedsbrud hos IT-leverandør rammer 32.000 Sunset Boulevard-kunder",
-        "url": "https://borsen.dk/nyheder/virksomheder/sikkerhedsbrud-hos-it-leverandor-rammer-32000-sunset-boulevard-kunder",
-        "source": "Børsen",
-        "published": "2026-12-23T19:09:21Z",
-        "stocks": []
       }
     ],
     "society": [
+      {
+        "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
+        "url": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
+        "source": "DR",
+        "published": "2026-12-25T20:31:53Z",
+        "stocks": []
+      },
+      {
+        "title": "Ny regering på Cypern går ind for genforening",
+        "url": "https://www.dr.dk/nyheder/seneste/ny-regering-paa-cypern-gaar-ind-genforening",
+        "source": "DR",
+        "published": "2026-12-25T19:52:59Z",
+        "stocks": []
+      },
+      {
+        "title": "Soloulykke på Sydfyn: Bil væltet om på taget",
+        "url": "https://www.dr.dk/nyheder/seneste/soloulykke-paa-sydfyn-bil-vaeltet-om-paa-taget",
+        "source": "DR",
+        "published": "2026-12-25T18:42:58Z",
+        "stocks": []
+      },
+      {
+        "title": "19 mast ihjel under uddeling af mad til jul i Nigeria",
+        "url": "https://www.dr.dk/nyheder/seneste/19-mast-ihjel-under-uddeling-af-mad-til-jul",
+        "source": "DR",
+        "published": "2026-12-25T17:47:08Z",
+        "stocks": []
+      },
+      {
+        "title": "Der er fejl i landbrugsstøtten for 61 millioner - det kommer vandløb og vådområder til at betale for",
+        "url": "https://www.dr.dk/nyheder/seneste/fejl-i-landbrugsstoetten-61-millioner-kroner",
+        "source": "DR",
+        "published": "2026-12-25T17:33:37Z",
+        "stocks": []
+      },
+      {
+        "title": "Teleselskab:  Vi ringer mindre til jul, men bruger meget mere data",
+        "url": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
+        "source": "DR",
+        "published": "2026-12-25T16:17:17Z",
+        "stocks": []
+      },
       {
         "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
         "url": "https://www.dr.dk/nyheder/seneste/bakkens-tidligere-pjerrot-gennem-20-aar-er-doed",
@@ -452,48 +486,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/faerre-skyderier-i-sverige",
         "source": "DR",
         "published": "2026-12-25T10:17:57Z",
-        "stocks": []
-      },
-      {
-        "title": "Ild i juletræ: Beboere i Hobro evakueres",
-        "url": "https://www.dr.dk/nyheder/seneste/ild-i-juletrae-beboere-i-hobro-evakueres",
-        "source": "DR",
-        "published": "2026-12-25T09:03:01Z",
-        "stocks": []
-      },
-      {
-        "title": "Mand kørt ihjel ved Ranum - bilist er anholdt",
-        "url": "https://www.dr.dk/nyheder/seneste/mand-koert-ihjel-ved-ranum-bilist-er-anholdt",
-        "source": "DR",
-        "published": "2026-12-25T08:58:42Z",
-        "stocks": []
-      },
-      {
-        "title": "Sydkorea undersøger muligt datalæk",
-        "url": "https://www.dr.dk/nyheder/seneste/sydkorea-undersoeger-muligt-datalaek",
-        "source": "DR",
-        "published": "2026-12-25T07:13:02Z",
-        "stocks": []
-      },
-      {
-        "title": "Politiet efterlyser 83-årig kvinde i Sorø",
-        "url": "https://www.dr.dk/nyheder/seneste/politiet-efterlyser-83-aarig-kvinde-i-soroe",
-        "source": "DR",
-        "published": "2026-12-24T17:50:46Z",
-        "stocks": []
-      },
-      {
-        "title": "Norsk politi stopper 'julenisse' i kørestol på E6",
-        "url": "https://www.dr.dk/nyheder/seneste/norsk-politi-stopper-julenisse-i-koerestol-paa-e6",
-        "source": "DR",
-        "published": "2026-12-24T17:36:08Z",
-        "stocks": []
-      },
-      {
-        "title": "Macron giver Irans præsident røffel over køle- og frysediske",
-        "url": "https://www.dr.dk/nyheder/seneste/macron-giver-irans-praesident-roeffel-over-koele-og-frysediske",
-        "source": "DR",
-        "published": "2026-12-24T15:07:10Z",
         "stocks": []
       }
     ]
