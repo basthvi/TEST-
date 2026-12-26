@@ -1,7 +1,14 @@
 {
-  "updated": "2026-12-26T14:52:05Z",
+  "updated": "2026-12-26T20:05:35Z",
   "categories": {
     "economy": [
+      {
+        "title": "Svært at rekruttere: Efter 80 år i Viborg rykkede designhandelshus hovedsædet østpå",
+        "url": "https://borsen.dk/nyheder/virksomheder/svaert-at-rekruttere-efter-80-ar-i-viborg-rykkede-designhandelshus-hovedsaedet-ostpa",
+        "source": "Børsen",
+        "published": "2026-12-26T16:04:01Z",
+        "stocks": []
+      },
       {
         "title": "Medie: To fintechbanker fylder i britiske svindelklager",
         "url": "https://borsen.dk/nyheder/finans/medie-to-fintechbanker-fylder-i-britiske-svindelklager",
@@ -118,24 +125,23 @@
         "source": "Børsen",
         "published": "2026-12-24T11:24:27Z",
         "stocks": []
-      },
-      {
-        "title": "Global formuerådgiver ser aktier stige 20 pct.: Her hendes scenarier for 2027",
-        "url": "https://borsen.dk/nyheder/investor/global-formueradgiver-ser-aktier-stige-20-pct-her-hendes-scenarier-for-2027",
-        "source": "Børsen",
-        "published": "2026-12-24T10:58:03Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
       }
     ],
     "leadership": [
+      {
+        "title": "Norsk efterretningschef: Vi vil sandsynligvis se et farligere Rusland næste år",
+        "url": "https://www.dr.dk/nyheder/seneste/norsk-efterretningschef-vi-vil-sandsynligvis-se-et-farligere-rusland-naeste-aar",
+        "source": "DR",
+        "published": "2026-12-26T18:59:56Z",
+        "stocks": []
+      },
+      {
+        "title": "Svært at rekruttere: Efter 80 år i Viborg rykkede designhandelshus hovedsædet østpå",
+        "url": "https://borsen.dk/nyheder/virksomheder/svaert-at-rekruttere-efter-80-ar-i-viborg-rykkede-designhandelshus-hovedsaedet-ostpa",
+        "source": "Børsen",
+        "published": "2026-12-26T16:04:01Z",
+        "stocks": []
+      },
       {
         "title": "Krig og sanktioner ryster Iran – men regimet fortsætter som hidtil",
         "url": "https://borsen.dk/nyheder/proeconomist/krig-og-sanktioner-ryster-iran-men-regimet-fortsaetter-som-hidtil",
@@ -253,20 +259,6 @@
         "source": "Version2",
         "published": "2026-12-18T09:07:32Z",
         "stocks": []
-      },
-      {
-        "title": "Kryptering væltede Patricks chikanesag: Nu advarer ekspert om »grundlæggende retssikkerhedsproblem«",
-        "url": "https://www.version2.dk/artikel/kryptering-vaeltede-patricks-chikanesag-nu-advarer-ekspert-om-grundlaeggende-retssikkerhedsproblem",
-        "source": "Version2",
-        "published": "2026-12-16T04:00:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Blogindlæg: Hvorfor kan LA ikke lide Theta ?",
-        "url": "https://www.version2.dk/holdning/hvorfor-kan-la-ikke-lide-theta",
-        "source": "Version2",
-        "published": "2026-12-15T12:26:28Z",
-        "stocks": []
       }
     ],
     "technology": [
@@ -367,13 +359,6 @@
         ]
       },
       {
-        "title": "Sydkorea undersøger muligt datalæk",
-        "url": "https://www.dr.dk/nyheder/seneste/sydkorea-undersoeger-muligt-datalaek",
-        "source": "DR",
-        "published": "2026-12-25T07:13:02Z",
-        "stocks": []
-      },
-      {
         "title": "Minister tog »første skridt« mod Microsoft-uafhængighed: Nu er projektet i al stilhed skrottet",
         "url": "https://www.version2.dk/artikel/minister-tog-foerste-skridt-mod-microsoft-uafhaengighed-nu-er-projektet-i-al-stilhed-skrottet-0",
         "source": "Version2",
@@ -401,9 +386,37 @@
             "kind": "theme"
           }
         ]
+      },
+      {
+        "title": "Domstol forbyder Meta at sælge smartbriller i Holland",
+        "url": "https://borsen.dk/nyheder/virksomheder/domstol-forbyder-meta-at-saelge-smartbriller-i-holland",
+        "source": "Børsen",
+        "published": "2026-12-24T12:43:50Z",
+        "stocks": []
       }
     ],
     "society": [
+      {
+        "title": "Norsk efterretningschef: Vi vil sandsynligvis se et farligere Rusland næste år",
+        "url": "https://www.dr.dk/nyheder/seneste/norsk-efterretningschef-vi-vil-sandsynligvis-se-et-farligere-rusland-naeste-aar",
+        "source": "DR",
+        "published": "2026-12-26T18:59:56Z",
+        "stocks": []
+      },
+      {
+        "title": "Mand er kommet alvorligt til skade på skib i Esbjerg Havn",
+        "url": "https://www.dr.dk/nyheder/seneste/mand-er-kommet-alvorligt-til-skade-paa-skib-i-esbjerg-havn",
+        "source": "DR",
+        "published": "2026-12-26T17:59:53Z",
+        "stocks": []
+      },
+      {
+        "title": "Opfordring efter husbrand: Opbevar fyrværkeri forsvarligt",
+        "url": "https://www.dr.dk/nyheder/seneste/opfordring-efter-husbrand-opbevar-fyrvaerkeri-forsvarligt",
+        "source": "DR",
+        "published": "2026-12-26T16:58:37Z",
+        "stocks": []
+      },
       {
         "title": "20 meldes dræbt i ny kaotisk maduddeling i Nigeria",
         "url": "https://www.dr.dk/nyheder/seneste/20-meldes-draebt-i-ny-kaotisk-maduddeling-i-nigeria",
@@ -465,27 +478,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/fejl-i-landbrugsstoetten-61-millioner-kroner",
         "source": "DR",
         "published": "2026-12-25T17:33:37Z",
-        "stocks": []
-      },
-      {
-        "title": "Teleselskab:  Vi ringer mindre til jul, men bruger meget mere data",
-        "url": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
-        "source": "DR",
-        "published": "2026-12-25T16:17:17Z",
-        "stocks": []
-      },
-      {
-        "title": "Bakkens tidligere Pjerrot gennem 20 år er død",
-        "url": "https://www.dr.dk/nyheder/seneste/bakkens-tidligere-pjerrot-gennem-20-aar-er-doed",
-        "source": "DR",
-        "published": "2026-12-25T15:26:57Z",
-        "stocks": []
-      },
-      {
-        "title": "Anklagemyndigheden anker dom mod to chauffører",
-        "url": "https://www.dr.dk/nyheder/seneste/anklagemyndigheden-anker-dom-mod-chauffoerer",
-        "source": "DR",
-        "published": "2026-12-25T14:13:47Z",
         "stocks": []
       }
     ]
