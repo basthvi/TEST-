@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T20:05:35Z",
+  "updated": "2026-12-26T23:37:43Z",
   "categories": {
     "economy": [
       {
@@ -397,6 +397,20 @@
     ],
     "society": [
       {
+        "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
+        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105434#liveblog-embed",
+        "source": "DR",
+        "published": "2026-12-26T22:33:14Z",
+        "stocks": []
+      },
+      {
+        "title": "Haaland scorer nok engang og sikrer vigtig City-sejr trods nyt stort målmandskoks",
+        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105360#liveblog-embed",
+        "source": "DR",
+        "published": "2026-12-26T22:02:45Z",
+        "stocks": []
+      },
+      {
         "title": "Norsk efterretningschef: Vi vil sandsynligvis se et farligere Rusland næste år",
         "url": "https://www.dr.dk/nyheder/seneste/norsk-efterretningschef-vi-vil-sandsynligvis-se-et-farligere-rusland-naeste-aar",
         "source": "DR",
@@ -464,20 +478,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/soloulykke-paa-sydfyn-bil-vaeltet-om-paa-taget",
         "source": "DR",
         "published": "2026-12-25T18:42:58Z",
-        "stocks": []
-      },
-      {
-        "title": "19 mast ihjel under uddeling af mad til jul i Nigeria",
-        "url": "https://www.dr.dk/nyheder/seneste/19-mast-ihjel-under-uddeling-af-mad-til-jul",
-        "source": "DR",
-        "published": "2026-12-25T17:47:08Z",
-        "stocks": []
-      },
-      {
-        "title": "Der er fejl i landbrugsstøtten for 61 millioner - det kommer vandløb og vådområder til at betale for",
-        "url": "https://www.dr.dk/nyheder/seneste/fejl-i-landbrugsstoetten-61-millioner-kroner",
-        "source": "DR",
-        "published": "2026-12-25T17:33:37Z",
         "stocks": []
       }
     ]
