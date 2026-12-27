@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-27T15:17:05Z",
+  "updated": "2026-12-27T20:37:31Z",
   "categories": {
     "economy": [
+      {
+        "title": "Voksende statsgæld kan udløse markedsuro",
+        "url": "https://borsen.dk/nyheder/proeconomist/voksende-statsgaeld-kan-udlose-markedsuro",
+        "source": "Børsen",
+        "published": "2026-12-27T19:00:00Z",
+        "stocks": []
+      },
+      {
+        "title": "“Politikerne vil fremme grøn industri – men glemmer den, vi allerede har”",
+        "url": "https://borsen.dk/nyheder/opinion/politikerne-vil-fremme-gron-industri-men-glemmer-den-vi-allerede-har",
+        "source": "Børsen",
+        "published": "2026-12-27T18:30:00Z",
+        "stocks": []
+      },
+      {
+        "title": "“Vi skal passe på vores huse – men ikke bevare dem for enhver pris”",
+        "url": "https://borsen.dk/nyheder/opinion/vi-skal-passe-pa-vores-huse-men-ikke-bevare-dem-for-enhver-pris",
+        "source": "Børsen",
+        "published": "2026-12-27T17:04:10Z",
+        "stocks": []
+      },
       {
         "title": "“Palantirs topchef opstiller et falsk dilemma for Europa”",
         "url": "https://borsen.dk/nyheder/opinion/palantirs-topchef-opstiller-et-falsk-dilemma-for-europa",
@@ -88,38 +109,16 @@
             "kind": "direct"
           }
         ]
-      },
-      {
-        "title": "Chipaktier i store kursdyk: Analytikere ser potentiale på op til 110 pct.",
-        "url": "https://borsen.dk/nyheder/investor/chipaktier-i-store-kursdyk-analytikere-ser-potentiale-pa-op-til-110-pct",
-        "source": "Børsen",
-        "published": "2026-12-26T07:55:10Z",
-        "stocks": []
-      },
-      {
-        "title": "To vidt forskellige arbejdsliv viser, hvad ATP betyder i alderdommen",
-        "url": "https://borsen.dk/nyheder/finans/to-vidt-forskellige-arbejdsliv-viser-hvad-atp-betyder-i-alderdommen",
-        "source": "Børsen",
-        "published": "2026-12-26T06:00:00Z",
-        "stocks": []
-      },
-      {
-        "title": "“Du vil klare dig,” mumlede moren. Minuttet efter døde hun, slidt op af alkohol. Og han klarede sig",
-        "url": "https://borsen.dk/nyheder/pleasure/du-vil-klare-dig-mumlede-moren-minuttet-efter-dode-hun-slidt-op-af-alkohol-og-han-klarede-sig",
-        "source": "Børsen",
-        "published": "2026-12-25T12:01:14Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
       }
     ],
     "leadership": [
+      {
+        "title": "Organisation byder sig til som mægler mellem USA og Cuba",
+        "url": "https://borsen.dk/nyheder/udland/organisation-byder-sig-til-som-maegler-mellem-usa-og-cuba",
+        "source": "Børsen",
+        "published": "2026-12-27T18:27:09Z",
+        "stocks": []
+      },
       {
         "title": "Hizbollah om drab på leder: Får alvorlige konsekvenser for Mellemøsten",
         "url": "https://borsen.dk/nyheder/udland/hizbollah-om-drab-pa-leder-far-alvorlige-konsekvenser-for-mellemosten",
@@ -196,16 +195,23 @@
         "source": "Børsen",
         "published": "2026-12-26T11:51:00Z",
         "stocks": []
-      },
-      {
-        "title": "To vidt forskellige arbejdsliv viser, hvad ATP betyder i alderdommen",
-        "url": "https://borsen.dk/nyheder/finans/to-vidt-forskellige-arbejdsliv-viser-hvad-atp-betyder-i-alderdommen",
-        "source": "Børsen",
-        "published": "2026-12-26T06:00:00Z",
-        "stocks": []
       }
     ],
     "technology": [
+      {
+        "title": "Her er ordene, du skal kende i 2027",
+        "url": "https://borsen.dk/nyheder/proeconomist/her-er-ordene-du-skal-kende-i-2027",
+        "source": "Børsen",
+        "published": "2026-12-27T18:22:56Z",
+        "stocks": []
+      },
+      {
+        "title": "Hun gik ind i politik for at protestere mod krig. Nu skal hun ruste Danmark til en mere usikker verden",
+        "url": "https://borsen.dk/nyheder/portraet/hun-gik-ind-i-politik-for-at-protestere-mod-krig-nu-skal-hun-ruste-danmark-til-en-mere-usikker-verden",
+        "source": "Børsen",
+        "published": "2026-12-27T16:00:00Z",
+        "stocks": []
+      },
       {
         "title": "“Palantirs topchef opstiller et falsk dilemma for Europa”",
         "url": "https://borsen.dk/nyheder/opinion/palantirs-topchef-opstiller-et-falsk-dilemma-for-europa",
@@ -307,31 +313,30 @@
         "source": "Børsen",
         "published": "2026-12-26T06:39:25Z",
         "stocks": []
-      },
-      {
-        "title": "Dansker arbejdede otte år under Elon Musk: “Jeg var længst om at opdage, at jeg havde solgt ud”",
-        "url": "https://borsen.dk/nyheder/virksomheder/dansker-arbejdede-otte-ar-under-elon-musk-jeg-var-laengst-om-at-opdage-at-jeg-havde-solgt-ud",
-        "source": "Børsen",
-        "published": "2026-12-25T14:00:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Open AI-topchef efterlyser statsligt indgreb mod farerne ved AI",
-        "url": "https://borsen.dk/nyheder/virksomheder/open-ai-topchef-efterlyser-statsligt-indgreb-mod-farerne-ved-ai",
-        "source": "Børsen",
-        "published": "2026-12-25T11:34:00Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
       }
     ],
     "society": [
+      {
+        "title": "Russiske fly krænkede norsk luftrum to gange i år",
+        "url": "https://www.dr.dk/nyheder/seneste/russiske-fly-kraenkede-norsk-luftrum-gange-i-aar",
+        "source": "DR",
+        "published": "2026-12-27T20:02:08Z",
+        "stocks": []
+      },
+      {
+        "title": "12 døde i laviner og jordskred i Himalaya",
+        "url": "https://www.dr.dk/nyheder/seneste/12-doede-i-laviner-og-jordskred-i-himalaya",
+        "source": "DR",
+        "published": "2026-12-27T18:07:12Z",
+        "stocks": []
+      },
+      {
+        "title": "Kendt stormagasin i Paris lukker efter 170 år",
+        "url": "https://www.dr.dk/nyheder/seneste/kendt-stormagasin-i-paris-lukker-efter-170-aar",
+        "source": "DR",
+        "published": "2026-12-27T17:02:23Z",
+        "stocks": []
+      },
       {
         "title": "To kvinder dræbt af missilrester i Riyadh",
         "url": "https://www.dr.dk/nyheder/seneste/kvinder-draebt-af-missilrester-i-riyadh",
@@ -393,27 +398,6 @@
         "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105434#liveblog-embed",
         "source": "DR",
         "published": "2026-12-26T22:33:14Z",
-        "stocks": []
-      },
-      {
-        "title": "Haaland scorer nok engang og sikrer vigtig City-sejr trods nyt stort målmandskoks",
-        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105360#liveblog-embed",
-        "source": "DR",
-        "published": "2026-12-26T22:02:45Z",
-        "stocks": []
-      },
-      {
-        "title": "Norsk efterretningschef: Vi vil sandsynligvis se et farligere Rusland næste år",
-        "url": "https://www.dr.dk/nyheder/seneste/norsk-efterretningschef-vi-vil-sandsynligvis-se-et-farligere-rusland-naeste-aar",
-        "source": "DR",
-        "published": "2026-12-26T18:59:56Z",
-        "stocks": []
-      },
-      {
-        "title": "Mand er kommet alvorligt til skade på skib i Esbjerg Havn",
-        "url": "https://www.dr.dk/nyheder/seneste/mand-er-kommet-alvorligt-til-skade-paa-skib-i-esbjerg-havn",
-        "source": "DR",
-        "published": "2026-12-26T17:59:53Z",
         "stocks": []
       }
     ]
