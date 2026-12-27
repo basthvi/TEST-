@@ -1,7 +1,57 @@
 {
-  "updated": "2026-12-26T23:37:43Z",
+  "updated": "2026-12-27T15:17:05Z",
   "categories": {
     "economy": [
+      {
+        "title": "“Palantirs topchef opstiller et falsk dilemma for Europa”",
+        "url": "https://borsen.dk/nyheder/opinion/palantirs-topchef-opstiller-et-falsk-dilemma-for-europa",
+        "source": "Børsen",
+        "published": "2026-12-27T13:00:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Motionsfradrag koster Skattestyrelsen to årsværk",
+        "url": "https://borsen.dk/nyheder/politik/motionsfradrag-koster-skattestyrelsen-to-arsvaerk",
+        "source": "Børsen",
+        "published": "2026-12-27T12:30:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Dagens prisoverblik: Følg elprisen time for time",
+        "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-folg-elprisen-time-for-time",
+        "source": "Børsen",
+        "published": "2026-12-27T12:17:14Z",
+        "stocks": []
+      },
+      {
+        "title": "Nyt motionsfradrag kræver ekstra ressourcer i Skattestyrelsen",
+        "url": "https://www.dr.dk/nyheder/seneste/nyt-motionsfradrag-kraever-ekstra-ressourcer-i-skattestyrelsen",
+        "source": "DR",
+        "published": "2026-12-27T12:10:15Z",
+        "stocks": []
+      },
+      {
+        "title": "Priserne på dagligvarer er faldet de seneste seks måneder",
+        "url": "https://borsen.dk/nyheder/okonomi/priserne-pa-dagligvarer-er-faldet-de-seneste-seks-maneder",
+        "source": "Børsen",
+        "published": "2026-12-27T06:55:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Investor ser købsmulighed i to biotekaktier: Den ene kan stige 111 pct.",
+        "url": "https://borsen.dk/nyheder/investor/investor-ser-kobsmulighed-i-to-biotekaktier-den-ene-kan-stige-111-pct",
+        "source": "Børsen",
+        "published": "2026-12-27T06:00:00Z",
+        "stocks": [
+          {
+            "company": "Novo Nordisk",
+            "ticker": "NOVO B",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Lægemidler og metabolisk sundhed",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "Svært at rekruttere: Efter 80 år i Viborg rykkede designhandelshus hovedsædet østpå",
         "url": "https://borsen.dk/nyheder/virksomheder/svaert-at-rekruttere-efter-80-ar-i-viborg-rykkede-designhandelshus-hovedsaedet-ostpa",
@@ -40,13 +90,6 @@
         ]
       },
       {
-        "title": "Dagens prisoverblik: Tjek prisen på el, gas og brændstof",
-        "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-tjek-prisen-pa-el-gas-og-braendstof",
-        "source": "Børsen",
-        "published": "2026-12-26T12:14:14Z",
-        "stocks": []
-      },
-      {
         "title": "Chipaktier i store kursdyk: Analytikere ser potentiale på op til 110 pct.",
         "url": "https://borsen.dk/nyheder/investor/chipaktier-i-store-kursdyk-analytikere-ser-potentiale-pa-op-til-110-pct",
         "source": "Børsen",
@@ -74,60 +117,65 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Investor forventer comeback til disse to sønderskudte aktier i 2027",
-        "url": "https://borsen.dk/nyheder/investor/investor-forventer-comeback-til-disse-to-sonderskudte-aktier-i-2027",
-        "source": "Børsen",
-        "published": "2026-12-25T11:00:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Japan godkender rekordstort budgetforslag",
-        "url": "https://borsen.dk/nyheder/udland/japan-godkender-rekordstort-budgetforslag",
-        "source": "Børsen",
-        "published": "2026-12-25T10:13:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Hun tjekkede først sin pension i 40’erne: Nu er hun pensionsdirektør",
-        "url": "https://borsen.dk/nyheder/finans/hun-tjekkede-forst-sin-pension-i-40erne-nu-er-hun-pensionsdirektor",
-        "source": "Børsen",
-        "published": "2026-12-25T07:30:00Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Nordea har finansieret grønne projekter for 16 mia. kr. – og ser nye muligheder",
-        "url": "https://borsen.dk/nyheder/baeredygtig/nordea-har-finansieret-gronne-projekter-for-16-mia-kr-og-ser-nye-muligheder",
-        "source": "Børsen",
-        "published": "2026-12-24T14:45:21Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Carlsbergs indiske datterselskab får flyvende børsdebut",
-        "url": "https://borsen.dk/nyheder/investor/carlsbergs-indiske-datterselskab-far-flyvende-borsdebut",
-        "source": "Børsen",
-        "published": "2026-12-24T11:24:27Z",
-        "stocks": []
       }
     ],
     "leadership": [
+      {
+        "title": "Hizbollah om drab på leder: Får alvorlige konsekvenser for Mellemøsten",
+        "url": "https://borsen.dk/nyheder/udland/hizbollah-om-drab-pa-leder-far-alvorlige-konsekvenser-for-mellemosten",
+        "source": "Børsen",
+        "published": "2026-12-27T15:14:46Z",
+        "stocks": []
+      },
+      {
+        "title": "Ny måling: Blå blok står uden en oplagt leder",
+        "url": "https://borsen.dk/nyheder/politik/ny-maling-bla-blok-star-uden-en-oplagt-leder",
+        "source": "Børsen",
+        "published": "2026-12-27T14:00:00Z",
+        "stocks": []
+      },
+      {
+        "title": "“Palantirs topchef opstiller et falsk dilemma for Europa”",
+        "url": "https://borsen.dk/nyheder/opinion/palantirs-topchef-opstiller-et-falsk-dilemma-for-europa",
+        "source": "Børsen",
+        "published": "2026-12-27T13:00:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Han er spået en stor fremtid som topleder – men har mest travlt med at besøge butikker",
+        "url": "https://borsen.dk/nyheder/ledelse/han-er-spaet-en-stor-fremtid-som-topleder-men-har-mest-travlt-med-at-besoge-butikker",
+        "source": "Børsen",
+        "published": "2026-12-27T11:30:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Grønlands regeringsleder har afvist Trump fire gange",
+        "url": "https://borsen.dk/nyheder/politik/gronlands-regeringsleder-har-afvist-trump-fire-gange",
+        "source": "Børsen",
+        "published": "2026-12-27T10:31:47Z",
+        "stocks": []
+      },
+      {
+        "title": "Blogindlæg: PHloggens 2027 Quiz",
+        "url": "https://www.version2.dk/holdning/phloggens-2027-quiz",
+        "source": "Version2",
+        "published": "2026-12-27T09:10:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Dom Pérignons chefvinmager: Drop de klassiske champagneglas",
+        "url": "https://borsen.dk/nyheder/pleasure/dom-perignons-chefvinmager-drop-de-klassiske-champagneglas",
+        "source": "Børsen",
+        "published": "2026-12-27T09:00:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Hizbollah-militærchef dræbt i angreb tæt på Beirut",
+        "url": "https://borsen.dk/nyheder/udland/hizbollah-militaerchef-draebt-i-angreb-taet-pa-beirut",
+        "source": "Børsen",
+        "published": "2026-12-27T06:46:03Z",
+        "stocks": []
+      },
       {
         "title": "Norsk efterretningschef: Vi vil sandsynligvis se et farligere Rusland næste år",
         "url": "https://www.dr.dk/nyheder/seneste/norsk-efterretningschef-vi-vil-sandsynligvis-se-et-farligere-rusland-naeste-aar",
@@ -155,113 +203,44 @@
         "source": "Børsen",
         "published": "2026-12-26T06:00:00Z",
         "stocks": []
-      },
-      {
-        "title": "“Du vil klare dig,” mumlede moren. Minuttet efter døde hun, slidt op af alkohol. Og han klarede sig",
-        "url": "https://borsen.dk/nyheder/pleasure/du-vil-klare-dig-mumlede-moren-minuttet-efter-dode-hun-slidt-op-af-alkohol-og-han-klarede-sig",
-        "source": "Børsen",
-        "published": "2026-12-25T12:01:14Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Open AI-topchef efterlyser statsligt indgreb mod farerne ved AI",
-        "url": "https://borsen.dk/nyheder/virksomheder/open-ai-topchef-efterlyser-statsligt-indgreb-mod-farerne-ved-ai",
-        "source": "Børsen",
-        "published": "2026-12-25T11:34:00Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Ny fibertopchef lægger bornholmsk udlandseventyr på hylden",
-        "url": "https://borsen.dk/nyheder/virksomheder/ny-fibertopchef-laegger-bornholmsk-udlandseventyr-pa-hylden",
-        "source": "Børsen",
-        "published": "2026-12-25T10:00:00Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Hun tjekkede først sin pension i 40’erne: Nu er hun pensionsdirektør",
-        "url": "https://borsen.dk/nyheder/finans/hun-tjekkede-forst-sin-pension-i-40erne-nu-er-hun-pensionsdirektor",
-        "source": "Børsen",
-        "published": "2026-12-25T07:30:00Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Nordea har finansieret grønne projekter for 16 mia. kr. – og ser nye muligheder",
-        "url": "https://borsen.dk/nyheder/baeredygtig/nordea-har-finansieret-gronne-projekter-for-16-mia-kr-og-ser-nye-muligheder",
-        "source": "Børsen",
-        "published": "2026-12-24T14:45:21Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Domstol forbyder Meta at sælge smartbriller i Holland",
-        "url": "https://borsen.dk/nyheder/virksomheder/domstol-forbyder-meta-at-saelge-smartbriller-i-holland",
-        "source": "Børsen",
-        "published": "2026-12-24T12:43:50Z",
-        "stocks": []
-      },
-      {
-        "title": "Singapore rejser sigtelse mod selskab bag Nvidia-skandale",
-        "url": "https://borsen.dk/nyheder/virksomheder/singapore-rejser-sigtelse-mod-selskab-bag-nvidia-skandale",
-        "source": "Børsen",
-        "published": "2026-12-24T12:31:00Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "Selskabet nævnes i nyheden",
-            "kind": "direct"
-          }
-        ]
-      },
-      {
-        "title": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
-        "url": "https://www.version2.dk/artikel/kraenkerbrillen-til-debat-i-sverige-skal-de-forbydes-i-den-offentlige-sektor",
-        "source": "Version2",
-        "published": "2026-12-18T09:07:32Z",
-        "stocks": []
       }
     ],
     "technology": [
+      {
+        "title": "“Palantirs topchef opstiller et falsk dilemma for Europa”",
+        "url": "https://borsen.dk/nyheder/opinion/palantirs-topchef-opstiller-et-falsk-dilemma-for-europa",
+        "source": "Børsen",
+        "published": "2026-12-27T13:00:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Bauhaus advarer kunder efter datalæk",
+        "url": "https://www.dr.dk/nyheder/seneste/bauhaus-advarer-kunder-efter-datalaek",
+        "source": "DR",
+        "published": "2026-12-27T12:40:58Z",
+        "stocks": []
+      },
+      {
+        "title": "Blogindlæg: PHloggens 2027 Quiz",
+        "url": "https://www.version2.dk/holdning/phloggens-2027-quiz",
+        "source": "Version2",
+        "published": "2026-12-27T09:10:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Google og Apple har MitID i et jerngreb: Styrelse slår nu alarm i Europa",
+        "url": "https://www.version2.dk/artikel/google-og-apple-har-mitid-i-et-jerngreb-styrelse-slaar-nu-alarm-i-europa-0",
+        "source": "Version2",
+        "published": "2026-12-27T09:00:00Z",
+        "stocks": []
+      },
+      {
+        "title": "USA flytter mindst 22 militærfly tættere på Cuba",
+        "url": "https://borsen.dk/nyheder/udland/usa-flytter-mindst-22-militaerfly-taettere-pa-cuba",
+        "source": "Børsen",
+        "published": "2026-12-27T07:00:06Z",
+        "stocks": []
+      },
       {
         "title": "Medie: To fintechbanker fylder i britiske svindelklager",
         "url": "https://borsen.dk/nyheder/finans/medie-to-fintechbanker-fylder-i-britiske-svindelklager",
@@ -330,13 +309,6 @@
         "stocks": []
       },
       {
-        "title": "Teleselskab:  Vi ringer mindre til jul, men bruger meget mere data",
-        "url": "https://www.dr.dk/nyheder/seneste/teleselskab-vi-ringer-mindre-til-jul-men-bruger-meget-mere-data",
-        "source": "DR",
-        "published": "2026-12-25T16:17:17Z",
-        "stocks": []
-      },
-      {
         "title": "Dansker arbejdede otte år under Elon Musk: “Jeg var længst om at opdage, at jeg havde solgt ud”",
         "url": "https://borsen.dk/nyheder/virksomheder/dansker-arbejdede-otte-ar-under-elon-musk-jeg-var-laengst-om-at-opdage-at-jeg-havde-solgt-ud",
         "source": "Børsen",
@@ -357,45 +329,65 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Minister tog »første skridt« mod Microsoft-uafhængighed: Nu er projektet i al stilhed skrottet",
-        "url": "https://www.version2.dk/artikel/minister-tog-foerste-skridt-mod-microsoft-uafhaengighed-nu-er-projektet-i-al-stilhed-skrottet-0",
-        "source": "Version2",
-        "published": "2026-12-25T07:00:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Harry Potter er tilbage juledag. De første to afsnit i tv-serien får fem stjerner",
-        "url": "https://borsen.dk/nyheder/pleasure/harry-potter-er-tilbage-juledag-de-forste-to-afsnit-i-tv-serien-far-fem-stjerner",
-        "source": "Børsen",
-        "published": "2026-12-25T06:00:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Snart kan AI forbedre sig selv. Det gør det sværere at holde teknologien under kontrol",
-        "url": "https://borsen.dk/nyheder/proeconomist/snart-kan-ai-forbedre-sig-selv-det-gor-det-svaerere-at-holde-teknologien-under-kontrol",
-        "source": "Børsen",
-        "published": "2026-12-24T14:10:00Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Domstol forbyder Meta at sælge smartbriller i Holland",
-        "url": "https://borsen.dk/nyheder/virksomheder/domstol-forbyder-meta-at-saelge-smartbriller-i-holland",
-        "source": "Børsen",
-        "published": "2026-12-24T12:43:50Z",
-        "stocks": []
       }
     ],
     "society": [
+      {
+        "title": "To kvinder dræbt af missilrester i Riyadh",
+        "url": "https://www.dr.dk/nyheder/seneste/kvinder-draebt-af-missilrester-i-riyadh",
+        "source": "DR",
+        "published": "2026-12-27T15:06:51Z",
+        "stocks": []
+      },
+      {
+        "title": "Bauhaus advarer kunder efter datalæk",
+        "url": "https://www.dr.dk/nyheder/seneste/bauhaus-advarer-kunder-efter-datalaek",
+        "source": "DR",
+        "published": "2026-12-27T12:40:58Z",
+        "stocks": []
+      },
+      {
+        "title": "Nyt motionsfradrag kræver ekstra ressourcer i Skattestyrelsen",
+        "url": "https://www.dr.dk/nyheder/seneste/nyt-motionsfradrag-kraever-ekstra-ressourcer-i-skattestyrelsen",
+        "source": "DR",
+        "published": "2026-12-27T12:10:15Z",
+        "stocks": []
+      },
+      {
+        "title": "14.000 er blevet smittet med ebola i DR Congo - halvdelen er døde",
+        "url": "https://www.dr.dk/nyheder/seneste/14-000-er-blevet-smittet-med-ebola-i-dr-congo-halvdelen-er-doede",
+        "source": "DR",
+        "published": "2026-12-27T10:20:58Z",
+        "stocks": []
+      },
+      {
+        "title": "Mindst 21 dræbt i kaos ved koncert i Cameroun",
+        "url": "https://www.dr.dk/nyheder/seneste/mindst-ni-draebt-i-kaos-ved-koncert-i-cameroun",
+        "source": "DR",
+        "published": "2026-12-27T08:08:22Z",
+        "stocks": []
+      },
+      {
+        "title": "Dansker åbner NHL-mestrenes målfest",
+        "url": "https://www.dr.dk/nyheder/seneste/dansker-aabner-nhl-mestrenes-maalfest",
+        "source": "DR",
+        "published": "2026-12-27T07:32:46Z",
+        "stocks": []
+      },
+      {
+        "title": "To dræbt i skyderi i Stockholm",
+        "url": "https://www.dr.dk/nyheder/seneste/draebt-i-skyderi-i-stockholm",
+        "source": "DR",
+        "published": "2026-12-27T07:26:31Z",
+        "stocks": []
+      },
+      {
+        "title": "Israelsk militær varsler evakueringer i Libanon",
+        "url": "https://www.dr.dk/nyheder/seneste/israelsk-militaer-varsler-evakueringer-i-libanon",
+        "source": "DR",
+        "published": "2026-12-27T07:06:07Z",
+        "stocks": []
+      },
       {
         "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
         "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105434#liveblog-embed",
@@ -422,62 +414,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/mand-er-kommet-alvorligt-til-skade-paa-skib-i-esbjerg-havn",
         "source": "DR",
         "published": "2026-12-26T17:59:53Z",
-        "stocks": []
-      },
-      {
-        "title": "Opfordring efter husbrand: Opbevar fyrværkeri forsvarligt",
-        "url": "https://www.dr.dk/nyheder/seneste/opfordring-efter-husbrand-opbevar-fyrvaerkeri-forsvarligt",
-        "source": "DR",
-        "published": "2026-12-26T16:58:37Z",
-        "stocks": []
-      },
-      {
-        "title": "20 meldes dræbt i ny kaotisk maduddeling i Nigeria",
-        "url": "https://www.dr.dk/nyheder/seneste/20-meldes-draebt-i-ny-kaotisk-maduddeling-i-nigeria",
-        "source": "DR",
-        "published": "2026-12-26T14:35:46Z",
-        "stocks": []
-      },
-      {
-        "title": "Mand i kritisk tilstand efter skyderi i tysk kurbad",
-        "url": "https://www.dr.dk/nyheder/seneste/mand-i-kritisk-tilstand-efter-skyderi-i-tysk-kurbad",
-        "source": "DR",
-        "published": "2026-12-26T12:54:50Z",
-        "stocks": []
-      },
-      {
-        "title": "Boko Haram har dræbt 56 soldater i Tchad",
-        "url": "https://www.dr.dk/nyheder/seneste/boko-haram-har-draebt-56-soldater-i-tchad",
-        "source": "DR",
-        "published": "2026-12-26T12:43:30Z",
-        "stocks": []
-      },
-      {
-        "title": "Over 7.000 er døde af ebola i DR Congo",
-        "url": "https://www.dr.dk/nyheder/seneste/over-7-000-er-doede-af-ebola-i-dr-congo",
-        "source": "DR",
-        "published": "2026-12-26T12:12:17Z",
-        "stocks": []
-      },
-      {
-        "title": "Udbrud af fugleinfluenza: Kvart million kyllinger skal aflives i Tyskland",
-        "url": "https://www.dr.dk/nyheder/seneste/udbrud-af-fugleinfluenza-kvart-million-kyllinger-skal-aflives-i-tyskland",
-        "source": "DR",
-        "published": "2026-12-25T20:31:53Z",
-        "stocks": []
-      },
-      {
-        "title": "Ny regering på Cypern går ind for genforening",
-        "url": "https://www.dr.dk/nyheder/seneste/ny-regering-paa-cypern-gaar-ind-genforening",
-        "source": "DR",
-        "published": "2026-12-25T19:52:59Z",
-        "stocks": []
-      },
-      {
-        "title": "Soloulykke på Sydfyn: Bil væltet om på taget",
-        "url": "https://www.dr.dk/nyheder/seneste/soloulykke-paa-sydfyn-bil-vaeltet-om-paa-taget",
-        "source": "DR",
-        "published": "2026-12-25T18:42:58Z",
         "stocks": []
       }
     ]
