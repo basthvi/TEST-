@@ -1,7 +1,29 @@
 {
-  "updated": "2026-12-27T20:37:31Z",
+  "updated": "2026-12-28T06:10:01Z",
   "categories": {
     "economy": [
+      {
+        "title": "Aktier i Asien: Bekymringer om chip-eksport til Kina tynger",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-asien-bekymringer-om-chip-eksport-til-kina-tynger",
+        "source": "Børsen",
+        "published": "2026-12-28T05:40:05Z",
+        "stocks": []
+      },
+      {
+        "title": "Singapore sigter selskab bag Nvidia-skandale for to lovovertrædelser",
+        "url": "https://borsen.dk/nyheder/udland/singapore-sigter-selskab-bag-nvidia-skandale-for-to-lovovertraedelser",
+        "source": "Børsen",
+        "published": "2026-12-28T05:24:40Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
       {
         "title": "Voksende statsgæld kan udløse markedsuro",
         "url": "https://borsen.dk/nyheder/proeconomist/voksende-statsgaeld-kan-udlose-markedsuro",
@@ -79,39 +101,16 @@
         "source": "Børsen",
         "published": "2026-12-26T16:04:01Z",
         "stocks": []
-      },
-      {
-        "title": "Medie: To fintechbanker fylder i britiske svindelklager",
-        "url": "https://borsen.dk/nyheder/finans/medie-to-fintechbanker-fylder-i-britiske-svindelklager",
-        "source": "Børsen",
-        "published": "2026-12-26T14:30:00Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Investeringsstrateg venter techoptur i 2027, men én risiko kan ramme hele markedet",
-        "url": "https://borsen.dk/nyheder/investor/investeringsstrateg-venter-techoptur-i-2027-men-en-risiko-kan-ramme-hele-markedet",
-        "source": "Børsen",
-        "published": "2026-12-26T14:00:00Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Selskabet nævnes i nyheden",
-            "kind": "direct"
-          }
-        ]
       }
     ],
     "leadership": [
+      {
+        "title": "Kemiprofessor står til storsejr i serbisk valg overskygget af eksplosion",
+        "url": "https://borsen.dk/nyheder/udland/kemiprofessor-star-til-storsejr-i-serbisk-valg-overskygget-af-eksplosion",
+        "source": "Børsen",
+        "published": "2026-12-27T20:41:08Z",
+        "stocks": []
+      },
       {
         "title": "Organisation byder sig til som mægler mellem USA og Cuba",
         "url": "https://borsen.dk/nyheder/udland/organisation-byder-sig-til-som-maegler-mellem-usa-og-cuba",
@@ -188,16 +187,24 @@
         "source": "Børsen",
         "published": "2026-12-26T16:04:01Z",
         "stocks": []
-      },
-      {
-        "title": "Krig og sanktioner ryster Iran – men regimet fortsætter som hidtil",
-        "url": "https://borsen.dk/nyheder/proeconomist/krig-og-sanktioner-ryster-iran-men-regimet-fortsaetter-som-hidtil",
-        "source": "Børsen",
-        "published": "2026-12-26T11:51:00Z",
-        "stocks": []
       }
     ],
     "technology": [
+      {
+        "title": "Trump vil lade lov om AI-chips træde i kraft uden underskrift",
+        "url": "https://borsen.dk/nyheder/udland/trump-vil-lade-lov-om-ai-chips-traede-i-kraft-uden-underskrift",
+        "source": "Børsen",
+        "published": "2026-12-28T05:12:58Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "Her er ordene, du skal kende i 2027",
         "url": "https://borsen.dk/nyheder/proeconomist/her-er-ordene-du-skal-kende-i-2027",
@@ -306,16 +313,59 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Eksplosioner lyder i Kyiv efter udløb af julevåbenhvile",
-        "url": "https://borsen.dk/nyheder/udland/eksplosioner-lyder-i-kyiv-efter-udlob-af-julevabenhvile",
-        "source": "Børsen",
-        "published": "2026-12-26T06:39:25Z",
-        "stocks": []
       }
     ],
     "society": [
+      {
+        "title": "Japan henretter mand bag massedrab på bosted",
+        "url": "https://www.dr.dk/nyheder/seneste/japan-henretter-mand-bag-massedrab-paa-bosted",
+        "source": "DR",
+        "published": "2026-12-28T05:28:18Z",
+        "stocks": []
+      },
+      {
+        "title": "Singapore sigter selskab bag Nvidia-skandale for to lovovertrædelser",
+        "url": "https://www.dr.dk/nyheder/seneste/singapore-sigter-selskab-bag-nvidia-skandale-lovovertraedelser",
+        "source": "DR",
+        "published": "2026-12-28T03:24:15Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "Selskabet nævnes i nyheden",
+            "kind": "direct"
+          }
+        ]
+      },
+      {
+        "title": "Thomas Frank føler sig bortdømt mod Arsenal: 'Tydeligt hånd på bolden'",
+        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110804#liveblog-embed",
+        "source": "DR",
+        "published": "2026-12-27T21:43:43Z",
+        "stocks": []
+      },
+      {
+        "title": "Thomas Franks Crystal Palace tager point mod Arsenal",
+        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13110698#liveblog-embed",
+        "source": "DR",
+        "published": "2026-12-27T21:03:23Z",
+        "stocks": []
+      },
+      {
+        "title": "Anmeldelser om ulovlig affyring af fyrværkeri tikker ind",
+        "url": "https://www.dr.dk/nyheder/seneste/anmeldelser-om-ulovlig-affyring-af-fyrvaerkeri-tikker-ind",
+        "source": "DR",
+        "published": "2026-12-27T20:58:09Z",
+        "stocks": []
+      },
+      {
+        "title": "Brand i elbil udvikler farlig røg",
+        "url": "https://www.dr.dk/nyheder/seneste/brand-i-elbil-udvikler-farlig-roeg",
+        "source": "DR",
+        "published": "2026-12-27T20:57:34Z",
+        "stocks": []
+      },
       {
         "title": "Russiske fly krænkede norsk luftrum to gange i år",
         "url": "https://www.dr.dk/nyheder/seneste/russiske-fly-kraenkede-norsk-luftrum-gange-i-aar",
@@ -356,48 +406,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/nyt-motionsfradrag-kraever-ekstra-ressourcer-i-skattestyrelsen",
         "source": "DR",
         "published": "2026-12-27T12:10:15Z",
-        "stocks": []
-      },
-      {
-        "title": "14.000 er blevet smittet med ebola i DR Congo - halvdelen er døde",
-        "url": "https://www.dr.dk/nyheder/seneste/14-000-er-blevet-smittet-med-ebola-i-dr-congo-halvdelen-er-doede",
-        "source": "DR",
-        "published": "2026-12-27T10:20:58Z",
-        "stocks": []
-      },
-      {
-        "title": "Mindst 21 dræbt i kaos ved koncert i Cameroun",
-        "url": "https://www.dr.dk/nyheder/seneste/mindst-ni-draebt-i-kaos-ved-koncert-i-cameroun",
-        "source": "DR",
-        "published": "2026-12-27T08:08:22Z",
-        "stocks": []
-      },
-      {
-        "title": "Dansker åbner NHL-mestrenes målfest",
-        "url": "https://www.dr.dk/nyheder/seneste/dansker-aabner-nhl-mestrenes-maalfest",
-        "source": "DR",
-        "published": "2026-12-27T07:32:46Z",
-        "stocks": []
-      },
-      {
-        "title": "To dræbt i skyderi i Stockholm",
-        "url": "https://www.dr.dk/nyheder/seneste/draebt-i-skyderi-i-stockholm",
-        "source": "DR",
-        "published": "2026-12-27T07:26:31Z",
-        "stocks": []
-      },
-      {
-        "title": "Israelsk militær varsler evakueringer i Libanon",
-        "url": "https://www.dr.dk/nyheder/seneste/israelsk-militaer-varsler-evakueringer-i-libanon",
-        "source": "DR",
-        "published": "2026-12-27T07:06:07Z",
-        "stocks": []
-      },
-      {
-        "title": "City-træner vil 'hvile' Donarumma efter gentagne fejl",
-        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13105434#liveblog-embed",
-        "source": "DR",
-        "published": "2026-12-26T22:33:14Z",
         "stocks": []
       }
     ]
