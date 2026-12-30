@@ -1,7 +1,36 @@
 {
-  "updated": "2026-12-29T22:11:37Z",
+  "updated": "2026-12-30T06:07:59Z",
   "categories": {
     "economy": [
+      {
+        "title": "Aktier i Asien: AI-bekymringer, Cuba og amerikansk rentereferat tynger",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-asien-ai-bekymringer-cuba-og-amerikansk-rentereferat-tynger",
+        "source": "Børsen",
+        "published": "2026-12-30T05:40:04Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          },
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Tidligere Clinton-rådgiver: Demokraterne risikerer at tabe historisk mulighed på gulvet",
+        "url": "https://borsen.dk/nyheder/udland/tidligere-clinton-radgiver-demokraterne-risikerer-at-tabe-historisk-mulighed-pa-gulvet",
+        "source": "Børsen",
+        "published": "2026-12-30T05:00:00Z",
+        "stocks": []
+      },
       {
         "title": "Aktieluk i USA: Renter og chipfald sendte aktier en smule ned",
         "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-renter-og-chipfald-sendte-aktier-en-smule-ned",
@@ -111,31 +140,24 @@
             "kind": "theme"
           }
         ]
-      },
+      }
+    ],
+    "leadership": [
       {
-        "title": "Aktieåbning i USA: Ferietyndt marked holder skansen trods Cuba-uro",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieabning-i-usa-ferietyndt-marked-holder-skansen-trods-cuba-uro",
+        "title": "Metas AI-chef beklager udtalelser om menneskers intelligens",
+        "url": "https://borsen.dk/nyheder/virksomheder/metas-ai-chef-beklager-udtalelser-om-menneskers-intelligens",
         "source": "Børsen",
-        "published": "2026-12-29T14:50:39Z",
+        "published": "2026-12-30T05:25:27Z",
         "stocks": [
           {
-            "company": "A.P. Møller–Mærsk",
-            "ticker": "MAERSK B",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Containerfragt og skibsfart",
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
             "kind": "theme"
           }
         ]
       },
-      {
-        "title": "Prischok, prepping eller Putin-angst: Danskerne betaler dyrt for hjemmebatterier",
-        "url": "https://borsen.dk/nyheder/virksomheder/prischok-prepping-eller-putin-angst-danskerne-betaler-dyrt-for-hjemmebatterier",
-        "source": "Børsen",
-        "published": "2026-12-29T14:02:13Z",
-        "stocks": []
-      }
-    ],
-    "leadership": [
       {
         "title": "Hun er spået til at ramme toppen: Finansdirektør udpeger de største ledelsesemner i 2027",
         "url": "https://borsen.dk/nyheder/ledelse/hun-er-spaet-til-at-ramme-toppen-finansdirektor-udpeger-de-storste-ledelsesemner-i-2027",
@@ -228,12 +250,36 @@
         "source": "Version2",
         "published": "2026-12-11T11:22:17Z",
         "stocks": []
+      }
+    ],
+    "technology": [
+      {
+        "title": "Aktier i Asien: AI-bekymringer, Cuba og amerikansk rentereferat tynger",
+        "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-asien-ai-bekymringer-cuba-og-amerikansk-rentereferat-tynger",
+        "source": "Børsen",
+        "published": "2026-12-30T05:40:04Z",
+        "stocks": [
+          {
+            "company": "Danske Bank",
+            "ticker": "DANSKE",
+            "exchange": "Nasdaq Copenhagen",
+            "reason": "Banker, renter og kredit",
+            "kind": "theme"
+          },
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
       },
       {
-        "title": "Kommuner bruger flere penge på AI, end de sparer",
-        "url": "https://www.version2.dk/artikel/kommuner-bruger-flere-penge-paa-ai-end-de-sparer",
-        "source": "Version2",
-        "published": "2026-12-10T04:02:00Z",
+        "title": "Metas AI-chef beklager udtalelser om menneskers intelligens",
+        "url": "https://borsen.dk/nyheder/virksomheder/metas-ai-chef-beklager-udtalelser-om-menneskers-intelligens",
+        "source": "Børsen",
+        "published": "2026-12-30T05:25:27Z",
         "stocks": [
           {
             "company": "NVIDIA",
@@ -243,9 +289,14 @@
             "kind": "theme"
           }
         ]
-      }
-    ],
-    "technology": [
+      },
+      {
+        "title": "Synspunkt: Hvad cyberpakken mangler: Danmarks cybersikkerhed stopper ikke ved statens ressortgrænser",
+        "url": "https://www.version2.dk/holdning/hvad-cyberpakken-mangler-danmarks-cybersikkerhed-stopper-ikke-ved-statens-ressortgraenser",
+        "source": "Version2",
+        "published": "2026-12-30T05:00:00Z",
+        "stocks": []
+      },
       {
         "title": "Techgiganter skal lukke græske børns konti på sociale medier fra nytår",
         "url": "https://borsen.dk/nyheder/udland/techgiganter-skal-lukke-graeske-borns-konti-pa-sociale-medier-fra-nytar",
@@ -355,30 +406,16 @@
         "source": "Børsen",
         "published": "2026-12-29T07:30:19Z",
         "stocks": []
-      },
-      {
-        "title": "Aktier i Asien: Amerikansk angreb på Cuba preller af på investorerne",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-asien-amerikansk-angreb-pa-cuba-preller-af-pa-investorerne",
-        "source": "Børsen",
-        "published": "2026-12-29T05:43:03Z",
-        "stocks": []
-      },
-      {
-        "title": "Dansk kvinde delte »sortliste« med 42 mænd og fik et femårigt polititilhold: I dag er hun ambassadør for center mod vold",
-        "url": "https://www.version2.dk/artikel/dansk-kvinde-delte-sortliste-med-42-maend-og-fik-et-femaarigt-polititilhold-i-dag-er-hun-ambassadoer",
-        "source": "Version2",
-        "published": "2026-12-29T04:00:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Blogindlæg: PHloggens 2027 Quiz",
-        "url": "https://www.version2.dk/holdning/phloggens-2027-quiz",
-        "source": "Version2",
-        "published": "2026-12-27T09:10:00Z",
-        "stocks": []
       }
     ],
     "society": [
+      {
+        "title": "Astronauter færdige med reparation på rumstation",
+        "url": "https://www.dr.dk/nyheder/seneste/astronauter-faerdige-med-reparation-paa-rumstation",
+        "source": "DR",
+        "published": "2026-12-30T06:06:29Z",
+        "stocks": []
+      },
       {
         "title": "Apoteker og Matas stopper salg af øjendråber med PFAS-stof",
         "url": "https://www.dr.dk/nyheder/seneste/apoteker-og-matas-stopper-salg-af-oejendraaber-med-pfas-stof",
@@ -454,13 +491,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/mand-er-floejet-til-hospital-efter-knivstikkeri-i-park-i-skive",
         "source": "DR",
         "published": "2026-12-29T00:46:04Z",
-        "stocks": []
-      },
-      {
-        "title": "'Svinevalg' kom bag på Mette Frederiksen",
-        "url": "https://www.dr.dk/nyheder/seneste/svinevalg-kom-bag-paa-mette-frederiksen",
-        "source": "DR",
-        "published": "2026-12-28T20:15:58Z",
         "stocks": []
       }
     ]
