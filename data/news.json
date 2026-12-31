@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:01:34Z",
+  "updated": "2026-12-31T06:06:52Z",
   "categories": {
     "economy": [
       {
@@ -254,6 +254,20 @@
     ],
     "technology": [
       {
+        "title": "Blogindlæg: Det er (mere) kompliceret",
+        "url": "https://www.version2.dk/holdning/det-er-mere-kompliceret",
+        "source": "Version2",
+        "published": "2026-12-31T00:21:14Z",
+        "stocks": []
+      },
+      {
+        "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
+        "url": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
+        "source": "DR",
+        "published": "2026-12-30T22:56:14Z",
+        "stocks": []
+      },
+      {
         "title": "Aktieluk i USA: Rentefrygt sendte aktier ned – Micron fortsatte nedtur",
         "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-rentefrygt-sendte-aktier-ned-micron-fortsatte-nedtur",
         "source": "Børsen",
@@ -392,23 +406,51 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Synspunkt: Hvad cyberpakken mangler: Danmarks cybersikkerhed stopper ikke ved statens ressortgrænser",
-        "url": "https://www.version2.dk/holdning/hvad-cyberpakken-mangler-danmarks-cybersikkerhed-stopper-ikke-ved-statens-ressortgraenser",
-        "source": "Version2",
-        "published": "2026-12-30T05:00:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Techgiganter skal lukke græske børns konti på sociale medier fra nytår",
-        "url": "https://borsen.dk/nyheder/udland/techgiganter-skal-lukke-graeske-borns-konti-pa-sociale-medier-fra-nytar",
-        "source": "Børsen",
-        "published": "2026-12-29T20:00:26Z",
-        "stocks": []
       }
     ],
     "society": [
+      {
+        "title": "Mindst 23 er dræbt i busulykke i Tyrkiet",
+        "url": "https://www.dr.dk/nyheder/seneste/mindst-23-er-draebt-i-busulykke-i-tyrkiet",
+        "source": "DR",
+        "published": "2026-12-31T06:00:39Z",
+        "stocks": []
+      },
+      {
+        "title": "Politiet kommer med opfordring: Det er IKKE fyrværkeri",
+        "url": "https://www.dr.dk/nyheder/seneste/politiet-kommer-med-opfordring-det-er-ikke-fyrvaerkeri",
+        "source": "DR",
+        "published": "2026-12-31T05:17:46Z",
+        "stocks": []
+      },
+      {
+        "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
+        "url": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
+        "source": "DR",
+        "published": "2026-12-31T03:17:56Z",
+        "stocks": []
+      },
+      {
+        "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
+        "url": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
+        "source": "DR",
+        "published": "2026-12-31T00:56:59Z",
+        "stocks": []
+      },
+      {
+        "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
+        "url": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
+        "source": "DR",
+        "published": "2026-12-30T22:56:14Z",
+        "stocks": []
+      },
+      {
+        "title": "Rødt kort kickstarter Liverpool-comeback, der ender i stor sejr",
+        "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13130018#liveblog-embed",
+        "source": "DR",
+        "published": "2026-12-30T22:18:12Z",
+        "stocks": []
+      },
       {
         "title": "Crystal Palace skuffer på hjemmebane",
         "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790#liveblog-embed",
@@ -449,48 +491,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/houthi-ministerium-melder-om-12-draebte-i-saudisk-angreb",
         "source": "DR",
         "published": "2026-12-30T15:40:25Z",
-        "stocks": []
-      },
-      {
-        "title": "Mand idømt retspsykiatrisk behandling for trusler ved svensk kongeslot",
-        "url": "https://www.dr.dk/nyheder/seneste/mand-idoemt-retspsykiatrisk-behandling-trusler-ved-svensk-kongeslot",
-        "source": "DR",
-        "published": "2026-12-30T14:53:40Z",
-        "stocks": []
-      },
-      {
-        "title": "Lavalamper tilbagekaldes",
-        "url": "https://www.dr.dk/nyheder/seneste/lavalamper-tilbagekaldes",
-        "source": "DR",
-        "published": "2026-12-30T13:42:41Z",
-        "stocks": []
-      },
-      {
-        "title": "Emiraterne stiller pilot for retten i sag om flykapring",
-        "url": "https://www.dr.dk/nyheder/seneste/emiraterne-stiller-pilot-retten-i-sag-om-flykapring",
-        "source": "DR",
-        "published": "2026-12-30T10:40:19Z",
-        "stocks": []
-      },
-      {
-        "title": "Luksusbutikker er lukket i Københavns Lufthavn",
-        "url": "https://www.dr.dk/nyheder/seneste/luksusbutikker-er-lukket-i-koebenhavns-lufthavn",
-        "source": "DR",
-        "published": "2026-12-30T07:53:15Z",
-        "stocks": []
-      },
-      {
-        "title": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
-        "url": "https://www.dr.dk/nyheder/seneste/medarbejder-sat-til-vogte-over-koebenhavns-zoo-nytaarsaften",
-        "source": "DR",
-        "published": "2026-12-30T06:50:06Z",
-        "stocks": []
-      },
-      {
-        "title": "Astronauter færdige med reparation på rumstation",
-        "url": "https://www.dr.dk/nyheder/seneste/astronauter-faerdige-med-reparation-paa-rumstation",
-        "source": "DR",
-        "published": "2026-12-30T06:06:29Z",
         "stocks": []
       }
     ]
