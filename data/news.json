@@ -1,7 +1,28 @@
 {
-  "updated": "2026-12-31T06:06:52Z",
+  "updated": "2026-12-31T16:19:50Z",
   "categories": {
     "economy": [
+      {
+        "title": "Hvem sagde hvad i dansk politik i 2026?",
+        "url": "https://borsen.dk/nyheder/quiz/hvem-sagde-hvad-i-dansk-politik-i-2026",
+        "source": "Børsen",
+        "published": "2026-12-31T10:58:34Z",
+        "stocks": []
+      },
+      {
+        "title": "Rigmænd, rivegilde og ranglister: Her er årets mest læste finanshistorier",
+        "url": "https://borsen.dk/nyheder/finans/rigmaend-rivegilde-og-ranglister-her-er-arets-mest-laeste-finanshistorier",
+        "source": "Børsen",
+        "published": "2026-12-31T09:06:44Z",
+        "stocks": []
+      },
+      {
+        "title": "Her er årets vindere: Fem C25-aktier har givet afkast over 50 pct.",
+        "url": "https://borsen.dk/nyheder/investor/her-er-arets-vindere-fem-c25-aktier-har-givet-afkast-over-50-pct",
+        "source": "Børsen",
+        "published": "2026-12-31T06:00:51Z",
+        "stocks": []
+      },
       {
         "title": "Aktieluk i USA: Rentefrygt sendte aktier ned – Micron fortsatte nedtur",
         "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-rentefrygt-sendte-aktier-ned-micron-fortsatte-nedtur",
@@ -119,30 +140,16 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Banedanmarks russiske it-affære arbejdede for Putins missilchef",
-        "url": "https://www.version2.dk/artikel/banedanmarks-russiske-it-affaere-arbejdede-putins-missilchef-0",
-        "source": "Version2",
-        "published": "2026-12-30T13:00:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Næsten hver femte dansker ser behov for et mere Rusland-neutralt parti",
-        "url": "https://borsen.dk/nyheder/politik/naesten-hver-femte-dansker-ser-behov-for-et-mere-rusland-neutralt-parti",
-        "source": "Børsen",
-        "published": "2026-12-30T12:53:25Z",
-        "stocks": []
-      },
-      {
-        "title": "Huscompagniet får ny storaktionær",
-        "url": "https://borsen.dk/nyheder/investor/huscompagniet-far-ny-storaktionaer",
-        "source": "Børsen",
-        "published": "2026-12-30T12:04:09Z",
-        "stocks": []
       }
     ],
     "leadership": [
+      {
+        "title": "Mens trusselsbilledet forværres: Midtjyder vil bygge beskyttelsesrum til private",
+        "url": "https://borsen.dk/nyheder/virksomheder/mens-trusselsbilledet-forvaerres-midtjyder-vil-bygge-beskyttelsesrum-til-private",
+        "source": "Børsen",
+        "published": "2026-12-31T10:00:37Z",
+        "stocks": []
+      },
       {
         "title": "Investeringsstrateg ser amerikansk renteløft allerede i januar",
         "url": "https://borsen.dk/nyheder/okonomi/investeringsstrateg-ser-amerikansk-renteloft-allerede-i-januar",
@@ -216,28 +223,6 @@
         "stocks": []
       },
       {
-        "title": "Medarbejder sat til at vogte over Københavns Zoo nytårsaften",
-        "url": "https://www.dr.dk/nyheder/seneste/medarbejder-sat-til-vogte-over-koebenhavns-zoo-nytaarsaften",
-        "source": "DR",
-        "published": "2026-12-30T06:50:06Z",
-        "stocks": []
-      },
-      {
-        "title": "Metas AI-chef beklager udtalelser om menneskers intelligens",
-        "url": "https://borsen.dk/nyheder/virksomheder/metas-ai-chef-beklager-udtalelser-om-menneskers-intelligens",
-        "source": "Børsen",
-        "published": "2026-12-30T05:25:27Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
         "title": "Dansk kvinde delte »sortliste« med 42 mænd og fik et femårigt polititilhold: I dag er hun ambassadør for center mod vold",
         "url": "https://www.version2.dk/artikel/dansk-kvinde-delte-sortliste-med-42-maend-og-fik-et-femaarigt-polititilhold-i-dag-er-hun-ambassadoer",
         "source": "Version2",
@@ -250,9 +235,30 @@
         "source": "Version2",
         "published": "2026-12-27T09:10:00Z",
         "stocks": []
+      },
+      {
+        "title": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
+        "url": "https://www.version2.dk/artikel/kraenkerbrillen-til-debat-i-sverige-skal-de-forbydes-i-den-offentlige-sektor",
+        "source": "Version2",
+        "published": "2026-12-18T09:07:32Z",
+        "stocks": []
       }
     ],
     "technology": [
+      {
+        "title": "10 emner, du skal holde øje med i 2027",
+        "url": "https://borsen.dk/nyheder/proeconomist/10-emner-du-skal-holde-oje-med-i-2027",
+        "source": "Børsen",
+        "published": "2026-12-31T14:30:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Fra månemissioner til datacentre i rummet: Det skal der ske i 2027",
+        "url": "https://borsen.dk/nyheder/proeconomist/fra-manemissioner-til-datacentre-i-rummet-det-skal-der-ske-i-2027",
+        "source": "Børsen",
+        "published": "2026-12-31T12:12:55Z",
+        "stocks": []
+      },
       {
         "title": "Blogindlæg: Det er (mere) kompliceret",
         "url": "https://www.version2.dk/holdning/det-er-mere-kompliceret",
@@ -369,46 +375,44 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Aktier i Asien: AI-bekymringer, Cuba og amerikansk rentereferat tynger",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktier-i-asien-ai-bekymringer-cuba-og-amerikansk-rentereferat-tynger",
-        "source": "Børsen",
-        "published": "2026-12-30T05:40:04Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          },
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Metas AI-chef beklager udtalelser om menneskers intelligens",
-        "url": "https://borsen.dk/nyheder/virksomheder/metas-ai-chef-beklager-udtalelser-om-menneskers-intelligens",
-        "source": "Børsen",
-        "published": "2026-12-30T05:25:27Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
       }
     ],
     "society": [
+      {
+        "title": "Mindst 65 menes at være døde efter lavine i indisk landsby",
+        "url": "https://www.dr.dk/nyheder/seneste/mindst-65-menes-vaere-doede-efter-lavine-i-indisk-landsby",
+        "source": "DR",
+        "published": "2026-12-31T16:09:56Z",
+        "stocks": []
+      },
+      {
+        "title": "USA forbyder salg af kinesiske biler",
+        "url": "https://www.dr.dk/nyheder/seneste/usa-forbyder-salg-af-kinesiske-biler",
+        "source": "DR",
+        "published": "2026-12-31T13:52:58Z",
+        "stocks": []
+      },
+      {
+        "title": "Guccis moderselskab smed 157.000 luksustasker og sko ud på ét år",
+        "url": "https://www.dr.dk/nyheder/seneste/guccis-moderselskab-smed-157-000-luksustasker-og-sko-ud-paa-et-aar",
+        "source": "DR",
+        "published": "2026-12-31T13:31:27Z",
+        "stocks": []
+      },
+      {
+        "title": "870 krysantemumbomber beslaglagt",
+        "url": "https://www.dr.dk/nyheder/seneste/870-krysantemumbomber-beslaglagt",
+        "source": "DR",
+        "published": "2026-12-31T11:14:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Omfattende brand: Flere biler udbrændt",
+        "url": "https://www.dr.dk/nyheder/seneste/omfattende-bilbrand-flere-biler-udbraendt",
+        "source": "DR",
+        "published": "2026-12-31T09:18:27Z",
+        "stocks": []
+      },
       {
         "title": "Mindst 23 er dræbt i busulykke i Tyrkiet",
         "url": "https://www.dr.dk/nyheder/seneste/mindst-23-er-draebt-i-busulykke-i-tyrkiet",
@@ -456,41 +460,6 @@
         "url": "https://www.dr.dk/sporten/fodbold/seneste-og-vigtigste-nyt-om-fodbold?focusId=13129790#liveblog-embed",
         "source": "DR",
         "published": "2026-12-30T21:35:48Z",
-        "stocks": []
-      },
-      {
-        "title": "Mindst 4.400 migranter er døde eller forsvundet til søs i år",
-        "url": "https://www.dr.dk/nyheder/seneste/mindst-4-400-migranter-er-doede-eller-forsvundet-til-soes-i-aar",
-        "source": "DR",
-        "published": "2026-12-30T19:34:39Z",
-        "stocks": []
-      },
-      {
-        "title": "Nu kører der igen tog mellem Varde og Nr. Nebel",
-        "url": "https://www.dr.dk/nyheder/seneste/faerdselsuheld-forstyrrer-togtrafikken-mellem-varde-og-nr-nebel",
-        "source": "DR",
-        "published": "2026-12-30T18:12:12Z",
-        "stocks": []
-      },
-      {
-        "title": "Magnus Carlsen vinder VM i lynskak for tiende gang",
-        "url": "https://www.dr.dk/sporten/seneste-sport/magnus-carlsen-vinder-vm-i-lynskak-tiende-gang",
-        "source": "DR",
-        "published": "2026-12-30T17:52:41Z",
-        "stocks": []
-      },
-      {
-        "title": "Større mængde ulovligt fyrværkeri beslaglagt i Tønder",
-        "url": "https://www.dr.dk/nyheder/seneste/stoerre-maengde-ulovligt-fyrvaerkeri-beslaglagt-i-toender",
-        "source": "DR",
-        "published": "2026-12-30T16:45:08Z",
-        "stocks": []
-      },
-      {
-        "title": "Houthi-ministerium melder om 12 dræbte i saudisk angreb",
-        "url": "https://www.dr.dk/nyheder/seneste/houthi-ministerium-melder-om-12-draebte-i-saudisk-angreb",
-        "source": "DR",
-        "published": "2026-12-30T15:40:25Z",
         "stocks": []
       }
     ]
