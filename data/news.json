@@ -1,7 +1,21 @@
 {
-  "updated": "2027-01-01T01:22:12Z",
+  "updated": "2027-01-01T12:42:23Z",
   "categories": {
     "economy": [
+      {
+        "title": "Kina varsler modsvar på amerikansk forbud mod kinesiske biler",
+        "url": "https://borsen.dk/nyheder/udland/kina-varsler-modsvar-pa-amerikansk-forbud-mod-kinesiske-biler",
+        "source": "Børsen",
+        "published": "2027-01-01T12:02:21Z",
+        "stocks": []
+      },
+      {
+        "title": "Her er årets værste C25-aktier: Én er næsten halveret",
+        "url": "https://borsen.dk/nyheder/investor/her-er-arets-vaerste-c25-aktier-en-er-naesten-halveret",
+        "source": "Børsen",
+        "published": "2027-01-01T07:00:00Z",
+        "stocks": []
+      },
       {
         "title": "Hvem sagde hvad i dansk politik i 2026?",
         "url": "https://borsen.dk/nyheder/quiz/hvem-sagde-hvad-i-dansk-politik-i-2026",
@@ -118,19 +132,14 @@
         "source": "Børsen",
         "published": "2026-12-30T16:10:03Z",
         "stocks": []
-      },
+      }
+    ],
+    "leadership": [
       {
-        "title": "Aktieåbning i USA: Cybersikkerhedsaktier fortsætter i vejret i fladt marked",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieabning-i-usa-cybersikkerhedsaktier-fortsaetter-i-vejret-i-fladt-marked",
+        "title": "AI buldrer frem, og Trump mister magt: Verden går et uroligt år i møde",
+        "url": "https://borsen.dk/nyheder/proeconomist/ai-buldrer-frem-og-trump-mister-magt-verden-gar-et-uroligt-ar-i-mode",
         "source": "Børsen",
-        "published": "2026-12-30T15:03:01Z",
-        "stocks": []
-      },
-      {
-        "title": "Slutspurt redder afkastet for forsikringskæmper i 2026",
-        "url": "https://borsen.dk/nyheder/finans/slutspurt-redder-afkastet-for-forsikringskaemper-i-2026",
-        "source": "Børsen",
-        "published": "2026-12-30T14:02:13Z",
+        "published": "2027-01-01T11:06:14Z",
         "stocks": [
           {
             "company": "NVIDIA",
@@ -140,9 +149,14 @@
             "kind": "theme"
           }
         ]
-      }
-    ],
-    "leadership": [
+      },
+      {
+        "title": "Trump udpeger ny fungerende FN-ambassadør",
+        "url": "https://borsen.dk/nyheder/udland/trump-udpeger-ny-fungerende-fn-ambassador",
+        "source": "Børsen",
+        "published": "2027-01-01T10:19:55Z",
+        "stocks": []
+      },
       {
         "title": "Trump udpeger miljøchef til fungerende FN-ambassadør",
         "url": "https://www.dr.dk/nyheder/seneste/trump-udpeger-miljoechef-til-fungerende-fn-ambassadoer",
@@ -209,27 +223,6 @@
         "stocks": []
       },
       {
-        "title": "Hun byttede cheftitlen ud med en årelang drøm: “Jeg var helt klar til at komme ud”",
-        "url": "https://borsen.dk/nyheder/samfund/hun-byttede-cheftitlen-ud-med-en-arelang-drom-jeg-var-helt-klar-til-at-komme-ud",
-        "source": "Børsen",
-        "published": "2026-12-30T09:00:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Lydfil afslører topchef: Kalder kunder “galninge”",
-        "url": "https://borsen.dk/nyheder/virksomheder/lydfil-afslorer-topchef-kalder-kunder-galninge",
-        "source": "Børsen",
-        "published": "2026-12-30T08:28:51Z",
-        "stocks": []
-      },
-      {
-        "title": "Kina advarer Mongoliet efter udnævnelse af 11-årig buddhistisk leder",
-        "url": "https://borsen.dk/nyheder/udland/kina-advarer-mongoliet-efter-udnaevnelse-af-11-arig-buddhistisk-leder",
-        "source": "Børsen",
-        "published": "2026-12-30T07:57:05Z",
-        "stocks": []
-      },
-      {
         "title": "Dansk kvinde delte »sortliste« med 42 mænd og fik et femårigt polititilhold: I dag er hun ambassadør for center mod vold",
         "url": "https://www.version2.dk/artikel/dansk-kvinde-delte-sortliste-med-42-maend-og-fik-et-femaarigt-polititilhold-i-dag-er-hun-ambassadoer",
         "source": "Version2",
@@ -242,9 +235,46 @@
         "source": "Version2",
         "published": "2026-12-27T09:10:00Z",
         "stocks": []
+      },
+      {
+        "title": "»Krænkerbrillen« til debat i Sverige: Skal de forbydes i den offentlige sektor?",
+        "url": "https://www.version2.dk/artikel/kraenkerbrillen-til-debat-i-sverige-skal-de-forbydes-i-den-offentlige-sektor",
+        "source": "Version2",
+        "published": "2026-12-18T09:07:32Z",
+        "stocks": []
       }
     ],
     "technology": [
+      {
+        "title": "AI buldrer frem, og Trump mister magt: Verden går et uroligt år i møde",
+        "url": "https://borsen.dk/nyheder/proeconomist/ai-buldrer-frem-og-trump-mister-magt-verden-gar-et-uroligt-ar-i-mode",
+        "source": "Børsen",
+        "published": "2027-01-01T11:06:14Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "“AI ændrer, hvilke idéer det kan betale sig at forfølge”",
+        "url": "https://borsen.dk/nyheder/opinion/ai-aendrer-hvilke-ideer-det-kan-betale-sig-at-forfolge",
+        "source": "Børsen",
+        "published": "2027-01-01T08:55:23Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
       {
         "title": "10 emner, du skal holde øje med i 2027",
         "url": "https://borsen.dk/nyheder/proeconomist/10-emner-du-skal-holde-oje-med-i-2027",
@@ -353,31 +383,23 @@
             "kind": "theme"
           }
         ]
-      },
-      {
-        "title": "Banedanmarks russiske it-affære arbejdede for Putins missilchef",
-        "url": "https://www.version2.dk/artikel/banedanmarks-russiske-it-affaere-arbejdede-putins-missilchef-0",
-        "source": "Version2",
-        "published": "2026-12-30T13:00:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Stor investeringsbank sælger kryptoforretning",
-        "url": "https://borsen.dk/nyheder/finans/stor-investeringsbank-saelger-kryptoforretning",
-        "source": "Børsen",
-        "published": "2026-12-30T09:08:29Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
       }
     ],
     "society": [
+      {
+        "title": "Uheld spærrer strækning på motorvej mod Esbjerg - pas på, det er glat",
+        "url": "https://www.dr.dk/nyheder/seneste/uheld-spaerrer-straekning-paa-motorvej-mod-esbjerg",
+        "source": "DR",
+        "published": "2027-01-01T11:43:48Z",
+        "stocks": []
+      },
+      {
+        "title": "Ung pige i kritisk tilstand efter påkørsel i nat",
+        "url": "https://www.dr.dk/nyheder/seneste/ung-pige-i-kritisk-tilstand-efter-paakoersel-i-nat",
+        "source": "DR",
+        "published": "2027-01-01T07:53:00Z",
+        "stocks": []
+      },
       {
         "title": "Trump udpeger miljøchef til fungerende FN-ambassadør",
         "url": "https://www.dr.dk/nyheder/seneste/trump-udpeger-miljoechef-til-fungerende-fn-ambassadoer",
@@ -446,20 +468,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/politiet-kommer-med-opfordring-det-er-ikke-fyrvaerkeri",
         "source": "DR",
         "published": "2026-12-31T05:17:46Z",
-        "stocks": []
-      },
-      {
-        "title": "Putin og Xi ønsker hinanden godt nytår og vil styrke forholdet i 2027",
-        "url": "https://www.dr.dk/nyheder/seneste/putin-og-xi-oensker-hinanden-godt-nytaar-og-vil-styrke-forholdet-i-2027",
-        "source": "DR",
-        "published": "2026-12-31T03:17:56Z",
-        "stocks": []
-      },
-      {
-        "title": "Mindst 37 døde under ekstrem hedebølge med op til 55 grader i Argentina",
-        "url": "https://www.dr.dk/nyheder/seneste/mindst-37-doede-under-ekstrem-hedeboelge-med-op-til-55-grader-i-argentina",
-        "source": "DR",
-        "published": "2026-12-31T00:56:59Z",
         "stocks": []
       }
     ]
