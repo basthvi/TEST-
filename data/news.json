@@ -1,7 +1,65 @@
 {
-  "updated": "2027-01-02T05:57:31Z",
+  "updated": "2027-01-02T15:17:03Z",
   "categories": {
     "economy": [
+      {
+        "title": "Dagens prisoverblik: Tjek prisen på el, gas og brændstof",
+        "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-tjek-prisen-pa-el-gas-og-braendstof",
+        "source": "Børsen",
+        "published": "2027-01-02T12:16:14Z",
+        "stocks": []
+      },
+      {
+        "title": "3000 boligejere kan være blevet opkrævet for meget i boligskat",
+        "url": "https://borsen.dk/nyheder/okonomi/3000-boligejere-kan-vaere-blevet-opkraevet-for-meget-i-boligskat",
+        "source": "Børsen",
+        "published": "2027-01-02T11:38:38Z",
+        "stocks": []
+      },
+      {
+        "title": "Porteføljeforvalter har slået aktiemarkedet: Her er to aktier, hun tror på i 2027",
+        "url": "https://borsen.dk/nyheder/investor/portefoljeforvalter-har-slaet-aktiemarkedet-her-er-to-aktier-hun-tror-pa-i-2027",
+        "source": "Børsen",
+        "published": "2027-01-02T11:00:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "AI skaber en mærkelig ny virkelighed",
+        "url": "https://borsen.dk/nyheder/proeconomist/ai-skaber-en-maerkelig-ny-virkelighed",
+        "source": "Børsen",
+        "published": "2027-01-02T10:02:33Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Falske jobsamtaler med nordkoreanske hackere hærger virksomheder: Sådan gik min jobsamtale med Lazarus-gruppen",
+        "url": "https://www.version2.dk/artikel/falske-jobsamtaler-med-nordkoreanske-hackere-haerger-virksomheder-saadan-gik-min-jobsamtale-med-0",
+        "source": "Version2",
+        "published": "2027-01-02T07:00:00Z",
+        "stocks": []
+      },
+      {
+        "title": "Erfaren strateg spår kurshop: Prisen på danske aktier lokker",
+        "url": "https://borsen.dk/nyheder/investor/erfaren-strateg-spar-kurshop-prisen-pa-danske-aktier-lokker",
+        "source": "Børsen",
+        "published": "2027-01-02T06:00:00Z",
+        "stocks": []
+      },
       {
         "title": "Mette Frederiksen varsler regulering af kunstig intelligens",
         "url": "https://borsen.dk/nyheder/politik/4113507-mette-frederiksen-varsler-regulering-af-kunstig-intelligens",
@@ -32,13 +90,6 @@
         "stocks": []
       },
       {
-        "title": "Dagens prisoverblik: Følg elprisen time for time",
-        "url": "https://borsen.dk/nyheder/generelt/dagens-prisoverblik-folg-elprisen-time-for-time",
-        "source": "Børsen",
-        "published": "2027-01-01T13:22:14Z",
-        "stocks": []
-      },
-      {
         "title": "“Europa skal lære af den benhårde konkurrence i Kina”",
         "url": "https://borsen.dk/nyheder/opinion/europa-skal-laere-af-den-benharde-konkurrence-i-kina",
         "source": "Børsen",
@@ -58,67 +109,30 @@
         "source": "Børsen",
         "published": "2027-01-01T07:00:00Z",
         "stocks": []
-      },
-      {
-        "title": "Hvem sagde hvad i dansk politik i 2026?",
-        "url": "https://borsen.dk/nyheder/quiz/hvem-sagde-hvad-i-dansk-politik-i-2026",
-        "source": "Børsen",
-        "published": "2026-12-31T10:58:34Z",
-        "stocks": []
-      },
-      {
-        "title": "Rigmænd, rivegilde og ranglister: Her er årets mest læste finanshistorier",
-        "url": "https://borsen.dk/nyheder/finans/rigmaend-rivegilde-og-ranglister-her-er-arets-mest-laeste-finanshistorier",
-        "source": "Børsen",
-        "published": "2026-12-31T09:06:44Z",
-        "stocks": []
-      },
-      {
-        "title": "Her er årets vindere: Fem C25-aktier har givet afkast over 50 pct.",
-        "url": "https://borsen.dk/nyheder/investor/her-er-arets-vindere-fem-c25-aktier-har-givet-afkast-over-50-pct",
-        "source": "Børsen",
-        "published": "2026-12-31T06:00:51Z",
-        "stocks": []
-      },
-      {
-        "title": "Aktieluk i USA: Rentefrygt sendte aktier ned – Micron fortsatte nedtur",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-rentefrygt-sendte-aktier-ned-micron-fortsatte-nedtur",
-        "source": "Børsen",
-        "published": "2026-12-30T21:09:03Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          },
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Investeringsstrateg ser amerikansk renteløft allerede i januar",
-        "url": "https://borsen.dk/nyheder/okonomi/investeringsstrateg-ser-amerikansk-renteloft-allerede-i-januar",
-        "source": "Børsen",
-        "published": "2026-12-30T20:02:50Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
       }
     ],
     "leadership": [
+      {
+        "title": "Da Rusland lukkede sit luftrum, fandt Finnair en ny vej",
+        "url": "https://borsen.dk/nyheder/virksomheder/da-rusland-lukkede-sit-luftrum-fandt-finnair-en-ny-vej",
+        "source": "Børsen",
+        "published": "2027-01-02T08:21:28Z",
+        "stocks": []
+      },
+      {
+        "title": "Langt de fleste nye personbiler kørte på el i 2026",
+        "url": "https://borsen.dk/nyheder/okonomi/langt-de-fleste-nye-personbiler-korte-pa-el-i-2026",
+        "source": "Børsen",
+        "published": "2027-01-02T07:30:58Z",
+        "stocks": []
+      },
+      {
+        "title": "Trump: Vi har forsøgt at angribe Irans øverste leder",
+        "url": "https://borsen.dk/nyheder/udland/trump-vi-har-forsogt-at-angribe-irans-overste-leder",
+        "source": "Børsen",
+        "published": "2027-01-02T06:47:32Z",
+        "stocks": []
+      },
       {
         "title": "AI kan ændre verdens magtbalance – og øge risikoen for krig",
         "url": "https://borsen.dk/nyheder/proeconomist/ai-kan-aendre-verdens-magtbalance-og-oge-risikoen-for-krig",
@@ -178,43 +192,6 @@
         "stocks": []
       },
       {
-        "title": "Investeringsstrateg ser amerikansk renteløft allerede i januar",
-        "url": "https://borsen.dk/nyheder/okonomi/investeringsstrateg-ser-amerikansk-renteloft-allerede-i-januar",
-        "source": "Børsen",
-        "published": "2026-12-30T20:02:50Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Flere amerikanske centralbankchefer åbne for dobbelte renteløft",
-        "url": "https://borsen.dk/nyheder/okonomi/flere-amerikanske-centralbankchefer-abne-for-dobbelte-renteloft",
-        "source": "Børsen",
-        "published": "2026-12-30T19:22:10Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Direktør i Gucci-koncern beklager sammenligning af kunder med køer",
-        "url": "https://borsen.dk/nyheder/virksomheder/direktor-i-gucci-koncern-beklager-sammenligning-af-kunder-med-koer",
-        "source": "Børsen",
-        "published": "2026-12-30T17:34:03Z",
-        "stocks": []
-      },
-      {
         "title": "Banedanmarks russiske it-affære arbejdede for Putins missilchef",
         "url": "https://www.version2.dk/artikel/banedanmarks-russiske-it-affaere-arbejdede-putins-missilchef-0",
         "source": "Version2",
@@ -237,6 +214,50 @@
       }
     ],
     "technology": [
+      {
+        "title": "Porteføljeforvalter har slået aktiemarkedet: Her er to aktier, hun tror på i 2027",
+        "url": "https://borsen.dk/nyheder/investor/portefoljeforvalter-har-slaet-aktiemarkedet-her-er-to-aktier-hun-tror-pa-i-2027",
+        "source": "Børsen",
+        "published": "2027-01-02T11:00:00Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "AI skaber en mærkelig ny virkelighed",
+        "url": "https://borsen.dk/nyheder/proeconomist/ai-skaber-en-maerkelig-ny-virkelighed",
+        "source": "Børsen",
+        "published": "2027-01-02T10:02:33Z",
+        "stocks": [
+          {
+            "company": "NVIDIA",
+            "ticker": "NVDA",
+            "exchange": "Nasdaq",
+            "reason": "AI-chips og datacentre",
+            "kind": "theme"
+          }
+        ]
+      },
+      {
+        "title": "Langt de fleste nye personbiler kørte på el i 2026",
+        "url": "https://borsen.dk/nyheder/okonomi/langt-de-fleste-nye-personbiler-korte-pa-el-i-2026",
+        "source": "Børsen",
+        "published": "2027-01-02T07:30:58Z",
+        "stocks": []
+      },
+      {
+        "title": "Falske jobsamtaler med nordkoreanske hackere hærger virksomheder: Sådan gik min jobsamtale med Lazarus-gruppen",
+        "url": "https://www.version2.dk/artikel/falske-jobsamtaler-med-nordkoreanske-hackere-haerger-virksomheder-saadan-gik-min-jobsamtale-med-0",
+        "source": "Version2",
+        "published": "2027-01-02T07:00:00Z",
+        "stocks": []
+      },
       {
         "title": "AI kan ændre verdens magtbalance – og øge risikoen for krig",
         "url": "https://borsen.dk/nyheder/proeconomist/ai-kan-aendre-verdens-magtbalance-og-oge-risikoen-for-krig",
@@ -324,68 +345,23 @@
         "source": "Version2",
         "published": "2026-12-31T00:21:14Z",
         "stocks": []
-      },
-      {
-        "title": "Techgiganter lider nederlag i kamp mod lov om børns brug af sociale medier",
-        "url": "https://www.dr.dk/nyheder/seneste/techgiganter-lider-nederlag-i-kamp-mod-lov-om-boerns-brug-af-sociale-medier",
-        "source": "DR",
-        "published": "2026-12-30T22:56:14Z",
-        "stocks": []
-      },
-      {
-        "title": "Aktieluk i USA: Rentefrygt sendte aktier ned – Micron fortsatte nedtur",
-        "url": "https://borsen.dk/nyheder/markedsberetninger/aktieluk-i-usa-rentefrygt-sendte-aktier-ned-micron-fortsatte-nedtur",
-        "source": "Børsen",
-        "published": "2026-12-30T21:09:03Z",
-        "stocks": [
-          {
-            "company": "Danske Bank",
-            "ticker": "DANSKE",
-            "exchange": "Nasdaq Copenhagen",
-            "reason": "Banker, renter og kredit",
-            "kind": "theme"
-          },
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
-      },
-      {
-        "title": "Aktiestatus i USA: Fortsat intet julerally – Apple, Nvidia, Alphabet og Meta tynger",
-        "url": "https://borsen.dk/nyheder/generelt/aktiestatus-i-usa-fortsat-intet-julerally-apple-nvidia-alphabet-og-meta-tynger",
-        "source": "Børsen",
-        "published": "2026-12-30T18:17:46Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "Selskabet nævnes i nyheden",
-            "kind": "direct"
-          }
-        ]
-      },
-      {
-        "title": "Anthropic udelukker SpaceX fra at bruge Claude",
-        "url": "https://borsen.dk/nyheder/virksomheder/anthropic-udelukker-spacex-fra-at-bruge-claude",
-        "source": "Børsen",
-        "published": "2026-12-30T16:21:19Z",
-        "stocks": [
-          {
-            "company": "NVIDIA",
-            "ticker": "NVDA",
-            "exchange": "Nasdaq",
-            "reason": "AI-chips og datacentre",
-            "kind": "theme"
-          }
-        ]
       }
     ],
     "society": [
+      {
+        "title": "Rumænien skyder drone ned nær grænsen til Ukraine",
+        "url": "https://www.dr.dk/nyheder/seneste/rumaenien-skyder-drone-ned-naer-graensen-til-ukraine",
+        "source": "DR",
+        "published": "2027-01-02T14:16:39Z",
+        "stocks": []
+      },
+      {
+        "title": "Fransk skiløber overrasker alt og alle",
+        "url": "https://www.dr.dk/nyheder/seneste/fransk-skiloeber-overrasker-alt-og-alle",
+        "source": "DR",
+        "published": "2027-01-02T13:46:16Z",
+        "stocks": []
+      },
       {
         "title": "Dartstjernen Luke Littler stormer videre mod VM-hattrick",
         "url": "https://www.dr.dk/sporten/seneste-sport/dartstjernen-luke-littler-stormer-videre-mod-vm-hattrick",
@@ -454,20 +430,6 @@
         "url": "https://www.dr.dk/nyheder/seneste/guccis-moderselskab-smed-157-000-luksustasker-og-sko-ud-paa-et-aar",
         "source": "DR",
         "published": "2026-12-31T13:31:27Z",
-        "stocks": []
-      },
-      {
-        "title": "870 krysantemumbomber beslaglagt",
-        "url": "https://www.dr.dk/nyheder/seneste/870-krysantemumbomber-beslaglagt",
-        "source": "DR",
-        "published": "2026-12-31T11:14:00Z",
-        "stocks": []
-      },
-      {
-        "title": "Omfattende brand: Flere biler udbrændt",
-        "url": "https://www.dr.dk/nyheder/seneste/omfattende-bilbrand-flere-biler-udbraendt",
-        "source": "DR",
-        "published": "2026-12-31T09:18:27Z",
         "stocks": []
       }
     ]
